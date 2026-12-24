@@ -1,6 +1,6 @@
 {
- "capnhat": "2026-12-23 19:59",
- "moi": 3,
+ "capnhat": "2026-12-25 00:26",
+ "moi": 639,
  "thang": {
   "2026-06": 2,
   "2026-07": 16,
@@ -8,9 +8,11 @@
   "2026-09": 88,
   "2026-10": 873,
   "2026-11": 1542,
-  "2026-12": 4433
+  "2026-12": 5072
  },
- "loi": [],
+ "loi": [
+  "https://nongnghiepmoitruong.vn/khoa-hoc---cong-nghe.rss: HTTPError: HTTP Error 403: Forbidden"
+ ],
  "luat": 440528031,
  "khen": "vinh danh|cờ thi đua|bằng khen|nhận giải|đạt giải|giành giải|giải thưởng|vào top \\d|top \\d+ (?:doanh nghiệp|công ty|thương hiệu|nơi làm việc)|nơi làm việc tốt nhất|vị thế dẫn đầu|khẳng định vị thế|đồng hành cùng|gặp mặt|tiếp (?:các )?đại biểu|tặng quà|dâng hương",
  "cung_chu": {

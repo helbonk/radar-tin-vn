@@ -1,477 +1,94 @@
 {
- "capnhat": "2026-12-23 19:59",
+ "capnhat": "2026-12-25 00:26",
  "tin": [
   {
-   "tieu_de": "Chứng khoán 22-12: VN-Index có thể lùi về 1.580 điểm?",
-   "diem": 24,
+   "tieu_de": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+   "diem": 22,
    "c": "kd",
    "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "VN-Index",
-    "VEIL",
-    "Dragon Capital",
-    "HoSE",
-    "PNJ"
-   ],
-   "k": [
-    "Chứng khoán",
-    "Ngân hàng & lãi suất"
-   ],
-   "bai": [
-    {
-     "t": "Chứng khoán 22-12: VN-Index có thể lùi về 1.580 điểm?",
-     "u": "https://tuoitre.vn/chung-khoan-22-12-vn-index-co-the-lui-ve-1580-diem-100261222081809363.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 08:29",
-     "c": "kd",
-     "m": "VN-Index đang đối mặt nguy cơ tiếp tục giảm khi vùng hỗ trợ 1.630 điểm bị xuyên thủng. Nhiều công ty chứng khoán dự báo vùng 1.580-1.600 điểm có thể trở thành khu vực kiểm định tiếp theo."
-    },
-    {
-     "t": "Quỹ tỷ USD VEIL quyết định thay đổi cách đầu tư tại thị trường chứng khoán Việt Nam",
-     "u": "https://cafef.vn/quy-ty-usd-veil-quyet-dinh-thay-doi-cach-dau-tu-tai-thi-truong-chung-khoan-viet-nam-188261222112654702.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-22 11:26",
-     "c": "kd",
-     "m": "VEIL vẫn duy trì VN-Index làm chỉ số tham chiếu để đánh giá hiệu quả hoạt động. Tuy nhiên, trong thời gian tới, danh mục đầu tư của quỹ sẽ ít bị giới hạn hơn bởi cơ cấu của chỉ số này."
-    },
-    {
-     "t": "Khối ngoại mua ròng hơn 385 tỷ đồng, chỉ số VN-Index đảo chiều ngoạn mục",
-     "u": "https://dantri.com.vn/kinh-doanh/khoi-ngoai-mua-rong-hon-385-ty-dong-chi-so-vn-index-dao-chieu-ngoan-muc-20261222152423321.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-22 15:35",
-     "c": "kd",
-     "m": "(Dân trí) - Chứng khoán rút chân cuối phiên, VN-Index hồi về gần 1.620 điểm nhờ cổ phiếu chứng khoán và bán lẻ. Khối ngoại hôm nay cũng mua ròng tốt, hơn 385 tỷ đồng."
-    },
-    {
-     "t": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
-     "u": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-22 15:43",
-     "c": "kd",
-     "m": "VN-Index hôm nay có lúc giảm gần 25 điểm, khiến mốc tâm lý 1.600 điểm bị thủng, nhưng không xuất hiện đợt bán tháo diện rộng mà lại kích hoạt lực cầu \"bắt đáy\"."
-    },
-    {
-     "t": "VN-Index đảo chiều ngoạn mục, loạt cổ phiếu chứng khoán tăng trần",
-     "u": "https://tuoitre.vn/vn-index-dao-chieu-ngoan-muc-loat-co-phieu-chung-khoan-tang-tran-100261222152651737.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 15:43",
-     "c": "kd",
-     "m": "Có lúc giảm hơn 24 điểm trong phiên 22-12, VN-Index bất ngờ lấy lại sắc xanh, chấm dứt chuỗi 5 phiên giảm điểm. Cổ phiếu chứng khoán trở thành tâm điểm hút tiền."
-    },
-    {
-     "t": "VN-Index gây sức ép lên chiến lược đầu tư của Dragon Capital",
-     "u": "https://tuoitre.vn/vn-index-gay-suc-ep-len-chien-luoc-dau-tu-cua-dragon-capital-100261222150342463.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 16:06",
-     "c": "kd",
-     "m": "Trước mức độ tập trung ngày càng cao của VN-Index, quỹ VEIL của Dragon Capital điều chỉnh chiến lược đầu tư giữa áp lực cải thiện lợi suất và hoàn vốn cho cổ đông."
-    },
-    {
-     "t": "Chứng khoán 2026: Cổ phiếu được 16 công ty chứng khoán khuyến nghị giảm mạnh hơn VN-Index",
-     "u": "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 16:15",
-     "c": "kd",
-     "m": "Danh mục cổ phiếu theo khuyến nghị đầu năm của 16 công ty chứng khoán giảm bình quân 22,61% từ ngày 3-3 đến 18-12, gấp 2,4 lần mức giảm của VN-Index."
-    },
-    {
-     "t": "Chứng khoán thoát hiểm phút chót",
-     "u": "https://cafef.vn/chung-khoan-thoat-hiem-phut-chot-188261222164459969.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-22 17:44",
-     "c": "kd",
-     "m": "Sau khi thủng mốc 1.600 điểm, VN-Index đảo chiều hồi phục trong phiên chiều 22/12, đóng cửa tăng nhẹ. Nhóm cổ phiếu chứng khoán, công nghệ hút tiền, trong khi khối ngoại quay lại mua ròng hơn 385 tỷ đồng."
-    },
-    {
-     "t": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index 'chia tay' trong sắc xanh",
-     "u": "https://tuoitre.vn/vn-index-ve-vung-thap-nhat-gan-9-thang-hnx-index-chia-tay-trong-sac-xanh-100261223153617069.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-23 16:08",
-     "c": "kd",
-     "m": "VN-Index giảm 14 điểm trong phiên giao dịch ngày 23-12, thanh khoản HoSE giảm hơn 25%. Trong khi đó, HNX-Index tăng 0,61% trong phiên giao dịch cuối cùng của 299 cổ phiếu trước khi chuyển sang HoSE."
-    },
-    {
-     "t": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
-     "u": "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-23 16:19",
-     "c": "kd",
-     "m": "Áp lực bán lan rộng trên thị trường chứng khoán trong phiên 23/12 khiến VN-Index mất 14 điểm, lùi về 1.605,59 điểm. Đáng chú ý, thanh khoản toàn thị trường chỉ đạt hơn 11.400 tỷ đồng, trong khi khối ngoại bất ngờ quay lại bán ròng gần 300 tỷ đồng."
-    },
-    {
-     "t": "VN-Index giảm về sát 1.600 điểm, cổ phiếu ngân hàng bị bán mạnh",
-     "u": "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-23 16:28",
-     "c": "kd",
-     "m": "(Dân trí) - Áp lực bán ở nhóm vốn hóa lớn kéo VN-Index giảm 14 điểm về 1.606 điểm phiên 23/12. Khối ngoại tiếp tục bán ròng hàng trăm tỷ đồng, tập trung tại nhóm ngân hàng; cổ phiếu PNJ giảm sàn."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait",
-   "diem": 20,
-   "c": "tg",
-   "nguon": [
-    "cafef.vn",
-    "congthuong.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Iran",
-    "Patriot",
-    "Kuwait",
-    "Mỹ",
-    "Hormuz"
-   ],
-   "k": [
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Iran tuyên bố tấn công hệ thống Patriot của Mỹ tại Kuwait",
-     "u": "https://tuoitre.vn/iran-tuyen-bo-tan-cong-he-thong-patriot-cua-my-tai-kuwait-100261222090916955.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 10:21",
-     "c": "tg",
-     "m": "Iran tuyên bố đã sử dụng tên lửa tấn công vị trí triển khai hệ thống Patriot của Mỹ tại một căn cứ không quân ở Kuwait."
-    },
-    {
-     "t": "Iran tuyên bố phóng tên lửa nhằm vào trận địa Patriot Mỹ",
-     "u": "https://vnexpress.net/iran-tuyen-bo-phong-ten-lua-nham-vao-tran-dia-patriot-my-5158728.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-22 11:07",
-     "c": "tg",
-     "m": "Vệ binh Hồi giáo Iran thông báo tập kích trận địa Patriot của Mỹ tại Kuwait, nhằm đáp trả những vụ đối phương \"vi phạm không phận\"."
-    },
-    {
-     "t": "Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ",
-     "u": "https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-22 11:46",
-     "c": "tg",
-     "m": "Lực lượng Vệ binh cách mạng Hồi giáo Iran (IRGC) tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot của Mỹ tại Kuwait trong động thái được cho là nhằm đáp trả Mỹ."
-    },
-    {
-     "t": "Chiến sự Trung Đông ngày 22/12: Iran tấn công hệ thống Patriot ở Kuwait",
-     "u": "https://congthuong.vn/chien-su-trung-dong-ngay-22-12-iran-tan-cong-he-thong-patriot-o-kuwait-486193.html",
-     "s": "congthuong.vn",
-     "d": "2026-12-22 12:08",
-     "c": "kd",
-     "m": "Iran tấn công hệ thống phòng không Patriot tại Kuwait; hai tàu chở dầu vướng thủy lôi tại eo biển Hormuz,... là tin tức có trong bản tin chiến sự Trung Đông ngày 22/12."
-    },
-    {
-     "t": "Iran tuyên bố tấn công hệ thống phòng không Patriot của Mỹ ở Kuwait",
-     "u": "https://cafef.vn/iran-tuyen-bo-tan-cong-he-thong-phong-khong-patriot-cua-my-o-kuwait-188261222151102682.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-22 17:11",
-     "c": "kd",
-     "m": "Ngày 21/12, Lực lượng Vệ binh Cách mạng Hồi giáo (IRGC) đã tiến hành một cuộc tấn công vào hệ thống tên lửa phòng không Patriot của Mỹ ở Kuwait."
-    }
-   ]
-  },
-  {
-   "tieu_de": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-   "diem": 20,
-   "c": "tg",
-   "nguon": [
     "dantri.com.vn",
     "thanhnien.vn",
     "tuoitre.vn",
-    "vnexpress.net",
-    "vtcnews.vn"
+    "vietnamnet.vn",
+    "vnexpress.net"
    ],
    "e": [
-    "SpaceX",
-    "Starship",
-    "Trái Đất",
-    "Super Heavy"
+    "Bộ Tài chính",
+    "VAT",
+    "GTGT"
    ],
    "k": [
-    "Khí hậu & thiên nhiên",
-    "Vũ trụ & thiên văn"
+    "FDI & đầu tư",
+    "Giá cả & năng lượng",
+    "Thương mại & thuế quan",
+    "Xuất nhập khẩu"
    ],
    "bai": [
     {
-     "t": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-     "u": "https://vnexpress.net/spacex-lap-ky-tich-lan-dau-bat-thanh-cong-ca-hai-tang-ten-lua-starship-5159085.html",
+     "t": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+     "u": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
      "s": "vnexpress.net",
-     "d": "2026-12-23 04:40",
-     "c": "kh",
-     "m": "Lần đầu tiên trong lịch sử, tên lửa Starship bay lên quỹ đạo và trở về Trái Đất nguyên vẹn, được bắt kép thành công trên cánh tay robot còn gọi là \"đũa gắp\"."
+     "d": "2026-12-23 14:10",
+     "c": "kd",
+     "m": "Sau 9 tháng không áp thuế VAT, Bộ Tài chính đề xuất thu lại mức 10% với xăng dầu từ đầu năm 2027, đồng thời giữ thuế môi trường 0 đồng đến hết quý I."
     },
     {
-     "t": "SpaceX lần đầu thu hồi thành công cả tàu lẫn tên lửa Starship trong một vụ phóng",
-     "u": "https://thanhnien.vn/spacex-lan-dau-thu-hoi-thanh-cong-ca-tau-lan-ten-lua-starship-trong-mot-vu-phong-185261223063739285.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-23 07:35",
-     "c": "tg",
-     "m": "Rạng sáng nay 23.12 (giờ Việt Nam), tàu vũ trụ Starship đã quay về từ quỹ đạo trái đất, và lần đầu tiên cả hai tầng của tổ hợp phi thuyền - tên lửa đều được các cánh tay thép của tháp phóng bắt lấy thành công."
-    },
-    {
-     "t": "SpaceX lần đầu thu hồi thành công cả hai tầng tên lửa Starship",
-     "u": "https://dantri.com.vn/dt360/spacex-lan-dau-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-20261223082612791.htm",
+     "t": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+     "u": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-23 09:01",
-     "c": "tg",
-     "m": "(Dân trí) - SpaceX lần đầu thu hồi thành công cả hai tầng của tên lửa Starship trong cùng một chuyến bay, đánh dấu bước tiến quan trọng trong tham vọng phát triển hệ thống tên lửa có thể tái sử dụng hoàn toàn."
+     "d": "2026-12-23 15:25",
+     "c": "kd",
+     "m": "(Dân trí) - Bộ Tài chính đề xuất khôi phục thuế giá trị gia tăng (VAT) 10% với xăng, dầu từ đầu năm 2027; tiếp tục áp dụng thuế bảo vệ môi trường ở mức 0 đồng/lít. Với hai phương án, giá xăng, dầu tăng ra sao?"
     },
     {
-     "t": "SpaceX lần đầu tiên thu hồi thành công cả hai tầng tên lửa Starship",
-     "u": "https://vtcnews.vn/spacex-lan-dau-tien-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-ar1059172.html",
-     "s": "vtcnews.vn",
-     "d": "2026-12-23 09:50",
-     "c": "kh",
-     "m": "SpaceX lần đầu đưa cả tầng đẩy Super Heavy và tàu vũ trụ Starship trở về tháp phóng trong cùng một nhiệm vụ, tiến gần mục tiêu tái sử dụng toàn bộ tên lửa."
-    },
-    {
-     "t": "SpaceX lập kỳ tích thu hồi thành công cả hai tầng tên lửa Starship sau khi phóng",
-     "u": "https://tuoitre.vn/spacex-lap-ky-tich-thu-hoi-thanh-cong-ca-hai-tang-ten-lua-starship-sau-khi-phong-100261223102248457.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-23 10:44",
-     "c": "tg",
-     "m": "Lần đầu tiên, SpaceX thu hồi thành công cả hai tầng Starship, tiến gần hơn tới tham vọng tái sử dụng tên lửa."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Sợi tơ di sản: Dệt tình hữu nghị Việt Nam - Thái Lan",
-   "diem": 18,
-   "c": "ct",
-   "nguon": [
-    "baoquocte.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Thái Lan",
-    "Tô Lâm",
-    "Anutin Charnvirakul",
-    "Ngô Phương Ly",
-    "Thananon Charnvirakul",
-    "Chud Thai"
-   ],
-   "k": [
-    "Đại hội & nhân sự cấp cao"
-   ],
-   "bai": [
-    {
-     "t": "Sợi tơ di sản: Dệt tình hữu nghị Việt Nam - Thái Lan",
-     "u": "https://vietnamnet.vn/det-tinh-huu-nghi-viet-nam-thai-lan-tu-soi-to-di-san-2587640.html",
+     "t": "Xăng, dầu có thể chịu thuế VAT 10% trở lại từ ngày 1/1/2027",
+     "u": "https://vietnamnet.vn/xang-dau-co-the-chiu-thue-vat-10-tro-lai-tu-ngay-1-1-2027-2587903.html",
      "s": "vietnamnet.vn",
-     "d": "2026-12-22 22:07",
-     "c": "ct",
-     "m": "Ngày 22/12, tại Thái Lan, bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm và bà Thananon Charnvirakul, phu nhân Thủ tướng Thái Lan Anutin Charnvirakul đã dự chương trình thời trang “Sợi tơ di sản: Dệt tình hữu nghị”."
-    },
-    {
-     "t": "Sắc màu văn hóa Việt Nam – Thái Lan qua thời trang và ẩm thực",
-     "u": "https://baoquocte.vn/sac-mau-van-hoa-viet-nam-thai-lan-qua-thoi-trang-va-am-thuc-484705.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-22 22:12",
+     "d": "2026-12-23 18:14",
      "c": "kd",
-     "m": "Ngày 22 12 bà Ngô Phương Ly Phu nhân Tổng Bí thư Chủ tịch nước Tô Lâm và bà Thananon Charnvirakul Phu nhân Thủ tướng Thái Lan Anutin Charnvirakul đã dự chương trình thời trang Sợi tơ di sản Dệt tình hữu nghị và Lễ hội Phở Việt Nam Hành trình di sản tại Thái Lan"
+     "m": "Bộ Tài chính đề xuất từ ngày 1/1/2027 khôi phục thuế giá trị gia tăng (GTGT) 10% đối với xăng, dầu và nhiên liệu bay; đồng thời kéo dài chính sách thuế nhập khẩu ưu đãi 0% và thuế bảo vệ môi trường 0 đồng đến hết tháng 3/2027."
     },
     {
-     "t": "Sợi tơ di sản: Dệt tình hữu nghị Việt Nam - Thái Lan",
-     "u": "https://thanhnien.vn/soi-to-di-san-det-tinh-huu-nghi-viet-nam-thai-lan-18526122301511566.htm",
+     "t": "Dự kiến hoàn thuế VAT tự động cho doanh nghiệp từ đầu năm 2027",
+     "u": "https://dantri.com.vn/kinh-doanh/du-kien-hoan-thue-vat-tu-dong-cho-doanh-nghiep-tu-dau-nam-2027-20261223205911197.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-23 21:19",
+     "c": "kd",
+     "m": "(Dân trí) - Trước yêu cầu được sớm hoàn thuế VAT để khơi thông dòng vốn, Bộ Tài chính cho biết dự kiến triển khai hoàn thuế nhanh, tự động từ tháng 1/2027."
+    },
+    {
+     "t": "Đề xuất thu thuế giá trị gia tăng từ 2027, xăng có thể tăng gần 2.000 đồng/lít",
+     "u": "https://thanhnien.vn/de-xuat-thu-thue-gia-tri-gia-tang-tu-2027-xang-co-the-tang-gan-2000-dong-lit-185261223165117905.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-23 07:44",
-     "c": "ct",
-     "m": "Ngày 22.12, bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm và bà Thananon Charnvirakul, phu nhân Thủ tướng Thái Lan Anutin Charnvirakul, đã dự chương trình thời trang 'Sợi tơ di sản: Dệt tình hữu nghị' và lễ hội \"Phở Việt Nam - Hành trình di sản\" tại Thái Lan."
+     "d": "2026-12-24 09:06",
+     "c": "kd",
+     "m": "Theo dự thảo nghị quyết về chính sách thuế đối với xăng, dầu, nguyên liệu sản xuất xăng dầu và nhiên liệu bay do Bộ Tài chính xây dựng, chính sách miễn, giảm một số sắc thuế liên quan xăng dầu có thể thay đổi từ năm sau."
     },
     {
-     "t": "Sợi tơ, sợi phở nối dài tình hữu nghị Việt Nam - Thái Lan",
-     "u": "https://tuoitre.vn/soi-to-soi-pho-noi-dai-tinh-huu-nghi-viet-nam-thai-lan-100261223131841458.htm",
+     "t": "Đề xuất thu trở lại thuế VAT 10% với xăng dầu từ 2027, giá xăng có thể tăng 1.900 đồng/lít",
+     "u": "https://tuoitre.vn/de-xuat-thu-tro-lai-thue-vat-10-voi-xang-dau-tu-2027-gia-xang-co-the-tang-1900-dong-lit-100261224144513034.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-23 15:42",
-     "c": "ct",
-     "m": "Những tà áo dài Việt Nam, những bộ Chud Thai và những bát phở mang hương vị nhiều vùng miền đã kể câu chuyện hữu nghị Việt - Thái, theo cách gần gũi với người dân hai nước nhất trong cùng ngày 22-12 tại Thái Lan."
+     "d": "2026-12-24 14:58",
+     "c": "kd",
+     "m": "Bộ Tài chính đề xuất thu lại thuế giá trị gia tăng (VAT) 10% với xăng dầu từ đầu năm 2027, đồng thời giữ thuế môi trường 0 đồng đến hết quý 1-2027."
     }
    ]
   },
   {
-   "tieu_de": "SpaceX chạm tay vào 'chén thánh' ngành tên lửa",
-   "diem": 18,
-   "c": "kh",
+   "tieu_de": "Đề xuất cho hộ kinh doanh doanh thu trên 3 tỷ đến 10 tỷ đồng được chọn cách tính thuế ngay năm 2026",
+   "diem": 22,
+   "c": "vl",
    "nguon": [
     "cafef.vn",
+    "sggp.org.vn",
     "thanhnien.vn",
-    "vietnamplus.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "SpaceX",
-    "Starship",
-    "Musk",
-    "The New York Times"
-   ],
-   "k": [
-    "Vũ trụ & thiên văn"
-   ],
-   "bai": [
-    {
-     "t": "SpaceX chạm tay vào 'chén thánh' ngành tên lửa",
-     "u": "https://thanhnien.vn/spacex-cham-tay-vao-chen-thanh-nganh-ten-lua-18526122220173573.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-23 05:50",
-     "c": "tg",
-     "m": "Hôm qua, Công ty SpaceX của tỉ phú Elon Musk thực hiện vụ phóng tổ hợp tên lửa - phi thuyền Starship thứ 16 với tham vọng lần đầu tiên thu hồi và tái sử dụng toàn bộ phương tiện."
-    },
-    {
-     "t": "SpaceX lập cột mốc mới trong công nghệ tên lửa tái sử dụng",
-     "u": "https://www.vietnamplus.vn/spacex-lap-cot-moc-moi-trong-cong-nghe-ten-lua-tai-su-dung-post1156269.vnp",
-     "s": "vietnamplus.vn",
-     "d": "2026-12-23 08:50",
-     "c": "kh",
-     "m": "Trong bài đăng trên mạng xã hội X, ông Elon Musk nhấn mạnh đây là lần đầu tiên trong lịch sử một hệ thống tên lửa có khả năng đưa tải trọng lên quỹ đạo được thu hồi toàn bộ. SpaceX hủy phóng tên lửa Starship do sự cố The New York Times kiện SpaceX sử dụng trái phép nội dung báo chí SpaceX và Tesla c"
-    },
-    {
-     "t": "Khoảnh khắc gây kinh ngạc khi siêu tên lửa của tỷ phú Elon Musk lập kỳ tích",
-     "u": "https://cafef.vn/khoanh-khac-gay-kinh-ngac-khi-sieu-ten-lua-cua-ty-phu-elon-musk-lap-ky-tich-188261223090308444.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-23 09:55",
-     "c": "kd",
-     "m": "Tàu vũ trụ Starship của hãng SpaceX vừa trở về từ quỹ đạo và được cặp cánh tay khổng lồ tại bệ phóng bắt trọn. Sự kiện này bổ sung thêm một cột mốc mới vào danh sách thành tựu nổi bật của tỷ phú Elon Musk: năng lực tái sử dụng toàn bộ hệ thống tên lửa."
-    },
-    {
-     "t": "Khoảnh khắc gây kinh ngạc khi siêu tên lửa của tỷ phú Elon Musk lập kỳ tích",
-     "u": "https://genk.vn/khoanh-khac-gay-kinh-ngac-khi-sieu-ten-lua-cua-ty-phu-elon-musk-lap-ky-tich-165261223115306005.chn",
-     "s": "genk.vn",
-     "d": "2026-12-23 11:53",
-     "c": "kh",
-     "m": "TPO - Tàu vũ trụ Starship của hãng SpaceX vừa trở về từ quỹ đạo và được cặp cánh tay khổng lồ tại bệ phóng bắt trọn. Sự kiện này bổ sung thêm một cột mốc mới vào danh sách thành tựu nổi bật của tỷ phú Elon Musk: năng lực tái sử dụng toàn bộ hệ thống tên lửa."
-    },
-    {
-     "t": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?",
-     "u": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-23 12:23",
-     "c": "kh",
-     "m": "Thu hồi thành công cả hai tầng Starship, SpaceX chạm tay tới khả năng tái sử dụng hoàn toàn tên lửa, được ví như chinh phục \"Chén Thánh\"."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Hộ kinh doanh nghỉ bán từ 15 ngày quên thông báo: Chuyên gia đề xuất nhắc nhở trước khi phạt",
-   "diem": 15,
-   "c": "vl",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "vtcnews.vn"
-   ],
-   "e": [],
-   "k": [
-    "Hộ kinh doanh & lập nghiệp",
-    "Thể chế & cải cách"
-   ],
-   "bai": [
-    {
-     "t": "Hộ kinh doanh nghỉ bán từ 15 ngày quên thông báo: Chuyên gia đề xuất nhắc nhở trước khi phạt",
-     "u": "https://dantri.com.vn/kinh-doanh/ho-kinh-doanh-nghi-ban-tu-15-ngay-quen-thong-bao-chuyen-gia-de-xuat-nhac-nho-truoc-khi-phat-20261222100414694.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-22 11:17",
-     "c": "kd",
-     "m": "(Dân trí) - Chuyên gia cho rằng cần ưu tiên nhắc nhở thay vì phạt tiền với hộ kinh doanh lần đầu nghỉ bán từ 15 ngày trở lên mà không thông báo, nếu không có dấu hiệu gian dối hoặc gây hậu quả."
-    },
-    {
-     "t": "Phạt hộ kinh doanh nghỉ bán 15 ngày không thông báo: Nên làm rõ từng trường hợp",
-     "u": "https://vtcnews.vn/phat-ho-kinh-doanh-nghi-ban-15-ngay-khong-thong-bao-nen-lam-ro-tung-truong-hop-ar1059008.html",
-     "s": "vtcnews.vn",
-     "d": "2026-12-22 13:54",
-     "c": "vl",
-     "m": "Chuyên gia cho rằng, cần phân loại từng trường hợp hộ kinh doanh nghỉ bán không thông báo, tránh xử phạt máy móc và làm phát sinh thủ tục hành chính không cần thiết."
-    },
-    {
-     "t": "Phạt hộ kinh doanh nghỉ bán 15 ngày không thông báo: Nên làm rõ từng trường hợp",
-     "u": "https://cafef.vn/phat-ho-kinh-doanh-nghi-ban-15-ngay-khong-thong-bao-nen-lam-ro-tung-truong-hop-188261222135833259.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-22 14:54",
-     "c": "vl",
-     "m": "Chuyên gia cho rằng, cần phân loại từng trường hợp hộ kinh doanh nghỉ bán không thông báo, tránh xử phạt máy móc và làm phát sinh thủ tục hành chính không cần thiết."
-    },
-    {
-     "t": "Phạt hộ kinh doanh nghỉ bán 15 ngày không thông báo: Nên làm rõ từng trường hợp",
-     "u": "https://soha.vn/phat-ho-kinh-doanh-nghi-ban-15-ngay-khong-thong-bao-nen-lam-ro-tung-truong-hop-198261222144457874.htm",
-     "s": "soha.vn",
-     "d": "2026-12-22 20:23",
-     "c": "vl",
-     "m": "Chuyên gia cho rằng, cần phân loại từng trường hợp hộ kinh doanh nghỉ bán không thông báo, tránh xử phạt máy móc và làm phát sinh thủ tục hành chính không cần thiết."
-    }
-   ]
-  },
-  {
-   "tieu_de": "3 doanh nghiệp ở Quảng Trị nợ thuế gần 1.180 tỉ đồng",
-   "diem": 14,
-   "c": "kd",
-   "nguon": [
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Quảng Trị",
-    "FLC",
-    "Đồng Hới",
-    "Hà"
-   ],
-   "k": [
-    "Tăng trưởng & ngân sách"
-   ],
-   "bai": [
-    {
-     "t": "3 doanh nghiệp ở Quảng Trị nợ thuế gần 1.180 tỉ đồng",
-     "u": "https://tuoitre.vn/3-doanh-nghiep-o-quang-tri-no-thue-gan-1180-ti-dong-100261222092107915.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 10:08",
-     "c": "kd",
-     "m": "Ngày 22-12, Thuế tỉnh Quảng Trị cho hay đã công khai danh sách 134 doanh nghiệp, chi nhánh còn nợ thuế và các khoản thu khác thuộc ngân sách nhà nước. Tính đến ngày 30-11, tổng số tiền nợ là hơn 2.065 tỉ đồng."
-    },
-    {
-     "t": "FLC đứng đầu nợ thuế tại Quảng Trị",
-     "u": "https://vnexpress.net/flc-dung-dau-no-thue-tai-quang-tri-5159041.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-22 20:39",
-     "c": "kd",
-     "m": "Tập đoàn FLC đứng đầu danh sách 134 doanh nghiệp đang nợ thuế tại tỉnh Quảng Trị, với số tiền hơn 693 tỷ đồng, chiếm gần 34% tổng nợ."
-    },
-    {
-     "t": "FLC đứng đầu danh sách 134 đơn vị nợ thuế hơn 2.000 tỷ đồng tại Quảng Trị",
-     "u": "https://dantri.com.vn/kinh-doanh/flc-dung-dau-danh-sach-134-don-vi-no-thue-hon-2000-ty-dong-tai-quang-tri-20261223092038457.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-23 12:49",
-     "c": "kd",
-     "m": "(Dân trí) - Theo danh sách Thuế tỉnh Quảng Trị công khai, có 134 đơn vị nợ tiền thuế và các khoản thu khác thuộc ngân sách nhà nước với tổng số tiền hơn 2.000 tỷ đồng."
-    },
-    {
-     "t": "Quảng Trị chi hơn 4.560 tỉ đồng 'nâng chất' 23 đô thị đến 2030",
-     "u": "https://tuoitre.vn/quang-tri-chi-hon-4560-ti-dong-nang-chat-23-do-thi-den-2030-100261223180605255.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-23 18:44",
-     "c": "ct",
-     "m": "Quảng Trị dự kiến chi 4.560 tỉ đồng để phát triển 23 đô thị đạt chuẩn loại II và III đến 2030. Trong đó, hai đô thị Đồng Hới và Đông Hà đóng vai trò hạt nhân trung tâm."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Vinatex đạt lợi nhuận kỷ lục gần 2.000 tỉ đồng dù căng thẳng chính sách thuế quan",
-   "diem": 14,
-   "c": "vl",
-   "nguon": [
-    "cafef.vn",
     "tienphong.vn",
-    "tuoitre.vn"
+    "vnexpress.net"
    ],
    "e": [
-    "Vinatex"
+    "Cục Thuế",
+    "Mỹ",
+    "TNCN"
    ],
    "k": [
     "Doanh nghiệp & thương vụ",
@@ -480,121 +97,521 @@
    ],
    "bai": [
     {
-     "t": "Vinatex đạt lợi nhuận kỷ lục gần 2.000 tỉ đồng dù căng thẳng chính sách thuế quan",
-     "u": "https://tuoitre.vn/vinatex-dat-loi-nhuan-ky-luc-gan-2000-ti-dong-du-cang-thang-chinh-sach-thue-quan-100261222102058222.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 12:28",
-     "c": "kd",
-     "m": "Ngày 22-12, Tập đoàn Dệt may Việt Nam (Vinatex) thông tin về hoạt động sản xuất kinh doanh và phong trào công nhân lao động năm 2026, định hướng năm 2027."
-    },
-    {
-     "t": "Lưu ý những chính sách thuế thay đổi từ năm 2027",
-     "u": "https://tienphong.vn/luu-y-nhung-chinh-sach-thue-thay-doi-tu-nam-2027-post1904950.tpo",
-     "s": "tienphong.vn",
-     "d": "2026-12-23 05:30",
+     "t": "Đề xuất cho hộ kinh doanh doanh thu trên 3 tỷ đến 10 tỷ đồng được chọn cách tính thuế ngay năm 2026",
+     "u": "https://www.sggp.org.vn/de-xuat-cho-ho-kinh-doanh-doanh-thu-tren-3-ty-den-10-ty-dong-duoc-chon-cach-tinh-thue-ngay-nam-2026-post888169.html",
+     "s": "sggp.org.vn",
+     "d": "2026-12-23 15:05",
      "c": "vl",
-     "m": "Từ ngày 1/1/2027, nhiều chính sách thuế mới có hiệu lực, trong khi một số ưu đãi thuế kết thúc vào ngày 31/12/2026. Đáng chú ý, doanh nghiệp, hộ kinh doanh được hưởng thêm chính sách giảm thuế, thay đổi phương pháp tính thuế và ngưỡng doanh thu. Người dân còn tích lũy được bao nhiêu sau khi trang tr"
+     "m": "Hội Tư vấn Thuế Việt Nam kiến nghị cho phép hộ, cá nhân kinh doanh có doanh thu trên 3 tỷ đến 10 tỷ đồng được lựa chọn phương pháp tính thuế thu nhập cá nhân ngay khi quyết toán thuế năm 2026, thay vì áp dụng từ kỳ tính thuế năm 2027. Doanh nghiệp chủ động ứng phó chính sách thuế quan mới của Hoa Kỳ"
     },
     {
-     "t": "Lưu ý những chính sách thuế thay đổi từ năm 2027",
-     "u": "https://cafef.vn/luu-y-nhung-chinh-sach-thue-thay-doi-tu-nam-2027-188261223073054724.chn",
+     "t": "Đề xuất cho hộ kinh doanh doanh thu trên 3 tỷ đến 10 tỷ đồng được chọn cách tính thuế ngay năm 2026",
+     "u": "https://cafef.vn/de-xuat-cho-ho-kinh-doanh-doanh-thu-tren-3-ty-den-10-ty-dong-duoc-chon-cach-tinh-thue-ngay-nam-2026-188261224092134717.chn",
      "s": "cafef.vn",
-     "d": "2026-12-23 07:51",
+     "d": "2026-12-24 10:30",
      "c": "vl",
-     "m": "Từ ngày 1/1/2027, nhiều chính sách thuế mới có hiệu lực, trong khi một số ưu đãi thuế kết thúc vào ngày 31/12/2026. Đáng chú ý, doanh nghiệp, hộ kinh doanh được hưởng thêm chính sách giảm thuế, thay đổi phương pháp tính thuế và ngưỡng doanh thu."
+     "m": "Hội Tư vấn Thuế Việt Nam kiến nghị cho phép hộ, cá nhân kinh doanh có doanh thu trên 3 tỷ đến 10 tỷ đồng được lựa chọn phương pháp tính thuế thu nhập cá nhân ngay khi quyết toán thuế năm 2026, thay vì áp dụng từ kỳ tính thuế năm 2027."
+    },
+    {
+     "t": "Cục Thuế nói rõ cách tính thuế 2026 với hộ kinh doanh doanh thu vượt 3 tỉ",
+     "u": "https://thanhnien.vn/cuc-thue-noi-ro-cach-tinh-thue-2026-voi-ho-kinh-doanh-doanh-thu-vuot-3-ti-185261224125921231.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 14:13",
+     "c": "kd",
+     "m": "Hộ kinh doanh đã lựa chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 không phải chuyển đổi phương pháp tính thuế trong năm, kể cả khi doanh thu thực tế vượt 3 tỉ đồng."
+    },
+    {
+     "t": "Doanh thu năm 2026 vượt 3 tỷ đồng, hộ kinh doanh chưa phải đổi cách tính thuế",
+     "u": "https://tienphong.vn/doanh-thu-nam-2026-vuot-3-ty-dong-ho-kinh-doanh-chua-phai-doi-cach-tinh-thue-post1905974.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-24 15:58",
+     "c": "vl",
+     "m": "Cục Thuế vừa có hướng dẫn thống nhất về phương pháp tính thuế thu nhập cá nhân (TNCN) đối với hộ kinh doanh năm 2026. Theo đó, hộ đã lựa chọn tính thuế theo doanh thu từ đầu năm được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng. Lưu ý những chính sách thuế thay đổi từ năm"
+    },
+    {
+     "t": "Hộ doanh thu vượt 3 tỷ đồng chưa phải đổi cách tính thuế ngay năm nay",
+     "u": "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-24 21:29",
+     "c": "kd",
+     "m": "Hộ kinh doanh đã chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng."
     }
    ]
   },
   {
-   "tieu_de": "Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương gặp mặt thanh niên quân đội tiêu biểu",
-   "diem": 14,
-   "c": "ct",
+   "tieu_de": "Sắp có nghị quyết gỡ vướng tạm hoãn xuất cảnh",
+   "diem": 21,
+   "c": "kd",
    "nguon": [
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vtcnews.vn",
+    "znews.vn"
+   ],
+   "e": [
+    "Bộ Tài chính",
+    "Chính phủ",
+    "TP.Đà Nẵng"
+   ],
+   "k": [
+    "Hộ kinh doanh & lập nghiệp"
+   ],
+   "bai": [
+    {
+     "t": "Sắp có nghị quyết gỡ vướng tạm hoãn xuất cảnh",
+     "u": "https://tuoitre.vn/sap-co-nghi-quyet-go-vuong-tam-hoan-xuat-canh-100261223141839933.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-23 14:32",
+     "c": "kd",
+     "m": "Bộ Tài chính đã trình Chính phủ dự thảo nghị quyết, trong đó đề xuất phân loại các trường hợp để tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh do nghĩa vụ thuế. Nghị quyết được kỳ vọng ban hành trong vài ngày tới."
+    },
+    {
+     "t": "Bộ Tài chính lý giải không áp ngưỡng tạm hoãn xuất cảnh doanh nghiệp ngừng kinh doanh",
+     "u": "https://thanhnien.vn/bo-tai-chinh-ly-giai-khong-ap-nguong-tam-hoan-xuat-canh-doanh-nghiep-ngung-kinh-doanh-18526122316390359.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-23 16:50",
+     "c": "kd",
+     "m": "Bộ trưởng Bộ Tài chính vừa trả lời cử tri TP.Đà Nẵng về việc tại sao không áp dụng ngưỡng nợ thuế đối với trường hợp ngừng hoạt động mà chưa thực hiện thủ tục giải thể."
+    },
+    {
+     "t": "Bộ Tài chính đang trình Nghị quyết gỡ vướng tạm hoãn xuất nhập cảnh",
+     "u": "https://vtcnews.vn/bo-tai-chinh-dang-trinh-nghi-quyet-go-vuong-tam-hoan-xuat-nhap-canh-ar1059327.html",
+     "s": "vtcnews.vn",
+     "d": "2026-12-23 18:54",
+     "c": "vl",
+     "m": "Theo đại diện của Cục thuế, Bộ Tài chính đang trình Chính phủ dự thảo nghị quyết về chính sách đặc thù tháo gỡ vướng mắc về thuế cho doanh nghiệp, hộ kinh doanh."
+    },
+    {
+     "t": "Bộ Tài chính đang trình Nghị quyết gỡ vướng tạm hoãn xuất nhập cảnh",
+     "u": "https://znews.vn/bo-tai-chinh-dang-trinh-nghi-quyet-go-vuong-tam-hoan-xuat-nhap-canh-post1705492.html",
+     "s": "znews.vn",
+     "d": "2026-12-23 20:36",
+     "c": "vl",
+     "m": "Theo đại diện của Cục thuế, Bộ Tài chính đang trình Chính phủ dự thảo nghị quyết về chính sách đặc thù tháo gỡ vướng mắc về thuế cho doanh nghiệp, hộ kinh doanh."
+    },
+    {
+     "t": "Người dân vỡ òa khi được gỡ tạm hoãn xuất cảnh vì vướng nợ thuế",
+     "u": "https://vietnamnet.vn/nguoi-dan-vo-oa-khi-duoc-go-tam-hoan-xuat-canh-vi-vuong-no-thue-2588122.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-24 12:53",
+     "c": "kd",
+     "m": "Sau thời gian mắc kẹt vì bị mạo danh hoặc nợ thuế cũ, nhiều người đã được gỡ tạm hoãn xuất cảnh theo chính sách đặc thù. Bộ Tài chính cũng vừa trình dự thảo nghị quyết tạm dừng biện pháp này đến hết tháng 6/2028."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Cảng hàng không Cà Mau đón máy bay lớn sau nâng cấp",
+   "diem": 21,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
     "thanhnien.vn",
     "tuoitre.vn",
     "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Tô Lâm",
+    "Cà Mau",
+    "Airbus A321",
+    "VietPhoenixAir",
     "Hà Nội",
-    "T.Ư"
+    "Mau",
+    "TP HCM"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Cảng hàng không Cà Mau đón máy bay lớn sau nâng cấp",
+     "u": "https://vnexpress.net/cang-hang-khong-ca-mau-don-may-bay-lon-sau-nang-cap-5159559.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-24 09:05",
+     "c": "ct",
+     "m": "Sau 16 tháng nâng cấp với kinh phí gần 2.400 tỷ đồng, sân bay Cà Mau đón chuyến bay thương mại đầu tiên bằng Airbus A321 từ TP HCM, sáng 24/12."
+    },
+    {
+     "t": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
+     "u": "https://thanhnien.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-185261224161238653.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 15:58",
+     "c": "kd",
+     "m": "Ngay trong ngày đầu tiên Cảng hàng không Cà Mau khai thác trở lại sau thời gian nâng cấp, mở rộng, VietPhoenixAir chính thức khai trương đường bay thẳng kết nối Thủ đô với vùng đất cực Nam Tổ quốc. Cùng ngày, Hãng tiếp nhận thêm tàu bay Airbus A321, tiếp tục củng cố năng lực khai thác và tạo đà cho "
+    },
+    {
+     "t": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus A321",
+     "u": "https://dantri.com.vn/kinh-doanh/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-a321-20261224162738364.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-24 16:51",
+     "c": "kd",
+     "m": "(Dân trí) - VietPhoenixAir chính thức khai trương đường bay thẳng Hà Nội - Cà Mau ngay trong ngày đầu tiên sân bay Cà Mau hoạt động trở lại. Cùng ngày, hãng nhận thêm tàu bay Airbus A321, đáp ứng mục tiêu tăng tốc mở rộng mạng bay, nâng cao năng lực khai thác."
+    },
+    {
+     "t": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
+     "u": "https://tuoitre.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-100261224171138543.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-24 19:34",
+     "c": "kd",
+     "m": "Ngay trong ngày đầu tiên sân bay Cà Mau hoạt động trở lại sau nâng cấp, VietPhoenixAir chính thức khai trương đường bay thẳng Hà Nội - Cà Mau. Cùng ngày, hãng đón thêm tàu bay Airbus A321, tăng năng lực khai thác dịp cao điểm cuối năm."
+    },
+    {
+     "t": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus",
+     "u": "https://vietnamnet.vn/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-2588345.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-24 20:05",
+     "c": "kd",
+     "m": "Sáng 24/12, VietPhoenixAir khai trương đường bay thẳng Hà Nội - Cà Mau đúng ngày sân bay Cà Mau hoạt động trở lại. Cùng ngày, hãng nhận thêm một tàu bay Airbus A321."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Đồng hồ 108 USD của Đệ nhất phu nhân Hàn Quốc cháy hàng",
+   "diem": 20,
+   "c": "tg",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Hàn Quốc",
+    "Mỹ",
+    "Kim Hea-kyung",
+    "Đệ",
+    "Kim Hea Kyung",
+    "Lee Jae Myung"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Đồng hồ 108 USD của Đệ nhất phu nhân Hàn Quốc cháy hàng",
+     "u": "https://vnexpress.net/dong-ho-108-usd-cua-de-nhat-phu-nhan-han-quoc-chay-hang-5159289.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-23 14:20",
+     "c": "tg",
+     "m": "Chiếc đồng hồ đeo tay do Hàn Quốc sản xuất được bà Kim Hea Kyung đeo trong chuyến thăm Mỹ đã cháy hàng sau khi bị nhầm là đồng hồ cao cấp."
+    },
+    {
+     "t": "Cháy hàng mẫu đồng hồ 3 triệu đồng được phu nhân Tổng thống Hàn Quốc đeo",
+     "u": "https://thanhnien.vn/chay-hang-mau-dong-ho-3-trieu-dong-duoc-phu-nhan-tong-thong-han-quoc-deo-185261223152842426.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-23 15:42",
+     "c": "tg",
+     "m": "Một chiếc đồng hồ đeo tay bình dân sản xuất tại Hàn Quốc mà Đệ nhất phu nhân Kim Hea-kyung đeo trong chuyến thăm Mỹ cùng Tổng thống Lee Jae Myung gần đây, đã nhanh chóng cháy hàng."
+    },
+    {
+     "t": "Đồng hồ bình dân của Đệ nhất phu nhân Hàn Quốc gây “sốt” cộng đồng mạng",
+     "u": "https://dantri.com.vn/the-gioi/dong-ho-binh-dan-cua-de-nhat-phu-nhan-han-quoc-gay-sot-cong-dong-mang-20261223161007188.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-23 16:16",
+     "c": "tg",
+     "m": "(Dân trí) - Mẫu đồng hồ đeo tay của Đệ nhất phu nhân Hàn Quốc Kim Hea-kyung dùng trong chuyến thăm Mỹ cùng Tổng thống Lee Jae-myung đã nhanh chóng cháy hàng sau khi thu hút sự chú ý của cộng đồng mạng."
+    },
+    {
+     "t": "Vòng tay và đồng hồ của Đệ nhất phu nhân Hàn Quốc gây 'bão' mạng xã hội",
+     "u": "https://vietnamnet.vn/vong-tay-va-dong-ho-cua-de-nhat-phu-nhan-han-quoc-gay-bao-mang-2587927.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-23 21:02",
+     "c": "tg",
+     "m": "Các mẫu đồng hồ và vòng tay \"bình dân\" được Đệ nhất phu nhân Kim Hea-kyung đeo trong chuyến thăm Mỹ đã tạo ra một cơn sốt tại Hàn Quốc."
+    },
+    {
+     "t": "Vòng tay và đồng hồ của Đệ nhất phu nhân Hàn Quốc gây 'bão' mạng xã hội",
+     "u": "https://cafef.vn/vong-tay-va-dong-ho-cua-de-nhat-phu-nhan-han-quoc-gay-bao-mang-xa-hoi-188261224085017558.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 08:50",
+     "c": "kd",
+     "m": "Các mẫu đồng hồ và vòng tay 'bình dân' được Đệ nhất phu nhân Kim Hea-kyung đeo trong chuyến thăm Mỹ đã tạo ra một cơn sốt tại Hàn Quốc."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Mỹ, Trung Quốc gia hạn đình chiến thương mại thêm 6 tháng",
+   "diem": 20,
+   "c": "tg",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Mỹ",
+    "Trung Quốc",
+    "Busan",
+    "Trump",
+    "Reuters"
    ],
    "k": [
     "Xung đột & an ninh",
-    "Đại hội & nhân sự cấp cao"
+    "Xuất nhập khẩu"
    ],
    "bai": [
     {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương gặp mặt thanh niên quân đội tiêu biểu",
-     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-bi-thu-quan-uy-trung-uong-gap-mat-thanh-nien-quan-doi-tieu-bieu-100261222143834539.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 17:14",
-     "c": "ct",
-     "m": "Chiều 22-12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương gặp mặt 350 thanh niên quân đội tiêu biểu trong toàn quân năm 2026."
+     "t": "Mỹ, Trung Quốc gia hạn đình chiến thương mại thêm 6 tháng",
+     "u": "https://dantri.com.vn/the-gioi/my-trung-quoc-gia-han-dinh-chien-thuong-mai-them-6-thang-20261224054615329.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-24 05:47",
+     "c": "tg",
+     "m": "(Dân trí) - Mỹ và Trung Quốc nhất trí gia hạn thêm 6 tháng đối với thỏa thuận thương mại Busan đến ngày 10/7/2027."
     },
     {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp đại biểu Giáo hội Công giáo Việt Nam",
-     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-100261222180735212.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 18:45",
-     "c": "ct",
-     "m": "Trong không khí đón mừng lễ Giáng sinh và chào đón năm mới 2027, chiều 22-12, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp đại biểu Giáo hội Công giáo Việt Nam."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp các đại biểu Giáo hội Công giáo Việt Nam",
-     "u": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-cac-dai-bieu-giao-hoi-cong-giao-viet-nam-185261222184103336.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-22 18:55",
-     "c": "ct",
-     "m": "Tinh thần đoàn kết, gắn bó và đồng hành cùng đất nước của đồng bào Công giáo là tài sản quý của khối đại đoàn kết toàn dân tộc, cần tiếp tục được phát huy trong sự nghiệp xây dựng và phát triển đất nước."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp mặt thanh niên quân đội tiêu biểu",
-     "u": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-185261222192840241.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-22 20:00",
-     "c": "ct",
-     "m": "Chiều 22.12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy T.Ư, gặp mặt thanh niên quân đội tiêu biểu năm 2026."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Đặt trọn niềm tin vào tuổi trẻ quân đội",
-     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-dat-tron-niem-tin-vao-tuoi-tre-quan-doi-10026122218334205.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-22 20:19",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh tuổi trẻ quân đội phải hội tụ ba phẩm chất: trung thành, tinh thông, tiên phong, đồng thời ông đặt niềm tin, kỳ vọng vào thế hệ trẻ trong xây dựng quân đội hiện đại, sẵn sàng đảm nhận những trọng trách lớn trong tương lai."
-    },
-    {
-     "t": "'Quân đội hiện đại phải có con người hiện đại'",
-     "u": "https://vnexpress.net/quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-22 20:40",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh Quân đội hiện đại phải có con người hiện đại, vũ khí có thể mua, công nghệ có thể chuyển giao nhưng trí tuệ, bản lĩnh cần tự rèn luyện."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại phải có con người hiện đại",
-     "u": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-5159048.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-22 20:40",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh xây dựng quân đội hiện đại trước hết phải có con người hiện đại, bởi vũ khí có thể mua sắm, công nghệ có thể chuyển giao, nhưng trí tuệ, bản lĩnh phải tự rèn luyện."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Quân đội hiện đại trước hết phải có con người hiện đại",
-     "u": "https://vietnamnet.vn/quan-doi-hien-dai-truoc-het-phai-co-con-nguoi-hien-dai-2587635.html",
+     "t": "Mỹ - Trung Quốc gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng",
+     "u": "https://vietnamnet.vn/my-trung-quoc-gia-han-thoa-thuan-dinh-chien-thuong-mai-2588051.html",
      "s": "vietnamnet.vn",
-     "d": "2026-12-22 22:18",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước nhấn mạnh, Quân đội hiện đại trước hết phải có con người hiện đại. Vũ khí có thể mua sắm, công nghệ có thể chuyển giao, nhưng việc rèn luyện trí tuệ, bản lĩnh và ý chí chiến đấu thì không ai có thể làm thay."
+     "d": "2026-12-24 06:20",
+     "c": "tg",
+     "m": "Mỹ và Trung Quốc đã đồng ý gia hạn thỏa thuận thương mại song phương thêm 6 tháng, qua đó kéo dài thời hạn hết hiệu lực của Thỏa thuận Busan sang ngày 10/7/2027."
+    },
+    {
+     "t": "Mỹ - Trung gia hạn thỏa thuận ngừng chiến thương mại thêm 6 tháng",
+     "u": "https://cafef.vn/my-trung-gia-han-thoa-thuan-ngung-chien-thuong-mai-them-6-thang-188261224093553147.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 09:35",
+     "c": "kd",
+     "m": "Chính quyền Tổng thống Donald Trump thông báo Mỹ và Trung Quốc nhất trí gia hạn thỏa thuận ngừng chiến thương mại thêm 6 tháng."
+    },
+    {
+     "t": "Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại",
+     "u": "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-24 12:53",
+     "c": "kd",
+     "m": "Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái."
+    },
+    {
+     "t": "Mỹ-Trung Quốc gia hạn đình chiến thương mại",
+     "u": "https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 14:52",
+     "c": "tg",
+     "m": "Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Việt Nam và UAE trao đổi kinh nghiệm hàng không, khảo sát dự án Gia Bình",
+   "diem": 17,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "UAE",
+    "Gia Bình",
+    "Bộ Công an",
+    "Dubai Airports"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Việt Nam và UAE trao đổi kinh nghiệm hàng không, khảo sát dự án Gia Bình",
+     "u": "https://vietnamnet.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-hang-khong-khao-sat-du-an-gia-binh-2587836.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-23 14:30",
+     "c": "kd",
+     "m": "Trong hai ngày 12–13/12/2026, đại diện Việt Nam và UAE trao đổi kinh nghiệm hàng không, tập trung vào quản lý, ứng dụng công nghệ và nâng cao hiệu quả vận hành. Đoàn chuyên gia UAE cũng khảo sát thực tế dự án sân bay Gia Bình."
+    },
+    {
+     "t": "Việt Nam – UAE tăng cường trao đổi kinh nghiệm hàng không, gắn với phát triển sân bay Gia Bình",
+     "u": "https://tuoitre.vn/viet-nam-uae-tang-cuong-trao-doi-kinh-nghiem-hang-khong-gan-voi-phat-trien-san-bay-gia-binh-100261223144146279.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-23 15:00",
+     "c": "kd",
+     "m": "Trong khuôn khổ chuyến làm việc, đoàn chuyên gia UAE cũng có chuyến thăm thực tế dự án Cảng hàng không quốc tế Gia Bình, tìm hiểu khái quát về dự án và định hướng phát triển trong thời gian tới."
+    },
+    {
+     "t": "Việt Nam và UAE trao đổi kinh nghiệm, phát triển Cảng hàng không quốc tế Gia Bình",
+     "u": "https://thanhnien.vn/viet-nam-va-uae-trao-doi-kinh-nghiem-phat-trien-cang-hang-khong-quoc-te-gia-binh-185261223154247832.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-23 15:34",
+     "c": "kd",
+     "m": "Trong hai ngày 12 - 13.12.2026, chương trình trao đổi, chia sẻ kinh nghiệm giữa đại diện Bộ Công an Việt Nam, các đơn vị liên quan và đoàn chuyên gia Các tiểu vương quốc Ả Rập Thống nhất (UAE), gồm đại diện Dubai Airports và dnata, cùng Công ty cổ phần Hạ tầng Hàng không Masterise (MAI), được tổ chứ"
+    },
+    {
+     "t": "Việt Nam - UAE trao đổi kinh nghiệm hàng không, hướng tới phát triển sân bay Gia Bình",
+     "u": "https://cafef.vn/viet-nam-uae-trao-doi-kinh-nghiem-hang-khong-huong-toi-phat-trien-san-bay-gia-binh-188261224092948446.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 10:00",
+     "c": "kd",
+     "m": "Trong hai ngày 12-13/12/2026, chương trình trao đổi, chia sẻ kinh nghiệm giữa đại diện Bộ Công an Việt Nam, các đơn vị liên quan và đoàn chuyên gia Các Tiểu vương quốc Ả Rập Thống nhất (UAE), gồm đại diện Dubai Airports và dnata, cùng Công ty Cổ phần Hạ tầng Hàng không Masterise (MAI), được tổ chức "
+    }
+   ]
+  },
+  {
+   "tieu_de": "MB được thành lập ngân hàng thành viên tại Trung tâm tài chính quốc tế",
+   "diem": 17,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "thanhnien.vn",
+    "vietnamplus.vn",
+    "znews.vn"
+   ],
+   "e": [
+    "Techcombank",
+    "MB",
+    "Techcombank International",
+    "HOSE",
+    "TCB",
+    "MB Global"
+   ],
+   "k": [
+    "FDI & đầu tư",
+    "Hội nhập kinh tế & FTA",
+    "Ngân hàng & lãi suất"
+   ],
+   "bai": [
+    {
+     "t": "MB được thành lập ngân hàng thành viên tại Trung tâm tài chính quốc tế",
+     "u": "https://www.vietnamplus.vn/mb-duoc-thanh-lap-ngan-hang-thanh-vien-tai-trung-tam-tai-chinh-quoc-te-post1156620.vnp",
+     "s": "vietnamplus.vn",
+     "d": "2026-12-24 19:15",
+     "c": "kd",
+     "m": "MB được cấp phép thành lập MB Global tại VIFC-HCMC với vốn điều lệ 3.000 tỷ đồng, đánh dấu bước tiến trong chiến lược Go Global và kết nối tài chính quốc tế. Đánh thức vốn nội, khơi thông vốn ngoại và \"cầu nối\" công nghệ Trung tâm tài chính Quốc tế Thành phố Hồ Chí Minh công bố 10 thành viên đầu tiê"
+    },
+    {
+     "t": "Techcombank International được chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
+     "u": "https://thanhnien.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-185261224193144919.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 19:23",
+     "c": "kd",
+     "m": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam (Techcombank, HOSE: TCB) công bố đã được cơ quan có thẩm quyền chấp thuận thành lập Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International), ngân hàng do Techcombank sở hữu 100% vốn, sẽ hoạt động tại Trung tâm Tài chính Quốc tế tại Việt Nam (V"
+    },
+    {
+     "t": "Ngân hàng đầu tiên công bố đã nhận giấy phép chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
+     "u": "https://cafebiz.vn/ngan-hang-dau-tien-cong-bo-da-nhan-giay-phep-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-17626122419245295.chn",
+     "s": "cafebiz.vn",
+     "d": "2026-12-24 19:24",
+     "c": "kd",
+     "m": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam (Techcombank, HOSE: TCB) công bố đã được cơ quan có thẩm quyền chấp thuận thành lập Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International), ngân hàng do Techcombank sở hữu 100% vốn, sẽ hoạt động tại Trung tâm Tài chính Quốc tế tại Việt Nam (V"
+    },
+    {
+     "t": "Ngân hàng Việt Nam đầu tiên vào Trung tâm Tài chính quốc tế",
+     "u": "https://znews.vn/ngan-hang-viet-nam-dau-tien-vao-trung-tam-tai-chinh-quoc-te-post1705727.html",
+     "s": "znews.vn",
+     "d": "2026-12-25 00:00",
+     "c": "kd",
+     "m": "MB và Techcombank liên tiếp được chấp thuận thành lập ngân hàng 100% vốn trong nước tại Trung tâm Tài chính quốc tế Việt Nam, với vốn điều lệ cùng ở mức 3.000 tỷ đồng."
+    }
+   ]
+  },
+  {
+   "tieu_de": "SpaceX thừa nhận áp hạn chế với Starlink ở Ukraine",
+   "diem": 16,
+   "c": "tg",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "SpaceX",
+    "Starlink",
+    "Ukraine",
+    "Musk"
+   ],
+   "k": [
+    "Xung đột & an ninh"
+   ],
+   "bai": [
+    {
+     "t": "SpaceX thừa nhận áp hạn chế với Starlink ở Ukraine",
+     "u": "https://vnexpress.net/spacex-thua-nhan-ap-han-che-voi-starlink-o-ukraine-5159521.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-24 07:12",
+     "c": "tg",
+     "m": "Công ty SpaceX của Elon Musk thừa nhận đã hạn chế quyền truy cập của Ukraine vào mạng Internet vệ tinh Starlink hồi giữa tháng 10."
+    },
+    {
+     "t": "SpaceX lần đầu tiết lộ lý do hạn chế tốc độ Starlink ở Ukraine",
+     "u": "https://tuoitre.vn/spacex-lan-dau-tiet-lo-ly-do-han-che-toc-do-starlink-o-ukraine-100261224070421128.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-24 07:54",
+     "c": "tg",
+     "m": "SpaceX lần đầu thừa nhận và tiết lộ lý do hạn chế tốc độ Internet vệ tinh Starlink ở Ukraine là vì nghi ngờ dịch vụ này bị sử dụng trái phép cho các hoạt động quân sự bằng drone."
+    },
+    {
+     "t": "SpaceX lên tiếng về việc hạn chế kết nối cho quân đội Ukraine",
+     "u": "https://dantri.com.vn/the-gioi/spacex-len-tieng-ve-viec-han-che-ket-noi-cho-quan-doi-ukraine-20261224073540185.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-24 08:38",
+     "c": "tg",
+     "m": "(Dân trí) - Công ty SpaceX của tỷ phú Elon Musk tuyên bố giới hạn tốc độ dịch vụ Starlink tại Ukraine do việc sử dụng thiết bị bay không người lái trái phép."
+    },
+    {
+     "t": "SpaceX lần đầu thừa nhận hạn chế Ukraine sử dụng Starlink",
+     "u": "https://thanhnien.vn/spacex-lan-dau-thua-nhan-han-che-ukraine-su-dung-starlink-185261224083429907.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 08:48",
+     "c": "tg",
+     "m": "Tập đoàn SpaceX của tỉ phú Elon Musk lần đầu xác nhận đã áp đặt các hạn chế đối với hệ thống liên lạc vệ tinh Starlink tại Ukraine hồi tháng 10."
+    }
+   ]
+  },
+  {
+   "tieu_de": "\"Vụ ly hôn thế kỷ\" tại Hàn Quốc: Tỷ phú phải chia cho vợ cũ 706 triệu USD",
+   "diem": 16,
+   "c": "tg",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "Hàn Quốc",
+    "AI",
+    "SK Chey Tae Won"
+   ],
+   "k": [
+    "Khoa học công nghệ & chuyển đổi số"
+   ],
+   "bai": [
+    {
+     "t": "\"Vụ ly hôn thế kỷ\" tại Hàn Quốc: Tỷ phú phải chia cho vợ cũ 706 triệu USD",
+     "u": "https://dantri.com.vn/the-gioi/vu-ly-hon-the-ky-tai-han-quoc-ty-phu-phai-chia-cho-vo-cu-706-trieu-usd-20261224112056148.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-24 13:17",
+     "c": "tg",
+     "m": "(Dân trí) - Tòa án Tối cao Hàn Quốc hôm 24/12 yêu cầu một tỷ phú ngành chip AI trả cho vợ cũ 706 triệu USD theo phán quyết phân chia tài sản sau ly hôn."
+    },
+    {
+     "t": "'Vụ ly hôn thế kỷ' tại Hàn Quốc khép lại với thỏa thuận 700 triệu USD",
+     "u": "https://vietnamnet.vn/vu-ly-hon-the-ky-tai-han-quoc-khep-lai-voi-thoa-thuan-khung-2588209.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-24 14:24",
+     "c": "tg",
+     "m": "Cuộc chiến ly hôn căng thẳng liên quan đến chủ tịch một trong những tập đoàn lớn nhất Hàn Quốc đã đến hồi kết sau khi tòa án tối cao nước này bác đơn kháng cáo của ông về thỏa thuận phân chia tài sản với vợ cũ."
+    },
+    {
+     "t": "Phán quyết cuối cùng 'vụ ly hôn thế kỷ' ở Hàn Quốc: Tỉ phú trả vợ cũ 706 triệu USD",
+     "u": "https://tuoitre.vn/phan-quyet-cuoi-cung-vu-ly-hon-the-ky-o-han-quoc-ti-phu-tra-vo-cu-706-trieu-usd-100261224145753298.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-24 15:09",
+     "c": "tg",
+     "m": "Tòa án tối cao Hàn Quốc buộc Chủ tịch SK Chey Tae Won trả vợ cũ 706 triệu USD, khép lại \"vụ ly hôn thế kỷ\"."
+    },
+    {
+     "t": "'Vụ ly hôn thế kỷ' tại Hàn Quốc khép lại với thỏa thuận 700 triệu USD",
+     "u": "https://cafef.vn/vu-ly-hon-the-ky-tai-han-quoc-khep-lai-voi-thoa-thuan-700-trieu-usd-188261224194213394.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 19:41",
+     "c": "kd",
+     "m": "Cuộc chiến ly hôn căng thẳng liên quan đến chủ tịch một trong những tập đoàn lớn nhất Hàn Quốc đã đến hồi kết sau khi tòa án tối cao nước này bác đơn kháng cáo của ông về thỏa thuận phân chia tài sản với vợ cũ."
     }
    ]
   },
   {
    "tieu_de": "TPHCM có quyết định quan trọng về nhà ở xã hội",
-   "diem": 14,
-   "c": "vl",
+   "diem": 15,
+   "c": "kd",
    "nguon": [
     "cafef.vn",
     "thanhnien.vn",
@@ -604,7 +621,9 @@
     "TP HCM",
     "Phú Định",
     "Chánh Hu",
-    "TNHH Mọ"
+    "TNHH Mọ",
+    "Hà Nội",
+    "Tiên Dương"
    ],
    "k": [
     "Bất động sản",
@@ -634,174 +653,159 @@
      "d": "2026-12-23 19:19",
      "c": "vl",
      "m": "Với hộ gia đình có từ 3 người phụ thuộc trở lên, mức thu nhập tối đa để mua nhà ở xã hội TP.HCM được nâng lên 30 triệu đồng/tháng đối với người độc thân."
+    },
+    {
+     "t": "Sức hấp dẫn của nhà ở xã hội Viglacera",
+     "u": "https://thanhnien.vn/suc-hap-dan-cua-nha-o-xa-hoi-viglacera-185261203163208021.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-24 18:00",
+     "c": "kd",
+     "m": ""
+    },
+    {
+     "t": "Viglacera sắp mở bán 2.633 căn nhà ở xã hội ở Hà Nội với giá gần 30 triệu/m2",
+     "u": "https://cafef.vn/viglacera-sap-mo-ban-2633-can-nha-o-xa-hoi-o-ha-noi-voi-gia-gan-30-trieu-m2-188261224231858638.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 23:18",
+     "c": "kd",
+     "m": "Từ quý I/2027, người dân có thể nộp hồ sơ đăng ký tại dự án Tiên Dương 1, xã Phúc Thịnh. Giá bán tạm tính là 29,868 triệu đồng/m2."
     }
    ]
   },
   {
-   "tieu_de": "Giá vàng miếng SJC giảm 1 triệu đồng/lượng sau nhiều ngày đi ngang",
-   "diem": 13,
+   "tieu_de": "Giá vàng có 'lội ngược dòng' trong năm 2027?",
+   "diem": 14,
    "c": "kd",
    "nguon": [
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
+    "baoquocte.vn",
+    "cafef.vn",
+    "dantri.com.vn"
    ],
    "e": [
+    "Fed",
+    "Mỹ",
+    "PCE",
     "SJC",
-    "Mỹ"
+    "BTMC",
+    "Phú Quý"
    ],
    "k": [
+    "Giá cả & năng lượng",
+    "Kinh tế toàn cầu",
+    "Ngân hàng & lãi suất",
     "Tỷ giá & vàng"
    ],
    "bai": [
     {
-     "t": "Giá vàng miếng SJC giảm 1 triệu đồng/lượng sau nhiều ngày đi ngang",
-     "u": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-giam-1-trieu-dongluong-sau-nhieu-ngay-di-ngang-20261222081356017.htm",
+     "t": "Giá vàng có 'lội ngược dòng' trong năm 2027?",
+     "u": "https://cafef.vn/gia-vang-co-loi-nguoc-dong-trong-nam-2027-188261223114148822.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-23 13:41",
+     "c": "kd",
+     "m": "Triển vọng phục hồi của giá vàng trong năm 2027 đang phụ thuộc lớn vào thời điểm các ngân hàng trung ương trên thế giới đảo chiều chính sách tiền tệ, đặc biệt là Cục Dự trữ Liên bang Mỹ (Fed)."
+    },
+    {
+     "t": "Tối 23/12, giá vàng giảm nhanh khi thước đo lạm phát Fed vẫn neo cao",
+     "u": "https://dantri.com.vn/kinh-doanh/toi-2312-gia-vang-giam-nhanh-khi-thuoc-do-lam-phat-fed-van-neo-cao-20261223212007111.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-22 10:13",
+     "d": "2026-12-23 22:06",
      "c": "kd",
-     "m": "(Dân trí) - Sau nhiều phiên đi ngang, vàng miếng SJC giảm 1 triệu đồng mỗi chiều xuống 134,5 triệu đồng/lượng bán ra trong bối cảnh lợi suất trái phiếu Mỹ neo cao."
+     "m": "(Dân trí) - Giá vàng thế giới thủng mốc 3.600 USD, lùi sâu về 3.580 USD/ounce ngay sau loạt dữ liệu kinh tế Mỹ tháng 11 trái chiều: đơn hàng lâu bền giảm sâu 1,6%, còn lạm phát PCE vẫn neo ở mức 3,8%."
     },
     {
-     "t": "Giá vàng hôm nay 22/12: Vàng miếng SJC và vàng nhẫn đồng loạt lao dốc",
-     "u": "https://vietnamnet.vn/gia-vang-hom-nay-22-12-the-gioi-giam-vang-sjc-quay-dau-2587279.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-22 13:51",
+     "t": "Giá vàng bạc 24/12: SJC, BTMC, Phú Quý neo cao, một thương hiệu \"ngược dòng\" mua vào cao kỷ lục",
+     "u": "https://cafef.vn/gia-vang-bac-24-12-sjc-btmc-phu-quy-neo-cao-mot-thuong-hieu-nguoc-dong-mua-vao-cao-ky-luc-188261224111943408.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-24 13:08",
      "c": "kd",
-     "m": "Giá vàng trong nước mở cửa phiên giao dịch ngày 22/12 giảm mạnh. Vàng miếng SJC và vàng nhẫn đồng loạt mất 1 triệu đồng/lượng, giá bán lần lượt xuống 134,5 triệu đồng và 134,3 triệu đồng/lượng."
+     "m": "Chênh lệch giá vàng tại thương hiệu này thu hẹp về 1,5 triệu đồng/lượng."
     },
     {
-     "t": "Giá vàng hôm nay 23-12: Vàng miếng, vàng nhẫn cùng giảm 1 triệu đồng/lượng",
-     "u": "https://tuoitre.vn/gia-vang-hom-nay-23-12-vang-mieng-vang-nhan-cung-giam-1-trieu-dong-luong-100261223063639878.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-23 07:20",
+     "t": "Giá vàng hôm nay 25 12 2026 khó tăng trước kỳ nghỉ lễ cuối năm khả năng lội ngược dòng trong năm 2027",
+     "u": "https://baoquocte.vn/gia-vang-hom-nay-25-12-2026-kho-tang-truoc-ky-nghi-le-cuoi-nam-kha-nang-loi-nguoc-dong-trong-nam-2027-485365.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-24 21:36",
      "c": "kd",
-     "m": "Giá vàng thế giới có lúc giảm xuống dưới 3.570 USD/ounce trước khi hồi phục vào rạng sáng 23-12. Trong nước, giá vàng miếng SJC và vàng nhẫn đồng loạt giảm 1 triệu đồng/lượng."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
-   "diem": 13,
-   "c": "kd",
-   "nguon": [
-    "dantri.com.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Bộ Tài chính",
-    "VAT",
-    "GTGT"
-   ],
-   "k": [
-    "Giá cả & năng lượng",
-    "Thương mại & thuế quan",
-    "Xuất nhập khẩu"
-   ],
-   "bai": [
-    {
-     "t": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
-     "u": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-23 14:10",
-     "c": "kd",
-     "m": "Sau 9 tháng không áp thuế VAT, Bộ Tài chính đề xuất thu lại mức 10% với xăng dầu từ đầu năm 2027, đồng thời giữ thuế môi trường 0 đồng đến hết quý I."
-    },
-    {
-     "t": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
-     "u": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-23 15:25",
-     "c": "kd",
-     "m": "(Dân trí) - Bộ Tài chính đề xuất khôi phục thuế giá trị gia tăng (VAT) 10% với xăng, dầu từ đầu năm 2027; tiếp tục áp dụng thuế bảo vệ môi trường ở mức 0 đồng/lít. Với hai phương án, giá xăng, dầu tăng ra sao?"
-    },
-    {
-     "t": "Xăng, dầu có thể chịu thuế VAT 10% trở lại từ ngày 1/1/2027",
-     "u": "https://vietnamnet.vn/xang-dau-co-the-chiu-thue-vat-10-tro-lai-tu-ngay-1-1-2027-2587903.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-23 18:14",
-     "c": "kd",
-     "m": "Bộ Tài chính đề xuất từ ngày 1/1/2027 khôi phục thuế giá trị gia tăng (GTGT) 10% đối với xăng, dầu và nhiên liệu bay; đồng thời kéo dài chính sách thuế nhập khẩu ưu đãi 0% và thuế bảo vệ môi trường 0 đồng đến hết tháng 3/2027."
+     "m": "Giá vàng hôm nay 25 12 2026 phục hồi không chắc chắn các chuyên gia có chung nhận định khó tăng trước kỳ nghỉ lễ cuối năm Giá vàng trong nước đảo chiều mạnh trong ngày chênh lệch giữa giá mua vào và bán ra nới rộng từ 4 5 1 triệu đồng lượng"
     }
    ]
   }
  ],
  "tang": [
   {
+   "ten": "Mau",
+   "gan_day": 9,
+   "nen": 0.2
+  },
+  {
    "ten": "SpaceX",
-   "gan_day": 24,
-   "nen": 0.9
+   "gan_day": 20,
+   "nen": 1.7
   },
   {
    "ten": "Starship",
-   "gan_day": 17,
-   "nen": 0.4
+   "gan_day": 13,
+   "nen": 0.8
   },
   {
-   "ten": "Ngô Phương Ly",
-   "gan_day": 11,
-   "nen": 0.0
-  },
-  {
-   "ten": "Musk",
-   "gan_day": 14,
-   "nen": 0.5
-  },
-  {
-   "ten": "Việc vận tải & giao hàng",
-   "gan_day": 16,
-   "nen": 1.1
-  },
-  {
-   "ten": "Thái Lan",
-   "gan_day": 19,
-   "nen": 1.6
-  },
-  {
-   "ten": "Anutin Charnvirakul",
+   "ten": "VAT",
    "gan_day": 7,
    "nen": 0.0
   },
   {
-   "ten": "Vũ trụ & thiên văn",
-   "gan_day": 33,
-   "nen": 3.9
+   "ten": "Airbus A321",
+   "gan_day": 7,
+   "nen": 0.0
   },
   {
-   "ten": "Đắk Lắk",
-   "gan_day": 11,
+   "ten": "Cà Mau",
+   "gan_day": 12,
    "nen": 0.8
   },
   {
-   "ten": "Doanh nghiệp & thương vụ",
-   "gan_day": 49,
-   "nen": 7.1
+   "ten": "Musk",
+   "gan_day": 13,
+   "nen": 1.1
   },
   {
-   "ten": "Thăng Long",
+   "ten": "Bamboo Airways",
+   "gan_day": 7,
+   "nen": 0.1
+  },
+  {
+   "ten": "NHNN",
    "gan_day": 6,
    "nen": 0.0
   },
   {
-   "ten": "Hộ kinh doanh & lập nghiệp",
-   "gan_day": 46,
-   "nen": 6.9
+   "ten": "Noel",
+   "gan_day": 13,
+   "nen": 1.2
   },
   {
-   "ten": "Đặng Lê Nguyên Vũ",
+   "ten": "Cục Thuế",
+   "gan_day": 8,
+   "nen": 0.4
+  },
+  {
+   "ten": "Đắk Lắk",
+   "gan_day": 11,
+   "nen": 1.0
+  },
+  {
+   "ten": "ACV",
    "gan_day": 7,
-   "nen": 0.2
-  },
-  {
-   "ten": "Chứng khoán",
-   "gan_day": 71,
-   "nen": 11.4
+   "nen": 0.3
   },
   {
    "ten": "Xuất nhập khẩu",
-   "gan_day": 48,
-   "nen": 7.4
+   "gan_day": 52,
+   "nen": 8.8
+  },
+  {
+   "ten": "Doanh nghiệp & thương vụ",
+   "gan_day": 51,
+   "nen": 8.6
   }
  ]
 }

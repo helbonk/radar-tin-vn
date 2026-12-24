@@ -1,5 +1,47 @@
 [
  {
+  "t": "Senior Manager, Market Access and Licensing, Asia",
+  "cty": "E-SPACE",
+  "u": "https://himalayas.app/companies/e-space/jobs/senior-manager-market-access-and-licensing-asia",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Khác",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-24",
+  "het": "2027-02-22"
+ },
+ {
+  "t": "Junior Analyst, Healthcare Strategic Insights (Vietnam)",
+  "cty": "Oxford Economics GmbH",
+  "u": "https://himalayas.app/companies/oxford-economics-gmbh/jobs/junior-analyst-healthcare-strategic-insights-vietnam",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Marketing",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-24",
+  "het": "2027-02-22"
+ },
+ {
+  "t": "Account Executive - APAC",
+  "cty": "Alpaca",
+  "u": "https://himalayas.app/companies/alpaca/jobs/account-executive-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-24",
+  "het": "2027-02-22"
+ },
+ {
   "t": "Senior React Full-stack Developer",
   "cty": "lemon.io",
   "u": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer-2233967012",
@@ -12,6 +54,48 @@
   "tv": false,
   "d": "2026-12-23",
   "het": "2027-01-21"
+ },
+ {
+  "t": "Senior Asset's Illustrator (Freelance)",
+  "cty": "bored panda",
+  "u": "https://himalayas.app/companies/jobs-boredpanda/jobs/senior-asset-s-illustrator-freelance",
+  "loai": "Contractor",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Design",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-23",
+  "het": "2027-02-21"
+ },
+ {
+  "t": "Sales Director (B2G, Law Enforcement - APAC)",
+  "cty": "TRG Research and Development",
+  "u": "https://himalayas.app/companies/trg-research-and-development/jobs/sales-director-b2g-law-enforcement-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Director"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-23",
+  "het": "2027-02-21"
+ },
+ {
+  "t": "Vietnam I Senior Analytics Engineer",
+  "cty": "Infinite Lambda",
+  "u": "https://himalayas.app/companies/infinite-lambda/jobs/vietnam-i-senior-analytics-engineer",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Data Science",
+  "luong": "45.000.000–60.000.000 VND/tháng",
+  "tv": false,
+  "d": "2026-12-23",
+  "het": "2027-02-21"
  },
  {
   "t": "Senior Product Marketing Manager",
@@ -70,20 +154,6 @@
   "het": "2027-02-21"
  },
  {
-  "t": "Account Executive (APAC - Mandarin speaker)",
-  "cty": "Respond.io",
-  "u": "https://himalayas.app/companies/respond-io/jobs/account-executive-apac-mandarin-speaker",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-23",
-  "het": "2027-02-21"
- },
- {
   "t": "Marketing Specialist - APAC",
   "cty": "Mindtools Kineo",
   "u": "https://himalayas.app/companies/mindtools-kineo/jobs/marketing-specialist-apac",
@@ -96,20 +166,6 @@
   "tv": false,
   "d": "2026-12-22",
   "het": "2027-02-20"
- },
- {
-  "t": "Product Security Engineer - Junior+",
-  "cty": "Banco Plata, S.A., Institución de Banca Múltiple",
-  "u": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-21",
-  "het": "2027-02-19"
  },
  {
   "t": "Sales Manager - Vietnam",
@@ -177,6 +233,20 @@
    "Mid-level"
   ],
   "nhom": "Khác",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-20",
+  "het": "2027-02-18"
+ },
+ {
+  "t": "Customer Success Manager (Sales - APAC)",
+  "cty": "Classe365",
+  "u": "https://himalayas.app/companies/classe365/jobs/customer-success-manager-sales-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
   "luong": "",
   "tv": false,
   "d": "2026-12-20",
@@ -308,6 +378,20 @@
   "tv": false,
   "d": "2026-12-20",
   "het": "2026-12-31"
+ },
+ {
+  "t": "CPT-11837 Executive & Operations Virtual Assistant",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-20",
+  "het": "2027-02-18"
  },
  {
   "t": "GE Vernova Commercial Development Program - Vietnam - 2027",
@@ -521,6 +605,118 @@
   "het": "2027-02-15"
  },
  {
+  "t": "Lead Engineer - AI Payments App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-payments-app-4992764762",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Data Science",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Engineering Manager - AI-Native Email App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-ai-native-email-app-5610161919",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Engineering Manager",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-910808997",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Engineering Manager - Stock Trading App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-stock-trading-app-2046848060",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Lead Engineer - Wealth Management App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-wealth-management-app-2737665673",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Investment Analyst",
+  "cty": "The Studio",
+  "u": "https://himalayas.app/companies/utopia-studio/jobs/investment-analyst",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Finance",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Lead Engineer (Vietnam)",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-vietnam",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Technical Product Manager - AI Finance",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-finance-1501248744",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
   "t": "Python Finance Developer (100% Remote)",
   "cty": "UBQ Group",
   "u": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-2025964371",
@@ -529,6 +725,20 @@
    "Mid-level"
   ],
   "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-17",
+  "het": "2027-02-15"
+ },
+ {
+  "t": "Lead Engineer - AI-Native Email App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-native-email-app-390155513",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Data Science",
   "luong": "",
   "tv": false,
   "d": "2026-12-17",
@@ -549,20 +759,6 @@
   "het": "2027-02-15"
  },
  {
-  "t": "Regional Lead, Asia, ASIF Program, BFA Global",
-  "cty": "BFA Global",
-  "u": "https://himalayas.app/companies/bfa-global/jobs/regional-lead-asia-asif-program-bfa-global",
-  "loai": "Temporary",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Product",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
   "t": "Matchmaker (Remote)",
   "cty": "Settled Love",
   "u": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
@@ -576,20 +772,6 @@
   "tv": false,
   "d": "2026-12-17",
   "het": "2027-01-13"
- },
- {
-  "t": "Investment Analyst",
-  "cty": "The Studio",
-  "u": "https://himalayas.app/companies/utopia-studio/jobs/investment-analyst",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Finance",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
  },
  {
   "t": "Freelance Transcriptionist - Vietnamese (Vietnam)",
@@ -747,20 +929,6 @@
   "het": "2027-01-09"
  },
  {
-  "t": "Performance Marketer (Mainstream) – Consumer Subscription App",
-  "cty": "RMG Talent",
-  "u": "https://himalayas.app/companies/rmg-talent/jobs/performance-marketer-mainstream-consumer-subscription-app",
-  "loai": "Contractor",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Marketing",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-16",
-  "het": "2027-02-14"
- },
- {
   "t": "Sharepoint Platform Engineer",
   "cty": "World Vision",
   "u": "https://himalayas.app/companies/world-vision/jobs/sharepoint-platform-engineer",
@@ -775,32 +943,18 @@
   "het": "2027-02-12"
  },
  {
-  "t": "Human Centered Design Engineer",
-  "cty": "WRS Health",
-  "u": "https://himalayas.app/companies/wrs-health/jobs/human-centered-design-engineer-5504130884",
-  "loai": "Contractor",
+  "t": "Regional Finance & Operations Manager (Southeast Asia)",
+  "cty": "Turnkey Consulting",
+  "u": "https://himalayas.app/companies/turnkey-consulting/jobs/regional-finance-operations-manager-southeast-asia",
+  "loai": "Full Time",
   "cap": [
-   "Mid-level"
+   "Senior"
   ],
-  "nhom": "Design",
+  "nhom": "Finance",
   "luong": "",
   "tv": false,
   "d": "2026-12-14",
-  "het": "2027-02-11"
- },
- {
-  "t": "AI Engineer",
-  "cty": "WRS Health",
-  "u": "https://himalayas.app/companies/wrs-health/jobs/ai-engineer-7829871009",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Data Science",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-14",
-  "het": "2027-02-11"
+  "het": "2027-02-12"
  },
  {
   "t": "Sales Development Representatives Bilinguals (Vietnamese)_100%Remote",
@@ -846,20 +1000,6 @@
   "het": "2027-02-11"
  },
  {
-  "t": "Freelance English into Tajik - Technical",
-  "cty": "TransPerfect",
-  "u": "https://himalayas.app/companies/transperfect/jobs/freelance-english-into-tajik-technical",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Content Creator",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-13",
-  "het": "2027-02-11"
- },
- {
   "t": "Freelance Virtual Microsoft and Zoom Technology Trainers | ASPAC and LATAM Regio",
   "cty": "Infopro Learning",
   "u": "https://himalayas.app/companies/infopro-learning/jobs/freelance-virtual-microsoft-and-zoom-technology-trainers-aspac-and-latam-regio",
@@ -868,6 +1008,105 @@
    "Mid-level"
   ],
   "nhom": "Khác",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Growth Operations Manager – RWA Perpetual Trading (Remote, Asia)",
+  "cty": "Glint Tech Solutions LLC",
+  "u": "https://himalayas.app/companies/glint-tech-solutions-llc/jobs/growth-operations-manager-rwa-perpetual-trading-remote-asia",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Khác",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Business Unit Head - Stock Trading App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-stock-trading-app-559633705",
+  "loai": "Full Time",
+  "cap": [
+   "Executive"
+  ],
+  "nhom": "Management",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Assistant Brand Manager (sewing/ quilting brand) | DTC E-commerce | 100% Remote",
+  "cty": "Foxelli Group",
+  "u": "https://himalayas.app/companies/foxelli-group/jobs/assistant-brand-manager-sewing-quilting-brand-dtc-e-commerce-100-remote",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level",
+   "Manager"
+  ],
+  "nhom": "Marketing",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Business Unit Head - AI Payments App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-ai-payments-app-3478442491",
+  "loai": "Full Time",
+  "cap": [
+   "Executive"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Business Unit Head - Wealth Management App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-wealth-management-app-9914592090",
+  "loai": "Full Time",
+  "cap": [
+   "Executive"
+  ],
+  "nhom": "Management",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Business Unit Head - AI Native Email App",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-ai-native-email-app-210704330",
+  "loai": "Full Time",
+  "cap": [
+   "Executive"
+  ],
+  "nhom": "Management",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-12",
+  "het": "2027-02-10"
+ },
+ {
+  "t": "Business Unit Head, Vietnam",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-vietnam-1772614445",
+  "loai": "Full Time",
+  "cap": [
+   "Executive"
+  ],
+  "nhom": "Management",
   "luong": "",
   "tv": false,
   "d": "2026-12-12",
@@ -902,38 +1141,9 @@
   "het": "2027-02-10"
  },
  {
-  "t": "Assistant Brand Manager (sewing/ quilting brand) | DTC E-commerce | 100% Remote",
-  "cty": "Foxelli Group",
-  "u": "https://himalayas.app/companies/foxelli-group/jobs/assistant-brand-manager-sewing-quilting-brand-dtc-e-commerce-100-remote",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level",
-   "Manager"
-  ],
-  "nhom": "Marketing",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
   "t": "Audio Data Collection Participant - Vietnamese language",
   "cty": "TSMG",
   "u": "https://himalayas.app/companies/tsmg/jobs/audio-data-collection-participant-vietnamese-language",
-  "loai": "Contractor",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Data Science",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-11",
-  "het": "2027-02-09"
- },
- {
-  "t": "Search Engine Evaluator - Vietnamese (Vietnam)",
-  "cty": "RWS Group",
-  "u": "https://himalayas.app/companies/rws-group/jobs/search-engine-evaluator-vietnamese-vietnam",
   "loai": "Contractor",
   "cap": [
    "Entry-level"
@@ -953,34 +1163,6 @@
    "Mid-level"
   ],
   "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-11",
-  "het": "2027-02-09"
- },
- {
-  "t": "Full Stack Engineer (China)",
-  "cty": "RemotePeople",
-  "u": "https://himalayas.app/companies/remote-people/jobs/full-stack-engineer-china",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-11",
-  "het": "2027-02-09"
- },
- {
-  "t": "Manager, Field Services - APJ",
-  "cty": "Element Biosciences",
-  "u": "https://himalayas.app/companies/element-biosciences/jobs/manager-field-services-apj",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Khác",
   "luong": "",
   "tv": false,
   "d": "2026-12-11",
@@ -1043,48 +1225,6 @@
   "het": "2027-02-08"
  },
  {
-  "t": "Senior Software Engineer (.Net ONE UEM)",
-  "cty": "Qode",
-  "u": "https://himalayas.app/companies/qode/jobs/senior-software-engineer-net-one-uem",
-  "loai": "Contractor",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-10",
-  "het": "2027-02-08"
- },
- {
-  "t": "Regional Sourcing Product Development Manager",
-  "cty": "The Wonderful Company",
-  "u": "https://himalayas.app/companies/the-wonderful-company/jobs/regional-sourcing-product-development-manager",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Product",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-10",
-  "het": "2027-02-08"
- },
- {
-  "t": "Institution Growth & Business Management Manager",
-  "cty": "OKX",
-  "u": "https://himalayas.app/companies/okx/jobs/institution-growth-business-management-manager",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-10",
-  "het": "2027-02-08"
- },
- {
   "t": "Virtual Assistant (Flex-Time) (Remote/Global)",
   "cty": "Motu Novu LLC",
   "u": "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
@@ -1141,46 +1281,32 @@
   "het": "2027-02-07"
  },
  {
-  "t": "Presale - APAC",
-  "cty": "LiveU",
-  "u": "https://himalayas.app/companies/liveu/jobs/presale-apac",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-09",
-  "het": "2027-02-07"
- },
- {
-  "t": "Account Executive (APAC)",
-  "cty": "Respond.io",
-  "u": "https://himalayas.app/companies/respond-io/jobs/account-executive-apac",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-09",
-  "het": "2027-02-07"
- },
- {
-  "t": "Data Center Design Lead, APAC",
-  "cty": "Nebius",
-  "u": "https://himalayas.app/companies/nebius/jobs/data-center-design-lead-apac",
+  "t": "Senior Business Analyst",
+  "cty": "People Profilers Vietnam",
+  "u": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-business-analyst",
   "loai": "Full Time",
   "cap": [
    "Senior"
   ],
-  "nhom": "Khác",
+  "nhom": "Data Science",
   "luong": "",
-  "tv": false,
-  "d": "2026-12-09",
-  "het": "2027-02-07"
+  "tv": true,
+  "d": "2026-12-08",
+  "het": "2027-01-05"
+ },
+ {
+  "t": "PLASTICS SALES EXECUTIVE (KSB SECTOR)",
+  "cty": "People Profilers Vietnam",
+  "u": "https://himalayas.app/companies/people-profilers-vietnam/jobs/plastics-sales-executive-ksb-sector",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-08",
+  "het": "2027-01-05"
  },
  {
   "t": "We are hiring Remote Freelance Native Language Teachers!",
@@ -1199,20 +1325,6 @@
   "het": "2027-01-06"
  },
  {
-  "t": "Clinical Psychologist/Counsellor - Bac Ninh, Vietnam",
-  "cty": "intellect",
-  "u": "https://himalayas.app/companies/intellect-com/jobs/clinical-psychologist-counsellor-bac-ninh-vietnam",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Healthcare",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-07",
-  "het": "2027-02-05"
- },
- {
   "t": "ABAC Compliance Lead Specialist – APAC",
   "cty": "GE Vernova",
   "u": "https://himalayas.app/companies/ge-vernova/jobs/abac-compliance-lead-specialist-apac",
@@ -1223,20 +1335,6 @@
   "nhom": "Khác",
   "luong": "",
   "tv": true,
-  "d": "2026-12-06",
-  "het": "2027-02-04"
- },
- {
-  "t": "#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape",
-  "cty": "Lifted (an Upwork Company)",
-  "u": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/143508-senior-salesforce-ai-integration-engineer-architect-agentforce-ape",
-  "loai": "Contractor",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
   "d": "2026-12-06",
   "het": "2027-02-04"
  },
@@ -1265,34 +1363,6 @@
   "nhom": "Khác",
   "luong": "",
   "tv": true,
-  "d": "2026-12-05",
-  "het": "2027-02-03"
- },
- {
-  "t": "Technical Solutions Engineer",
-  "cty": "Bugcrowd",
-  "u": "https://himalayas.app/companies/bugcrowd/jobs/technical-solutions-engineer",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-05",
-  "het": "2027-02-03"
- },
- {
-  "t": "Digital Systems Officer",
-  "cty": "MiracleFeet",
-  "u": "https://himalayas.app/companies/miraclefeet/jobs/digital-systems-officer",
-  "loai": "Contractor",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Operations",
-  "luong": "",
-  "tv": false,
   "d": "2026-12-05",
   "het": "2027-02-03"
  },
@@ -1340,34 +1410,6 @@
   "het": "2027-02-02"
  },
  {
-  "t": "Project Manager - India (Gift City)",
-  "cty": "Alpaca",
-  "u": "https://himalayas.app/companies/alpaca/jobs/project-manager-india-gift-city",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Operations",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-04",
-  "het": "2027-02-02"
- },
- {
-  "t": "Key Account Manager (APAC)",
-  "cty": "P1 Security",
-  "u": "https://himalayas.app/companies/p1-security/jobs/key-account-manager-apac",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Customer Service",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-04",
-  "het": "2027-02-02"
- },
- {
   "t": "Digital Customer Service Center Specialist, Mobility Aftermarket Division",
   "cty": "Bosch Group",
   "u": "https://himalayas.app/companies/bosch-group/jobs/digital-customer-service-center-specialist-mobility-aftermarket-division",
@@ -1380,20 +1422,6 @@
   "tv": false,
   "d": "2026-12-04",
   "het": "2027-02-02"
- },
- {
-  "t": "Freelance Patent Linguist | English into Vietnamese",
-  "cty": "TransPerfect",
-  "u": "https://himalayas.app/companies/transperfect/jobs/freelance-patent-linguist-english-into-vietnamese",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Content Creator",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-03",
-  "het": "2027-02-01"
  },
  {
   "t": "Vietnamese Language Expert",
@@ -1424,20 +1452,6 @@
   "het": "2027-02-01"
  },
  {
-  "t": "Customer Engagement Executives",
-  "cty": "SEAhub Asia",
-  "u": "https://himalayas.app/companies/seahub-asia/jobs/customer-engagement-executives-9470722966",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Customer Service",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-03",
-  "het": "2027-02-01"
- },
- {
   "t": "Business Development Manager - Vietnam",
   "cty": "Sumsub",
   "u": "https://himalayas.app/companies/sumsub/jobs/business-development-manager-vietnam",
@@ -1446,20 +1460,6 @@
    "Senior"
   ],
   "nhom": "Sales",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-02",
-  "het": "2027-01-31"
- },
- {
-  "t": "Freelance Patent Translator (English>VIetnamese)",
-  "cty": "TransPerfect",
-  "u": "https://himalayas.app/companies/transperfect/jobs/freelance-patent-translator-english-vietnamese",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Content Creator",
   "luong": "",
   "tv": true,
   "d": "2026-12-02",
@@ -1476,20 +1476,6 @@
   "nhom": "Sales",
   "luong": "22.000.000 VND/tháng",
   "tv": true,
-  "d": "2026-12-02",
-  "het": "2027-01-31"
- },
- {
-  "t": "Field Application Scientist, FAS - NGS",
-  "cty": "Twist Bioscience",
-  "u": "https://himalayas.app/companies/twist-bioscience/jobs/field-application-scientist-fas-ngs",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Khác",
-  "luong": "",
-  "tv": false,
   "d": "2026-12-02",
   "het": "2027-01-31"
  },
@@ -1592,6 +1578,48 @@
   "het": "2027-01-30"
  },
  {
+  "t": "P-CPT-0021 Amazon Delivery Service Partner (DSP) For Pooling Purposes",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0021-amazon-delivery-service-partner-dsp-for-pooling-purposes",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-01",
+  "het": "2027-01-30"
+ },
+ {
+  "t": "CPT-11092 Bookkeeping & Administrative Support Virtual Assistant",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11092-bookkeeping-administrative-support-virtual-assistant",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-01",
+  "het": "2027-01-30"
+ },
+ {
+  "t": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Design",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-01",
+  "het": "2027-01-30"
+ },
+ {
   "t": "Trưởng phòng kinh doanh (điện tử, cơ khí) - Hồ Chí Minh",
   "cty": "CNK Consulting Vietnam",
   "u": "https://himalayas.app/companies/cnk-consulting-vietnam/jobs/tr-ng-phong-kinh-doanh-di-n-t-c-khi-h-chi-minh",
@@ -1634,18 +1662,18 @@
   "het": "2027-01-29"
  },
  {
-  "t": "Clinical Trial Coordinator - FSP",
-  "cty": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-  "u": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/clinical-trial-coordinator-fsp-9170936467",
+  "t": "Entrepreneur in Residence Intern - Ops Focus",
+  "cty": "Finmid",
+  "u": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus",
   "loai": "Full Time",
   "cap": [
    "Entry-level"
   ],
-  "nhom": "Research & Development",
+  "nhom": "Product",
   "luong": "",
   "tv": false,
-  "d": "2026-11-30",
-  "het": "2027-01-29"
+  "d": "2026-11-27",
+  "het": "2027-01-26"
  },
  {
   "t": "Vietnamese Interpreters",
@@ -1758,48 +1786,6 @@
   "tv": true,
   "d": "2026-11-19",
   "het": "2027-01-06"
- },
- {
-  "t": "Operations Trainee (Part-Time)",
-  "cty": "CXG",
-  "u": "https://himalayas.app/companies/cxg/jobs/operations-trainee-part-time",
-  "loai": "Part Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Operations",
-  "luong": "",
-  "tv": false,
-  "d": "2026-11-19",
-  "het": "2027-01-17"
- },
- {
-  "t": "Engineer, Apparel",
-  "cty": "VF Corporation",
-  "u": "https://himalayas.app/companies/vf-corporation/jobs/engineer-apparel",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Khác",
-  "luong": "",
-  "tv": false,
-  "d": "2026-11-19",
-  "het": "2027-01-10"
- },
- {
-  "t": "Microsoft 365 Administrator (APAC)",
-  "cty": "PSI CRO",
-  "u": "https://himalayas.app/companies/psi-cro/jobs/microsoft-365-administrator-apac",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Operations",
-  "luong": "",
-  "tv": false,
-  "d": "2026-11-19",
-  "het": "2027-01-07"
  },
  {
   "t": "Southeast Asia high-volume data projects",
