@@ -1,0 +1,52 @@
+{
+ "capnhat": "2026-12-23 19:59",
+ "moi": 3,
+ "thang": {
+  "2026-06": 2,
+  "2026-07": 16,
+  "2026-08": 14,
+  "2026-09": 88,
+  "2026-10": 873,
+  "2026-11": 1542,
+  "2026-12": 4433
+ },
+ "loi": [],
+ "luat": 440528031,
+ "khen": "vinh danh|cờ thi đua|bằng khen|nhận giải|đạt giải|giành giải|giải thưởng|vào top \\d|top \\d+ (?:doanh nghiệp|công ty|thương hiệu|nơi làm việc)|nơi làm việc tốt nhất|vị thế dẫn đầu|khẳng định vị thế|đồng hành cùng|gặp mặt|tiếp (?:các )?đại biểu|tặng quà|dâng hương",
+ "cung_chu": {
+  "cafebiz.vn": "cafef.vn",
+  "soha.vn": "cafef.vn",
+  "genk.vn": "cafef.vn"
+ },
+ "viec": {
+  "tot": "Tuyển dụng & thiếu người",
+  "xau": "Mất việc & cắt giảm",
+  "lua_dao": "Lừa đảo việc làm",
+  "nganh": [
+   "Việc CNTT, AI & bán dẫn",
+   "Việc nhà máy & dệt may",
+   "Việc xây dựng & cơ khí",
+   "Việc vận tải & giao hàng",
+   "Việc du lịch & ăn uống",
+   "Việc nông nghiệp & thủy sản",
+   "Việc y tế & chăm sóc",
+   "Việc giáo dục & ngoại ngữ",
+   "Việc bán hàng & nội dung số",
+   "Việc tài chính & kế toán",
+   "Việc năng lượng & môi trường",
+   "Việc nhà nước & công chức"
+  ],
+  "chu_de": [
+   "Tuyển dụng & thiếu người",
+   "Mất việc & cắt giảm",
+   "Lương thưởng & thu nhập",
+   "Làm thêm & việc tự do",
+   "Hộ kinh doanh & lập nghiệp",
+   "Làm việc ở nước ngoài",
+   "Học nghề & kỹ năng mới",
+   "Trợ cấp & quyền lợi lao động",
+   "Lừa đảo việc làm",
+   "Hội nhập kinh tế & FTA"
+  ]
+ }
+}

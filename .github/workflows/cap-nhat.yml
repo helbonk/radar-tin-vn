@@ -1,0 +1,33 @@
+name: Cap nhat bao cao
+on:
+  schedule:
+    - cron: "0 0,12 * * *"   # 7h và 19h giờ Việt Nam (cron tính theo UTC)
+  workflow_dispatch:          # nút "Run workflow" để chạy tay
+
+permissions:
+  contents: write
+
+concurrency: cap-nhat         # không cho hai lần chạy chồng lên nhau
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install anthropic
+      - run: python tin_vn.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # chưa đặt secret thì chỉ bỏ qua phần ghi chú AI
+      - if: ${{ !cancelled() }}   # phần ghi chú AI có lỗi thì vẫn lưu dữ liệu tin đã thu
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Cập nhật $(date +'%d/%m/%Y %H:%M')" || exit 0
+          git pull --rebase
+          git push
