@@ -1,6 +1,6 @@
 {
- "capnhat": "2026-12-25 12:06",
- "moi": 513,
+ "capnhat": "2026-12-26 01:29",
+ "moi": 367,
  "thang": {
   "2026-06": 2,
   "2026-07": 16,
@@ -8,10 +8,9 @@
   "2026-09": 393,
   "2026-10": 873,
   "2026-11": 1544,
-  "2026-12": 5278
+  "2026-12": 5645
  },
  "loi": [
-  "https://soha.vn/rss/kinh-doanh.rss: HTTPError: HTTP Error 504: Gateway Timeout",
   "https://nongnghiepmoitruong.vn/khoa-hoc---cong-nghe.rss: HTTPError: HTTP Error 403: Forbidden"
  ],
  "luat": 440528031,

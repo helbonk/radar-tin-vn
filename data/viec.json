@@ -1,5 +1,33 @@
 [
  {
+  "t": "Customer Success Manager, APAC",
+  "cty": "AppTweak",
+  "u": "https://himalayas.app/companies/apptweak/jobs/customer-success-manager-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Customer Service",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Operations Management Development Program (OMDP) (Haiphong, Vietnam)",
+  "cty": "GE Vernova",
+  "u": "https://himalayas.app/companies/ge-vernova/jobs/operations-management-development-program-omdp-haiphong-vietnam",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Operations",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
   "t": "Key Account Manager",
   "cty": "Mondelēz International",
   "u": "https://himalayas.app/companies/mondelez-international/jobs/key-account-manager",
@@ -8,6 +36,62 @@
    "Mid-level"
   ],
   "nhom": "Customer Service",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Network Automation Engineer, GPU Cloud Infrastructure",
+  "cty": "Corvex",
+  "u": "https://himalayas.app/companies/corvex/jobs/network-automation-engineer-gpu-cloud-infrastructure",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Hardware Engineer",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Operations Associate, SE Asia (FTC 2 years)",
+  "cty": "Tilt Collective",
+  "u": "https://himalayas.app/companies/tilt-collective/jobs/operations-associate-se-asia-ftc-2-years",
+  "loai": "Temporary",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Operations",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "(Senior) Data Scientist - Credit Risk",
+  "cty": "Funding Societies",
+  "u": "https://himalayas.app/companies/funding-societies/jobs/senior-data-scientist-credit-risk",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Data Science",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Business Development Manager - After Market",
+  "cty": "Hach",
+  "u": "https://himalayas.app/companies/hach/jobs/business-development-manager-after-market",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
   "luong": "",
   "tv": false,
   "d": "2026-12-25",
@@ -54,6 +138,54 @@
   "tv": false,
   "d": "2026-12-25",
   "het": "2027-02-23"
+ },
+ {
+  "t": "Join the G2i Talent Pool",
+  "cty": "G2i Inc.",
+  "u": "https://himalayas.app/companies/g2i-inc/jobs/join-the-g2i-talent-pool",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "AI Content Creator",
+  "cty": "Yestonite LTD",
+  "u": "https://himalayas.app/companies/yestonite-ltd/jobs/ai-content-creator",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level",
+   "Mid-level"
+  ],
+  "nhom": "Content Creator",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-01-24"
+ },
+ {
+  "t": "Instrumental Musicians & Music Creators – Remote Recording Opportunity",
+  "cty": "Deccan AI",
+  "u": "https://himalayas.app/companies/deccan-ai/jobs/instrumental-musicians-music-creators-remote-recording-opportunity",
+  "loai": "Part Time",
+  "cap": [
+   "Entry-level",
+   "Mid-level",
+   "Senior",
+   "Manager",
+   "Executive",
+   "Director"
+  ],
+  "nhom": "Content Creator",
+  "luong": "25 USD/giờ",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-01-22"
  },
  {
   "t": "Senior Manager, Market Access and Licensing, Asia",
@@ -1056,48 +1188,6 @@
   "het": "2027-02-11"
  },
  {
-  "t": "Freelance Virtual Microsoft and Zoom Technology Trainers | ASPAC and LATAM Regio",
-  "cty": "Infopro Learning",
-  "u": "https://himalayas.app/companies/infopro-learning/jobs/freelance-virtual-microsoft-and-zoom-technology-trainers-aspac-and-latam-regio",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Khác",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Growth Operations Manager – RWA Perpetual Trading (Remote, Asia)",
-  "cty": "Glint Tech Solutions LLC",
-  "u": "https://himalayas.app/companies/glint-tech-solutions-llc/jobs/growth-operations-manager-rwa-perpetual-trading-remote-asia",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Khác",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Business Unit Head - Stock Trading App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-stock-trading-app-559633705",
-  "loai": "Full Time",
-  "cap": [
-   "Executive"
-  ],
-  "nhom": "Management",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
   "t": "Assistant Brand Manager (sewing/ quilting brand) | DTC E-commerce | 100% Remote",
   "cty": "Foxelli Group",
   "u": "https://himalayas.app/companies/foxelli-group/jobs/assistant-brand-manager-sewing-quilting-brand-dtc-e-commerce-100-remote",
@@ -1107,48 +1197,6 @@
    "Manager"
   ],
   "nhom": "Marketing",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Business Unit Head - AI Payments App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-ai-payments-app-3478442491",
-  "loai": "Full Time",
-  "cap": [
-   "Executive"
-  ],
-  "nhom": "Product",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Business Unit Head - Wealth Management App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-wealth-management-app-9914592090",
-  "loai": "Full Time",
-  "cap": [
-   "Executive"
-  ],
-  "nhom": "Management",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Business Unit Head - AI Native Email App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-ai-native-email-app-210704330",
-  "loai": "Full Time",
-  "cap": [
-   "Executive"
-  ],
-  "nhom": "Management",
   "luong": "",
   "tv": false,
   "d": "2026-12-12",
@@ -1265,48 +1313,6 @@
   "tv": true,
   "d": "2026-12-09",
   "het": "2027-02-07"
- },
- {
-  "t": "Vietnamese OPI\\VRI Medical Interpretation Vacancy",
-  "cty": "AsiaLocalize",
-  "u": "https://himalayas.app/companies/asialocalize/jobs/vietnamese-opi-vri-medical-interpretation-vacancy-3352062910",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Content Creator",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-09",
-  "het": "2027-02-07"
- },
- {
-  "t": "Senior Business Analyst",
-  "cty": "People Profilers Vietnam",
-  "u": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-business-analyst",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Data Science",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-08",
-  "het": "2027-01-05"
- },
- {
-  "t": "PLASTICS SALES EXECUTIVE (KSB SECTOR)",
-  "cty": "People Profilers Vietnam",
-  "u": "https://himalayas.app/companies/people-profilers-vietnam/jobs/plastics-sales-executive-ksb-sector",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-08",
-  "het": "2027-01-05"
  },
  {
   "t": "We are hiring Remote Freelance Native Language Teachers!",
@@ -1480,20 +1486,6 @@
   "het": "2027-01-31"
  },
  {
-  "t": "Regional Digital Marketing Coordinator",
-  "cty": "Crimson Education",
-  "u": "https://himalayas.app/companies/crimson-education/jobs/regional-digital-marketing-coordinator",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Marketing",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-02",
-  "het": "2027-01-31"
- },
- {
   "t": "AI Adversarial Specialist - Fully Remote | Upto $25/hr",
   "cty": "Mercor",
   "u": "https://himalayas.app/companies/mercor/jobs/ai-adversarial-specialist-fully-remote-upto-25-hr-1317827174",
@@ -1606,20 +1598,6 @@
   "het": "2027-01-30"
  },
  {
-  "t": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
-  "cty": "20four7VA",
-  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant",
-  "loai": "Contractor",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Design",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-01",
-  "het": "2027-01-30"
- },
- {
   "t": "Trưởng phòng kinh doanh (điện tử, cơ khí) - Hồ Chí Minh",
   "cty": "CNK Consulting Vietnam",
   "u": "https://himalayas.app/companies/cnk-consulting-vietnam/jobs/tr-ng-phong-kinh-doanh-di-n-t-c-khi-h-chi-minh",
@@ -1646,34 +1624,6 @@
   "tv": true,
   "d": "2026-11-30",
   "het": "2027-01-29"
- },
- {
-  "t": "Business Development Representative",
-  "cty": "Vinova",
-  "u": "https://himalayas.app/companies/vinova/jobs/business-development-representative",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-11-30",
-  "het": "2027-01-29"
- },
- {
-  "t": "Entrepreneur in Residence Intern - Ops Focus",
-  "cty": "Finmid",
-  "u": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Product",
-  "luong": "",
-  "tv": false,
-  "d": "2026-11-27",
-  "het": "2027-01-26"
  },
  {
   "t": "Vietnamese Interpreters",
