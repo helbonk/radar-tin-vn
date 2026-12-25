@@ -1,5 +1,61 @@
 [
  {
+  "t": "Key Account Manager",
+  "cty": "Mondelēz International",
+  "u": "https://himalayas.app/companies/mondelez-international/jobs/key-account-manager",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Customer Service",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Product Manager, Global Stocks Product Manager, Global Stocks (APAC)",
+  "cty": "Alpaca",
+  "u": "https://himalayas.app/companies/alpaca/jobs/product-manager-global-stocks-product-manager-global-stocks-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "AI Builder in Residence | rthmc | Contractor",
+  "cty": "Birg",
+  "u": "https://himalayas.app/companies/birg/jobs/ai-builder-in-residence-rthmc-contractor",
+  "loai": "Contractor",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Data Science",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
+  "t": "Account Executive APAC",
+  "cty": "AppTweak",
+  "u": "https://himalayas.app/companies/apptweak/jobs/account-executive-apac",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-25",
+  "het": "2027-02-23"
+ },
+ {
   "t": "Senior Manager, Market Access and Licensing, Asia",
   "cty": "E-SPACE",
   "u": "https://himalayas.app/companies/e-space/jobs/senior-manager-market-access-and-licensing-asia",
@@ -1099,48 +1155,6 @@
   "het": "2027-02-10"
  },
  {
-  "t": "Business Unit Head, Vietnam",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/business-unit-head-vietnam-1772614445",
-  "loai": "Full Time",
-  "cap": [
-   "Executive"
-  ],
-  "nhom": "Management",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Application Consultant, Retail Planning",
-  "cty": "CENTRIC SOFTWARE INC",
-  "u": "https://himalayas.app/companies/centric-software-inc/jobs/application-consultant-retail-planning",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Customer Service",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
-  "t": "Senior Back-End Engineer (Python)",
-  "cty": "RemotePeople",
-  "u": "https://himalayas.app/companies/remote-people/jobs/senior-back-end-engineer-python",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-12",
-  "het": "2027-02-10"
- },
- {
   "t": "Audio Data Collection Participant - Vietnamese language",
   "cty": "TSMG",
   "u": "https://himalayas.app/companies/tsmg/jobs/audio-data-collection-participant-vietnamese-language",
@@ -1151,20 +1165,6 @@
   "nhom": "Data Science",
   "luong": "",
   "tv": true,
-  "d": "2026-12-11",
-  "het": "2027-02-09"
- },
- {
-  "t": "Mobile Engineer (APAC)",
-  "cty": "RemotePeople",
-  "u": "https://himalayas.app/companies/remote-people/jobs/mobile-engineer-apac",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
   "d": "2026-12-11",
   "het": "2027-02-09"
  },
