@@ -1,140 +1,74 @@
 {
- "capnhat": "2026-12-26 12:04",
+ "capnhat": "2026-12-27 00:28",
  "tin": [
   {
-   "tieu_de": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
-   "diem": 35,
-   "c": "kd",
+   "tieu_de": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
+   "diem": 22,
+   "c": "vl",
    "nguon": [
     "cafef.vn",
-    "dantri.com.vn",
     "thanhnien.vn",
+    "tienphong.vn",
     "tuoitre.vn",
-    "vietnamnet.vn",
-    "vnexpress.net",
     "xaydungchinhsach.chinhphu.vn"
    ],
    "e": [
-    "Chính phủ",
-    "Cần Thơ",
-    "Huế",
-    "Bộ Ngoại giao",
     "Tết",
-    "Lê Thị Thu Hằng"
+    "Đinh Mùi",
+    "Lê Minh Hưng",
+    "Chính phủ",
+    "NGUYÊN ĐÁN ĐINH MÙI"
    ],
    "k": [
-    "Hộ kinh doanh & lập nghiệp"
+    "Lương thưởng & thu nhập",
+    "Trợ cấp & quyền lợi lao động"
    ],
    "bai": [
     {
-     "t": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
-     "u": "https://thanhnien.vn/nguoi-duoc-go-tam-hoan-xuat-canh-nguoi-van-cho-185261224213825032.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 06:00",
-     "c": "kd",
-     "m": "Trong 2 ngày qua, nhiều người nộp thuế bất ngờ nhận được thông báo hủy bỏ tạm hoãn xuất cảnh nhưng cũng còn nhiều người đứng ngồi không yên."
-    },
-    {
-     "t": "Thuế đã hủy tạm hoãn xuất cảnh, 14 ngày sau ra sân bay vẫn không thể bay",
-     "u": "https://thanhnien.vn/thue-da-huy-tam-hoan-xuat-canh-14-ngay-sau-ra-san-bay-van-khong-the-bay-185261225111104013.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 12:06",
-     "c": "kd",
-     "m": "Dù đã được cơ quan thuế thông báo hủy bỏ tạm hoãn xuất cảnh từ 14 ngày trước, người dân ra sân bay vẫn không thể bay. Có trường hợp đã nhận quyết định hủy bỏ tạm hoãn xuất cảnh từ thuế cơ sở gần 1 tháng nhưng website Cục Thuế vẫn chưa cập nhật."
-    },
-    {
-     "t": "Cơ quan Thuế thông báo: Tất cả các cá nhân trong danh sách sau chính thức bị tạm hoãn xuất cảnh từ 16/12",
-     "u": "https://cafef.vn/co-quan-thue-thong-bao-tat-ca-cac-ca-nhan-trong-danh-sach-sau-chinh-thuc-bi-tam-hoan-xuat-canh-tu-16-12-18826122513300781.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 13:28",
+     "t": "Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết",
+     "u": "https://tienphong.vn/thu-tuong-chi-tra-gop-2-thang-luong-huu-tro-cap-dip-tet-post1906587.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-26 17:47",
      "c": "vl",
-     "m": "Cơ quan thuế tại Cần Thơ và Huế thông báo tạm hoãn xuất cảnh đối với 19 cá nhân là người kinh doanh, chủ hộ kinh doanh và người đại diện theo pháp luật của doanh nghiệp."
+     "m": "Thủ tướng yêu cầu chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội vào tháng 1/2027; bảo đảm người lao động được nhận đầy đủ tiền lương, tiền thưởng dịp Tết Nguyên đán Đinh Mùi. Báo cáo tiền lương, thưởng Tết tại doanh nghiệp trước ngày 25/11 Đôn đốc doanh nghiệp chi trả đầy đủ lương, thưởng T"
     },
     {
-     "t": "Sẽ sớm ban hành nghị quyết gỡ vướng tạm hoãn xuất cảnh, kiều bào an tâm về đón Tết trọn vẹn",
-     "u": "https://tuoitre.vn/se-som-ban-hanh-nghi-quyet-go-vuong-tam-hoan-xuat-canh-kieu-bao-an-tam-ve-don-tet-tron-ven-100261225135845169.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 14:33",
-     "c": "tg",
-     "m": "Thứ trưởng Bộ Ngoại giao Lê Thị Thu Hằng cho biết nghị quyết gỡ vướng tạm hoãn xuất cảnh sẽ sớm được ban hành. Bà con có thể yên tâm về nước đón Tết, vui xuân, thăm thân trọn vẹn."
-    },
-    {
-     "t": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
-     "u": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 22:51",
-     "c": "kd",
-     "m": "(Dân trí) - Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế."
-    },
-    {
-     "t": "Tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế đến giữa năm 2028",
-     "u": "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 22:59",
-     "c": "kd",
-     "m": "Một số trường hợp không hoạt động tại địa chỉ đăng ký, có nợ thuế gốc dưới ngưỡng quy định, được tạm dừng hoãn xuất cảnh đến hết tháng 6/2028."
-    },
-    {
-     "t": "Chính phủ quyết định tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế",
-     "u": "https://vietnamnet.vn/chinh-phu-quyet-dinh-tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-2588634.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 23:17",
-     "c": "ct",
-     "m": "Người nộp thuế, doanh nghiệp không hoạt động tại địa chỉ đã đăng ký có số tiền nợ gốc dưới 50 triệu với cá nhân, dưới 500 triệu đồng với tổ chức sẽ được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh tới ngày 30/6/2028."
-    },
-    {
-     "t": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
-     "u": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 23:19",
-     "c": "kd",
-     "m": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định."
-    },
-    {
-     "t": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
-     "u": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 23:25",
-     "c": "ct",
-     "m": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế."
-    },
-    {
-     "t": "Cơ quan thuế hủy bỏ một số trường hợp tạm hoãn xuất cảnh",
-     "u": "https://thanhnien.vn/co-quan-thue-huy-bo-mot-so-truong-hop-tam-hoan-xuat-canh-185261226060559387.htm",
+     "t": "Chi trả gộp 2 tháng lương hưu, trợ cấp BHXH trước tết Đinh Mùi 2027",
+     "u": "https://thanhnien.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-truoc-tet-dinh-mui-2027-185261226184102874.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-26 06:34",
-     "c": "kd",
-     "m": "Ngay sau khi Chính phủ ban hành Nghị quyết số 51/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế (Nghị quyết), Cục Thuế đã ban hành Công điện số 43 để chỉ đạo cơ quan thuế các cấp tập trung triển khai Nghị quyết 51."
+     "d": "2026-12-26 19:01",
+     "c": "vl",
+     "m": "Người hưởng lương hưu và trợ cấp bảo hiểm xã hội hằng tháng sẽ được chi trả gộp 2 tháng (tháng 1 và tháng 2.2027) vào kỳ chi trả tháng 1.2027, tạo điều kiện vui xuân, đón tết Đinh Mùi."
     },
     {
-     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với kiều bào trong 180 ngày",
-     "u": "https://thanhnien.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-doi-voi-kieu-bao-trong-180-ngay-185261226065012457.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-26 07:06",
-     "c": "kd",
-     "m": "Nội dung này được đề cập tại Nghị quyết số 51/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế (Nghị quyết)."
+     "t": "Thủ tướng yêu cầu chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội dịp Tết 2027",
+     "u": "https://tuoitre.vn/thu-tuong-yeu-cau-chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-dip-tet-2027-100261226183621134.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 19:04",
+     "c": "ct",
+     "m": "Thủ tướng Lê Minh Hưng yêu cầu thực hiện chi trả gộp lương hưu và trợ cấp bảo hiểm xã hội của tháng 1 và tháng 2-2027 vào kỳ chi trả tháng 1-2027, tạo điều kiện để người thụ hưởng vui xuân, đón Tết."
     },
     {
-     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh không hoạt động tại địa chỉ đã đăng ký có tiền thuế nợ gốc dưới 50 triệu đồng",
-     "u": "https://xaydungchinhsach.chinhphu.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-voi-ca-nhan-kinh-doanh-co-tien-thue-no-goc-duoi-50-trieu-dong-119261226083107549.htm",
+     "t": "TẾT NGUYÊN ĐÁN ĐINH MÙI 2027: Thực hiện chi trả đầy đủ tiền lương, tiền thưởng, chế độ, chính sách; chi trả gộp 2 tháng lương hưu, trợ cấp...",
+     "u": "https://xaydungchinhsach.chinhphu.vn/tet-nguyen-dan-dinh-mui-2027-bao-dam-chi-tra-day-du-tien-luong-tien-thuong-chi-tra-gop-2-thang-luong-huu-tro-cap-thuc-hien-day-du-chinh-sach-bhxh-119261226172813049.htm",
      "s": "xaydungchinhsach.chinhphu.vn",
-     "d": "2026-12-26 08:40",
+     "d": "2026-12-26 19:18",
      "c": "vl",
-     "m": "(Chinhphu.vn) - Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp không hoạt động tại địa chỉ đã đăng ký, có tiền thuế nợ gốc dưới ngưỡng 50 triệu đồng."
+     "m": "(Chinhphu.vn) - Thủ tướng Chính phủ Lê Minh Hưng chỉ đạo thực hiện chi trả gộp hai tháng lương hưu và trợ cấp bảo hiểm xã hội hằng tháng (tháng 1 và tháng 2/2027) vào kỳ chi trả tháng 1/2027; triển khai kịp thời, đầy đủ các chế độ, chính sách ưu đãi đối với người có công với cách mạng, thân nhân liệ"
     },
     {
-     "t": "Đã gỡ tạm hoãn xuất cảnh gần 200.000 người, gỡ tiếp 100.000 người hôm nay",
-     "u": "https://dantri.com.vn/kinh-doanh/da-go-tam-hoan-xuat-canh-gan-200000-nguoi-go-tiep-100000-nguoi-hom-nay-20261226091142716.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-26 10:52",
-     "c": "kd",
-     "m": "(Dân trí) - Đến ngày 26/12, cơ quan thuế đã gỡ biện pháp tạm hoãn xuất cảnh với gần 200.000 trường hợp theo các chính sách đặc thù và dự kiến xử lý thêm khoảng 100.000 trường hợp trong ngày."
+     "t": "Tin vui cho hàng triệu người hưởng lương hưu, trợ cấp BHXH dịp Tết Nguyên đán này",
+     "u": "https://soha.vn/tin-vui-cho-hang-trieu-nguoi-huong-luong-huu-tro-cap-bhxh-dip-tet-nguyen-dan-nay-198261226214849338.htm",
+     "s": "soha.vn",
+     "d": "2026-12-26 22:46",
+     "c": "vl",
+     "m": "Người hưởng lương hưu, trợ cấp BHXH sẽ được nhận gộp tiền của 2 tháng 1 và 2/2027 ngay trong kỳ chi trả tháng 1, tạo thuận lợi cho việc chuẩn bị đón Tết Nguyên đán."
     }
    ]
   },
   {
    "tieu_de": "Tổng Bí thư, Chủ tịch nước: Một chính sách đúng có giá trị dân vận hơn nhiều lời nói",
-   "diem": 22,
+   "diem": 21,
    "c": "ct",
    "nguon": [
     "baoquocte.vn",
@@ -205,14 +139,6 @@
      "m": "Chiều 25 12 tại Hà Nội Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế Ban Chỉ đạo đã tổ chức Phiên họp tổng kết năm 2026 và phương hướng công tác năm 2027 Tổng Bí thư Chủ tịch nước Tô Lâm Trưởng Ban Chỉ đạo chủ trì Phiên họp"
     },
     {
-     "t": "Tổng Bí thư, Chủ tịch nước: Giữ trọn chữ tín với bạn bè quốc tế",
-     "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-giu-tron-chu-tin-voi-ban-be-quoc-te-2588610.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 21:15",
-     "c": "ct",
-     "m": "Chiều 25/12, Ban Chỉ đạo Trung ương về Đối ngoại và Hội nhập quốc tế tổ chức phiên họp tổng kết năm 2026 và phương hướng công tác năm 2027."
-    },
-    {
      "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì phiên họp Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế",
      "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-100261225201153771.htm",
      "s": "tuoitre.vn",
@@ -223,7 +149,61 @@
    ]
   },
   {
-   "tieu_de": "Đóng mã số thuế tồn đọng từ 10 năm",
+   "tieu_de": "Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027",
+   "diem": 17,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
+    "tuoitre.vn",
+    "vnexpress.net",
+    "vov.vn"
+   ],
+   "e": [
+    "VAT",
+    "Bộ Tài chính",
+    "Quốc hội"
+   ],
+   "k": [
+    "Hộ kinh doanh & lập nghiệp",
+    "Quốc hội & lập pháp"
+   ],
+   "bai": [
+    {
+     "t": "Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027",
+     "u": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 20:32",
+     "c": "kd",
+     "m": "Hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ trở lại mức 10% từ ngày 1/1/2027, theo Bộ Tài chính."
+    },
+    {
+     "t": "Bộ Tài chính chỉ đạo triển khai mức thuế VAT 10% từ đầu năm 2027",
+     "u": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-chi-dao-trien-khai-muc-thue-vat-10-tu-dau-nam-2027-20261226123803597.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 13:13",
+     "c": "kd",
+     "m": "(Dân trí) - Từ ngày 1/1/2027, nhiều hàng hóa, dịch vụ sẽ trở lại mức thuế VAT 10% khi chính sách giảm 2% thuế hết hiệu lực. Bộ Tài chính yêu cầu ngành thuế, hải quan hướng dẫn người nộp thuế thực hiện."
+    },
+    {
+     "t": "Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%",
+     "u": "https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 14:07",
+     "c": "kd",
+     "m": "Chính sách giảm 2% thuế giá trị gia tăng (VAT) theo Nghị quyết số 204 của Quốc hội sẽ hết hiệu lực vào ngày 31-12-2026, do vậy hàng hóa, dịch vụ đang được giảm thuế sẽ trở lại mức 10% từ ngày 1-1-2027."
+    },
+    {
+     "t": "Thuế VAT sắp trở lại mức 10%, doanh nghiệp và hộ kinh doanh cần lưu ý gì?",
+     "u": "https://vov.vn/kinh-te/thue-vat-sap-tro-lai-muc-10-doanh-nghiep-va-ho-kinh-doanh-can-luu-y-gi-post1801284.vov",
+     "s": "vov.vn",
+     "d": "2026-12-26 14:32",
+     "c": "vl",
+     "m": "VOV.VN - Chính sách giảm 2% thuế giá trị gia tăng (VAT) sẽ kết thúc vào ngày 31/12/2026. Trước thời điểm thuế suất trở lại mức 10%, Bộ Tài chính yêu cầu cơ quan thuế, hải quan tăng cường hướng dẫn doanh nghiệp, hộ kinh doanh thực hiện đúng quy định về kê khai, tính thuế và sử dụng hóa đơn điện tử."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Masan nhận Huân chương Lao động hạng Nhất: 30 năm phụng sự, khát vọng vươn xa cùng Việt Nam",
    "diem": 17,
    "c": "kd",
    "nguon": [
@@ -232,146 +212,157 @@
     "tuoitre.vn",
     "vnexpress.net"
    ],
-   "e": [],
-   "k": [
-    "Hộ kinh doanh & lập nghiệp"
+   "e": [
+    "Masan",
+    "Huân",
+    "Thống Nhất",
+    "TP HCM"
    ],
+   "k": [],
    "bai": [
     {
-     "t": "Đóng mã số thuế tồn đọng từ 10 năm",
-     "u": "https://vnexpress.net/dong-ma-so-thue-ton-dong-tu-10-nam-5160369.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 23:34",
-     "c": "kd",
-     "m": "Người nộp thuế ngừng hoạt động từ đủ 10 năm liên tục, không còn nợ và đáp ứng các điều kiện khác sẽ được cơ quan thuế đóng mã số thuế."
-    },
-    {
-     "t": "Chính thức hơn 500.000 người nộp thuế được tự động đóng mã số thuế",
-     "u": "https://thanhnien.vn/chinh-thuc-hon-500000-nguoi-nop-thue-duoc-tu-dong-dong-ma-so-thue-185261225234923649.htm",
+     "t": "Masan nhận Huân chương Lao động hạng Nhất: 30 năm phụng sự, khát vọng vươn xa cùng Việt Nam",
+     "u": "https://thanhnien.vn/masan-nhan-huan-chuong-lao-dong-hang-nhat-30-nam-phung-su-khat-vong-vuon-xa-cung-viet-nam-185261226113847125.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-26 07:19",
+     "d": "2026-12-26 11:20",
      "c": "kd",
-     "m": "Người nộp thuế ở trạng thái ngừng hoạt động nhưng chưa đóng mã số thuế (03) hoặc không hoạt động tại địa chỉ đã đăng ký (06) từ đủ 10 năm liên tục trở lên sẽ được tự động đóng mã số thuế nếu đáp ứng điều kiện."
+     "m": "Sáng 26.12, tại Hội trường Thống Nhất (TP.HCM), Công ty Cổ phần Tập đoàn Masan (Masan) long trọng tổ chức Lễ kỷ niệm 30 năm thành lập và đón nhận Huân chương Lao động hạng Nhất."
     },
     {
-     "t": "Xử lý mã số thuế tồn đọng từ 10 năm, nhiều trường hợp nợ thuế được tạm ngưng hoãn xuất cảnh",
-     "u": "https://dantri.com.vn/kinh-doanh/xu-ly-ma-so-thue-ton-dong-tu-10-nam-nhieu-truong-hop-no-thue-duoc-tam-ngung-hoan-xuat-canh-20261226000838424.htm",
+     "t": "Tập đoàn Masan đón nhận Huân chương Lao động hạng Nhất",
+     "u": "https://dantri.com.vn/kinh-doanh/tap-doan-masan-don-nhan-huan-chuong-lao-dong-hang-nhat-20261226151046170.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-26 07:25",
+     "d": "2026-12-26 15:47",
      "c": "kd",
-     "m": "(Dân trí) - Người không hoạt động tại địa chỉ đã đăng ký, người xuất cảnh định cư và kiều bào có nợ thuế gốc dưới ngưỡng quy định được tạm ngưng biện pháp tạm hoãn xuất cảnh đến hết ngày 30/6/2028, trừ trường hợp đang bị xác định trốn thuế, gian lận thuế."
+     "m": "(Dân trí) - Ngày 26/12, tại Hội trường Thống Nhất, Công ty Cổ phần Tập đoàn Masan tổ chức Lễ kỷ niệm 30 năm thành lập và đón nhận Huân chương Lao động hạng Nhất."
     },
     {
-     "t": "Đóng mã số thuế, doanh nghiệp ngừng hoạt động được giảm đến 70% tiền phạt",
-     "u": "https://tuoitre.vn/dong-ma-so-thue-doanh-nghiep-ngung-hoat-dong-duoc-giam-den-70-tien-phat-100261226080718226.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-26 08:30",
+     "t": "Masan nhận Huân chương Lao động hạng Nhất",
+     "u": "https://vnexpress.net/masan-nhan-huan-chuong-lao-dong-hang-nhat-5160540.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-26 16:00",
      "c": "kd",
-     "m": "Không chỉ được gỡ tạm hoãn xuất cảnh, người nộp thuế thuộc diện áp dụng chính sách đặc thù còn được cắt giảm hồ sơ khai thuế, thủ tục về hóa đơn. Mức giảm tiền phạt vi phạm hành chính về thủ tục thuế lên đến 70% đối với doanh nghiệp và 85% đối với hộ kinh doanh."
+     "m": "Masan được trao Huân chương Lao động hạng Nhất nhân dịp kỷ niệm 30 năm thành lập, ghi nhận những đóng góp của tập đoàn trong hoạt động sản xuất, kinh doanh và công tác xã hội."
+    },
+    {
+     "t": "Masan đón nhận Huân chương Lao động hạng Nhất nhân dịp 30 năm thành lập",
+     "u": "https://tuoitre.vn/masan-don-nhan-huan-chuong-lao-dong-hang-nhat-nhan-dip-30-nam-thanh-lap-100261226153748803.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 17:30",
+     "c": "kd",
+     "m": "Ngày 26-12, tại TP.HCM, Tập đoàn Masan tổ chức lễ kỷ niệm 30 năm thành lập và đón nhận Huân chương Lao động hạng Nhất, ghi nhận những đóng góp của doanh nghiệp trong hoạt động sản xuất, kinh doanh và công tác xã hội."
     }
    ]
   },
   {
-   "tieu_de": "Nhật Bản chấp thuận trả chi phí kỷ lục cho lực lượng Mỹ đồn trú",
-   "diem": 16,
-   "c": "tg",
+   "tieu_de": "Gỡ tạm hoãn xuất cảnh trong 180 ngày, kiều bào yên tâm về quê ăn Tết",
+   "diem": 17,
+   "c": "kd",
    "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
+    "baoquocte.vn",
+    "tuoitre.vn",
     "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Nhật Bản",
-    "Mỹ",
-    "Tokyo"
+    "Tết",
+    "Chính phủ",
+    "Cục Thuế",
+    "Bộ Ngoại giao",
+    "NQ CP"
    ],
-   "k": [
-    "Ngoại giao & thượng đỉnh"
-   ],
+   "k": [],
    "bai": [
     {
-     "t": "Nhật Bản chấp thuận trả chi phí kỷ lục cho lực lượng Mỹ đồn trú",
-     "u": "https://dantri.com.vn/the-gioi/nhat-ban-chap-thuan-tra-chi-phi-ky-luc-cho-luc-luong-my-don-tru-20261225092711063.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 10:12",
-     "c": "tg",
-     "m": "(Dân trí) - Nhật Bản chấp nhận trả chi phí kỷ lục cho lực lượng Mỹ đồn trú sau nhiều tháng đàm phán."
-    },
-    {
-     "t": "Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú",
-     "u": "https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 14:27",
-     "c": "tg",
-     "m": "Nhật Bản sẽ góp 10,25 tỷ USD vào chi phí duy trì lực lượng Mỹ đồn trú tại nước này trong 5 năm, tăng hơn 50% so với trước."
-    },
-    {
-     "t": "Nhật Bản trả chi phí kỷ lục để duy trì lực lượng Mỹ đồn trú",
-     "u": "https://vietnamnet.vn/nhat-ban-tra-chi-phi-ky-luc-de-duy-tri-luc-luong-my-don-tru-2588541.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 16:00",
-     "c": "tg",
-     "m": "Nhật Bản đã thống nhất tăng gần 50% chi phí đóng góp để duy trì lực lượng Mỹ đồn trú ở quốc gia này, quyết định được đưa ra sau nhiều tháng đàm phán giữa Tokyo và Washington."
-    },
-    {
-     "t": "Nhật Bản trả chi phí kỷ lục để duy trì lực lượng Mỹ đồn trú",
-     "u": "https://cafef.vn/nhat-ban-tra-chi-phi-ky-luc-de-duy-tri-luc-luong-my-don-tru-188261225181654224.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 19:00",
+     "t": "Gỡ tạm hoãn xuất cảnh trong 180 ngày, kiều bào yên tâm về quê ăn Tết",
+     "u": "https://tuoitre.vn/go-tam-hoan-xuat-canh-trong-180-ngay-kieu-bao-yen-tam-ve-que-an-tet-100261226115420565.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 13:05",
      "c": "kd",
-     "m": "Nhật Bản đã thống nhất tăng gần 50% chi phí đóng góp để duy trì lực lượng Mỹ đồn trú ở quốc gia này, quyết định được đưa ra sau nhiều tháng đàm phán giữa Tokyo và Washington."
+     "m": "Trong 180 ngày kể từ 25-12, kiều bào dù còn nợ thuế, kể cả nợ vượt ngưỡng quy định, vẫn được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh, trừ trường hợp đã xác định có hành vi trốn thuế, gian lận thuế."
+    },
+    {
+     "t": "Cục Thuế: Kiều bào yên tâm về quê ăn Tết, thăm người thân",
+     "u": "https://vnexpress.net/cuc-thue-kieu-bao-yen-tam-ve-que-an-tet-tham-nguoi-than-5160521.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-26 15:11",
+     "c": "kd",
+     "m": "Người Việt định cư ở nước ngoài được tạm dừng hoãn xuất cảnh 180 ngày kể từ 25/12, kể cả khi nợ thuế vượt ngưỡng quy định, trừ trường hợp trốn, gian lận thuế."
+    },
+    {
+     "t": "Bộ Ngoại giao chỉ đạo khẩn trương phổ biến chính sách thuế giúp kiều bào yên tâm về nước",
+     "u": "https://baoquocte.vn/bo-ngoai-giao-chi-dao-khan-truong-pho-bien-chinh-sach-thue-giup-kieu-bao-yen-tam-ve-nuoc-486033.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-26 21:09",
+     "c": "kd",
+     "m": "Ngày 25 12 Chính phủ ban hành Nghị quyết số 51 2026 NQ CP về chính sách đặc thù trong thực hiện pháp luật quản lý thuế nhằm tháo gỡ khó khăn vướng mắc liên quan đến việc tạm hoãn xuất cảnh do chưa hoàn thành nghĩa vụ thuế và các thủ tục về mã số thuế cho người nộp thuế trong đó có người Việt Nam địn"
+    },
+    {
+     "t": "Thủ tướng: Kịp thời điều chỉnh vướng mắc thuế để kiều bào yên tâm về nước đón Tết",
+     "u": "https://vietnamnet.vn/thu-tuong-kip-thoi-dieu-chinh-vuong-mac-thue-de-kieu-bao-yen-tam-ve-nuoc-2588898.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-26 22:34",
+     "c": "ct",
+     "m": "Chính phủ vừa ban hành nghị quyết nhằm tháo gỡ những vướng mắc về thuế. Thủ tướng yêu cầu đánh giá kỹ tác động đối với người dân và doanh nghiệp, trong đó có kiều bào, kịp thời điều chỉnh, xử lý hiệu quả những bất cập phát sinh."
     }
    ]
   },
   {
-   "tieu_de": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
-   "diem": 14,
-   "c": "vl",
+   "tieu_de": "Con gái lãnh đạo Triều Tiên trượt tuyết tại khu nghỉ dưỡng mới",
+   "diem": 16,
+   "c": "tg",
    "nguon": [
-    "baochinhphu.vn",
-    "cafef.vn",
-    "sggp.org.vn"
+    "baoquocte.vn",
+    "dantri.com.vn",
+    "tuoitre.vn",
+    "vnexpress.net"
    ],
    "e": [
-    "Bộ Nội vụ"
+    "Triều Tiên",
+    "Kim Jong Un",
+    "Trung Quốc",
+    "Triều Tiên KCNA",
+    "Bình Nhưỡng"
    ],
-   "k": [
-    "Làm thêm & việc tự do",
-    "Quốc hội & lập pháp",
-    "Thể chế & cải cách",
-    "Trợ cấp & quyền lợi lao động"
-   ],
+   "k": [],
    "bai": [
     {
-     "t": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
-     "u": "https://baochinhphu.vn/bo-noi-vu-de-xuat-rut-ngan-thoi-han-giai-quyet-11-thu-tuc-bao-hiem-xa-hoi-102261225102036948.htm",
-     "s": "baochinhphu.vn",
-     "d": "2026-12-25 10:22",
-     "c": "vl",
-     "m": "(Chinhphu.vn) - Nhằm đơn giản hóa thủ tục hành chính, nâng cao hiệu quả giải quyết chế độ bảo hiểm xã hội, Bộ Nội vụ đề xuất nhiều quy định cải cách đáng chú ý trong dự thảo Nghị định hướng dẫn thi hành Luật Bảo hiểm xã hội sửa đổi."
+     "t": "Con gái lãnh đạo Triều Tiên trượt tuyết tại khu nghỉ dưỡng mới",
+     "u": "https://dantri.com.vn/the-gioi/con-gai-lanh-dao-trieu-tien-truot-tuyet-tai-khu-nghi-duong-moi-20261226094658649.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 10:01",
+     "c": "tg",
+     "m": "(Dân trí) - Bức ảnh do truyền thông Triều Tiên công bố cho thấy con gái nhà lãnh đạo Kim Jong-un trượt tuyết tại khu nghỉ dưỡng mới."
     },
     {
-     "t": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
-     "u": "https://cafef.vn/bo-noi-vu-de-xuat-rut-ngan-thoi-han-giai-quyet-11-thu-tuc-bao-hiem-xa-hoi-188261225103013332.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 11:24",
-     "c": "vl",
-     "m": "Nhằm đơn giản hóa thủ tục hành chính, nâng cao hiệu quả giải quyết chế độ bảo hiểm xã hội, Bộ Nội vụ đề xuất 11 quy định cải cách đáng chú ý trong dự thảo Nghị định hướng dẫn thi hành Luật Bảo hiểm xã hội sửa đổi."
+     "t": "Triều Tiên khánh thành khu nghỉ dưỡng trượt tuyết hiện đại gần biên giới với Trung Quốc",
+     "u": "https://baoquocte.vn/trieu-tien-khanh-thanh-khu-nghi-duong-truot-tuyet-hien-dai-gan-bien-gioi-voi-trung-quoc-485837.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-26 11:07",
+     "c": "kd",
+     "m": "Hãng thông tấn trung ương Triều Tiên KCNA ngày 26 12 đưa tin nhà lãnh đạo Kim Jong Un cùng vợ và con gái đã dự lễ khai trương khu nghỉ dưỡng trượt tuyết mới tại thành phố Samjiyon gần biên giới với Trung Quốc trong bối cảnh Bình Nhưỡng đang tìm cách thu hút du khách nước ngoài"
     },
     {
-     "t": "Từ năm 2027, người tham gia bảo hiểm xã hội có thêm nhiều quyền lợi",
-     "u": "https://www.sggp.org.vn/tu-nam-2027-nguoi-tham-gia-bao-hiem-xa-hoi-co-them-nhieu-quyen-loi-post888595.html",
-     "s": "sggp.org.vn",
-     "d": "2026-12-26 10:23",
-     "c": "vl",
-     "m": "Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội năm 2026 có hiệu lực từ ngày 1-3-2027, với nhiều điều chỉnh liên quan trực tiếp đến người lao động, người hưởng lương hưu và các chế độ bảo hiểm xã hội. Cử tri kiến nghị mở rộng bảo hiểm xã hội với người lao động phi chính thức Những thay đổ"
+     "t": "Con gái ông Kim Jong-un trượt tuyết tại khu nghỉ dưỡng mới",
+     "u": "https://vnexpress.net/con-gai-ong-kim-jong-un-truot-tuyet-tai-khu-nghi-duong-moi-5160493.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-26 14:18",
+     "c": "tg",
+     "m": "Kim Ju-ae, con gái lãnh đạo Triều Tiên Kim Jong-un, thể hiện kỹ năng trượt tuyết khi dự lễ khánh thành một khu nghỉ dưỡng mới gần Trung Quốc."
+    },
+    {
+     "t": "Con gái Chủ tịch Triều Tiên Kim Jong Un phô diễn kỹ năng trượt tuyết ở khu nghỉ dưỡng mới",
+     "u": "https://tuoitre.vn/con-gai-chu-tich-trieu-tien-kim-jong-un-pho-dien-ky-nang-truot-tuyet-o-khu-nghi-duong-moi-100261226101805339.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 14:30",
+     "c": "tg",
+     "m": "Chủ tịch Ủy ban Quốc vụ Triều Tiên Kim Jong Un cùng gia đình dự lễ khai trương khu nghỉ dưỡng trượt tuyết mới, nhấn mạnh mục tiêu thúc đẩy đời sống văn minh cho người dân."
     }
    ]
   },
   {
    "tieu_de": "Cấm xe qua hầm Thủ Thiêm trong 4 đêm để kiểm định",
-   "diem": 14,
+   "diem": 15,
    "c": "ct",
    "nguon": [
     "thanhnien.vn",
@@ -408,6 +399,69 @@
      "d": "2026-12-25 18:19",
      "c": "ct",
      "m": "TP.HCM tạm cấm xe từ 23h đến 4h sáng hôm sau kể từ tối nay đến 28-12, để kiểm định nhằm đánh giá tình trạng kết cấu, khả năng chịu lực và mức độ an toàn của công trình."
+    },
+    {
+     "t": "Xuyên đêm thử tải kiểm định hầm Thủ Thiêm sau 15 năm khai thác",
+     "u": "https://tuoitre.vn/xuyen-dem-thu-tai-kiem-dinh-ham-thu-thiem-sau-15-nam-khai-thac-100261226102415498.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 11:27",
+     "c": "ct",
+     "m": "Sau 15 năm đưa vào khai thác, hầm qua sông Sài Gòn (hầm Thủ Thiêm) được kiểm định toàn diện về tình trạng kỹ thuật. Tối 25-12, đơn vị chuyên môn huy động 42 xe tải, xuyên đêm thử tải, đánh giá khả năng chịu lực của công trình nằm dưới lòng sông Sài Gòn."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Thưởng Tết ở Hải Phòng từ 475.000 đến 143 triệu đồng",
+   "diem": 15,
+   "c": "vl",
+   "nguon": [
+    "dantri.com.vn",
+    "nguoiquansat.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Hải Phòng",
+    "Tết",
+    "LSISI VINA"
+   ],
+   "k": [
+    "Doanh nghiệp & thương vụ",
+    "Lương thưởng & thu nhập",
+    "Mất việc & cắt giảm",
+    "Việc nhà máy & dệt may"
+   ],
+   "bai": [
+    {
+     "t": "Thưởng Tết ở Hải Phòng từ 475.000 đến 143 triệu đồng",
+     "u": "https://vnexpress.net/thuong-tet-o-hai-phong-tu-475-000-den-143-trieu-dong-5160325.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 21:05",
+     "c": "ct",
+     "m": "Mức thưởng Tết Nguyên đán 2027 tại Hải Phòng dự kiến bình quân 8,18 triệu đồng một người, tăng 11% so với năm trước, mức cao nhất gấp hơn 300 lần thấp nhất."
+    },
+    {
+     "t": "Hải Phòng thu nội địa gần 104.000 tỷ đồng năm 2026",
+     "u": "https://dantri.com.vn/kinh-doanh/hai-phong-thu-noi-dia-gan-104000-ty-dong-nam-2026-20261225225515226.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 07:14",
+     "c": "kd",
+     "m": "(Dân trí) - Thu nội địa Hải Phòng năm 2026 ước đạt 103.866 tỷ đồng, năm thứ hai liên tiếp vượt mốc 100.000 tỷ đồng. Năm tới, thành phố được Trung ương giao thu 117.020 tỷ đồng."
+    },
+    {
+     "t": "Thưởng Tết Nguyên đán 2027 tại thành phố Cảng bình quân 8,18 triệu đồng, cao nhất hơn 143 triệu đồng",
+     "u": "https://nguoiquansat.vn/thuong-tet-nguyen-dan-2027-tai-thanh-pho-cang-binh-quan-8-18-trieu-dong-cao-nhat-hon-143-trieu-dong-335388.html",
+     "s": "nguoiquansat.vn",
+     "d": "2026-12-26 18:01",
+     "c": "vl",
+     "m": "Thưởng Tết Nguyên đán 2027 tại Hải Phòng bình quân 8,18 triệu đồng/người (tăng 11%), cao nhất 143,21 triệu và thấp nhất 475.000 đồng; thành phố dự kiến chi 453,2 tỷ đồng chăm lo Tết."
+    },
+    {
+     "t": "Hơn 30 công nhân một doanh nghiệp ở Hải Phòng bị nợ từ 10 đến hơn 60 triệu tiền lương khi công ty báo phá sản",
+     "u": "https://nguoiquansat.vn/hon-30-cong-nhan-mot-doanh-nghiep-o-hai-phong-bi-no-tu-10-den-hon-60-trieu-tien-luong-khi-cong-ty-bao-pha-san-335421.html",
+     "s": "nguoiquansat.vn",
+     "d": "2026-12-27 00:01",
+     "c": "vl",
+     "m": "Trước tình trạng nợ lương kéo dài tại Công ty LSISI VINA và Công ty Mecalium (nợ 2,89 tỷ đồng của 146 người), Liên đoàn Lao động TP Hải Phòng đã khẩn trương hỗ trợ và bảo vệ công nhân."
     }
    ]
   },
@@ -457,308 +511,224 @@
    ]
   },
   {
-   "tieu_de": "Hải Phòng đầu tư gần 40.000 tỉ đồng mở rộng cửa ngõ giao thương quốc tế",
-   "diem": 13,
-   "c": "kd",
+   "tieu_de": "Hơn 3.700 nhân viên ngân hàng mất việc vì AI",
+   "diem": 14,
+   "c": "vl",
    "nguon": [
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "vnexpress.net"
+    "tienphong.vn",
+    "tuoitre.vn",
+    "znews.vn"
    ],
    "e": [
-    "Hải Phòng",
-    "Lạch Huyện",
-    "Tết"
+    "AI",
+    "An Giang",
+    "Huỳnh Văn Chọt",
+    "Rạch Giá"
    ],
    "k": [
-    "Lương thưởng & thu nhập"
+    "Chống tham nhũng, lãng phí",
+    "Chứng khoán",
+    "Khoa học công nghệ & chuyển đổi số",
+    "Mất việc & cắt giảm",
+    "Ngân hàng & lãi suất",
+    "Việc CNTT, AI & bán dẫn",
+    "Việc tài chính & kế toán",
+    "Vũ trụ & thiên văn"
    ],
    "bai": [
     {
-     "t": "Hải Phòng đầu tư gần 40.000 tỉ đồng mở rộng cửa ngõ giao thương quốc tế",
-     "u": "https://thanhnien.vn/hai-phong-dau-tu-gan-40000-ti-dong-mo-rong-cua-ngo-giao-thuong-quoc-te-185261225081938755.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 08:46",
-     "c": "kd",
-     "m": "Với việc đầu tư gần 40.000 tỉ đồng xây dựng thêm 6 bến cảng nước sâu tại Lạch Huyện, cảng biển Hải Phòng đang mở rộng cửa ngõ giao thương quốc tế, đón đầu những tuyến hàng hải xuyên lục địa."
+     "t": "Hơn 3.700 nhân viên ngân hàng mất việc vì AI",
+     "u": "https://tienphong.vn/hon-3700-nhan-vien-ngan-hang-mat-viec-vi-ai-post1906260.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-25 17:22",
+     "c": "vl",
+     "m": "Dù có bằng cấp và nhiều năm kinh nghiệm nhưng nhiều người đang phải đối mặt với nguy cơ mất việc khi trí tuệ nhân tạo (AI) ngày càng được ứng dụng sâu vào hoạt động DN. Theo thống kê từ báo cáo tài chính riêng lẻ quý III năm nay của 29 ngân hàng thương mại niêm yết, tổng số nhân viên tại các ngân hà"
     },
     {
-     "t": "Thưởng Tết ở Hải Phòng từ 475.000 đến 143 triệu đồng",
-     "u": "https://vnexpress.net/thuong-tet-o-hai-phong-tu-475-000-den-143-trieu-dong-5160325.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 21:05",
+     "t": "Hơn 3.700 nhân viên ngân hàng mất việc vì AI",
+     "u": "https://znews.vn/hon-3700-nhan-vien-ngan-hang-mat-viec-vi-ai-post1705904.html",
+     "s": "znews.vn",
+     "d": "2026-12-25 19:54",
+     "c": "vl",
+     "m": "Dù có bằng cấp và nhiều năm kinh nghiệm nhưng nhiều người đang phải đối mặt với nguy cơ mất việc khi trí tuệ nhân tạo (AI) ngày càng được ứng dụng sâu vào hoạt động DN."
+    },
+    {
+     "t": "Bắt nhân viên một ngân hàng ở An Giang nghi lừa đảo chiếm đoạt hơn 13 tỉ đồng",
+     "u": "https://tuoitre.vn/bat-nhan-vien-mot-ngan-hang-o-an-giang-nghi-lua-dao-chiem-doat-hon-13-ti-dong-100261225154810114.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-25 22:55",
      "c": "ct",
-     "m": "Mức thưởng Tết Nguyên đán 2027 tại Hải Phòng dự kiến bình quân 8,18 triệu đồng một người, tăng 11% so với năm trước, mức cao nhất gấp hơn 300 lần thấp nhất."
-    },
-    {
-     "t": "Hải Phòng thu nội địa gần 104.000 tỷ đồng năm 2026",
-     "u": "https://dantri.com.vn/kinh-doanh/hai-phong-thu-noi-dia-gan-104000-ty-dong-nam-2026-20261225225515226.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-26 07:14",
-     "c": "kd",
-     "m": "(Dân trí) - Thu nội địa Hải Phòng năm 2026 ước đạt 103.866 tỷ đồng, năm thứ hai liên tiếp vượt mốc 100.000 tỷ đồng. Năm tới, thành phố được Trung ương giao thu 117.020 tỷ đồng."
+     "m": "Công an tỉnh An Giang cho biết vừa ra quyết định khởi tố vụ án, khởi tố bị can và bắt tạm giam Huỳnh Văn Chọt (42 tuổi, ở phường Rạch Giá, tỉnh An Giang) về hành vi lừa đảo chiếm đoạt tài sản."
     }
    ]
   },
   {
-   "tieu_de": "Thuế VAT từ ngày 1/1/2027, thông tin mới nhất từ Bộ Tài chính",
-   "diem": 13,
+   "tieu_de": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
+   "diem": 14,
    "c": "kd",
    "nguon": [
+    "baoquocte.vn",
     "dantri.com.vn",
-    "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Bộ Tài chính",
-    "VAT"
+    "Nguyễn Văn Thắng",
+    "NQ-CP",
+    "Chính phủ",
+    "NQ CP"
    ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
+     "u": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-25 22:51",
+     "c": "kd",
+     "m": "(Dân trí) - Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế."
+    },
+    {
+     "t": "Đóng mã số thuế tồn đọng từ 10 năm",
+     "u": "https://vnexpress.net/dong-ma-so-thue-ton-dong-tu-10-nam-5160369.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 23:34",
+     "c": "kd",
+     "m": "Người nộp thuế ngừng hoạt động từ đủ 10 năm liên tục, không còn nợ và đáp ứng các điều kiện khác sẽ được cơ quan thuế đóng mã số thuế."
+    },
+    {
+     "t": "Xử lý mã số thuế tồn đọng từ 10 năm, nhiều trường hợp nợ thuế được tạm ngưng hoãn xuất cảnh",
+     "u": "https://dantri.com.vn/kinh-doanh/xu-ly-ma-so-thue-ton-dong-tu-10-nam-nhieu-truong-hop-no-thue-duoc-tam-ngung-hoan-xuat-canh-20261226000838424.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 07:25",
+     "c": "kd",
+     "m": "(Dân trí) - Người không hoạt động tại địa chỉ đã đăng ký, người xuất cảnh định cư và kiều bào có nợ thuế gốc dưới ngưỡng quy định được tạm ngưng biện pháp tạm hoãn xuất cảnh đến hết ngày 30/6/2028, trừ trường hợp đang bị xác định trốn thuế, gian lận thuế."
+    },
+    {
+     "t": "Chính phủ ban hành chính sách đặc thù hỗ trợ người nộp thuế",
+     "u": "https://baoquocte.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-ho-tro-nguoi-nop-thue-485789.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-26 09:25",
+     "c": "kd",
+     "m": "Nghị quyết 51 2026 NQ CP quy định chính sách đặc thù về hồ sơ thuế mức phạt mã số thuế tồn đọng và tạm hoãn xuất cảnh áp dụng đến 30 6 2028"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+   "diem": 14,
+   "c": "ct",
+   "nguon": [
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "xaydungchinhsach.chinhphu.vn"
+   ],
+   "e": [],
    "k": [
-    "Doanh nghiệp & thương vụ",
-    "Giá cả & năng lượng",
     "Hộ kinh doanh & lập nghiệp"
    ],
    "bai": [
     {
-     "t": "Thuế VAT từ ngày 1/1/2027, thông tin mới nhất từ Bộ Tài chính",
-     "u": "https://vietnamnet.vn/thue-vat-tu-ngay-1-1-2027-thong-tin-moi-nhat-tu-bo-tai-chinh-2588419.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 09:15",
-     "c": "kd",
-     "m": "Bộ Tài chính cho biết, từ 1/1/2027, hàng hóa, dịch vụ đang được giảm 2% thuế VAT sẽ trở lại mức thuế suất 10%. Cơ quan này cũng đề xuất khôi phục việc kê khai, nộp thuế VAT đối với xăng dầu sau khi chính sách ưu đãi hiện hành hết hiệu lực."
-    },
-    {
-     "t": "Bộ Tài chính: Chưa nâng ngưỡng doanh thu miễn thuế hộ kinh doanh lên 3 tỷ đồng",
-     "u": "https://vnexpress.net/bo-tai-chinh-chua-nang-nguong-doanh-thu-mien-thue-ho-kinh-doanh-len-3-ty-dong-5160263.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 16:32",
-     "c": "kd",
-     "m": "Bộ Tài chính cho rằng chưa cần nâng ngưỡng doanh thu miễn thuế lên 3 tỷ đồng một năm, bởi với mức 1 tỷ đồng, hơn 96% hộ kinh doanh đã không phải nộp thuế."
-    },
-    {
-     "t": "Bộ Tài chính: Ngưỡng doanh thu miễn thuế 1 tỷ đồng là phù hợp",
-     "u": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-nguong-doanh-thu-mien-thue-1-ty-dong-la-phu-hop-20261225174525841.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 17:57",
-     "c": "kd",
-     "m": "(Dân trí) - Trước kiến nghị nâng ngưỡng doanh thu miễn thuế thu nhập cá nhân, không chịu thuế giá trị gia tăng lên 3 tỷ đồng/năm, Bộ Tài chính cho rằng mức 1 tỷ đồng hiện hành là phù hợp."
-    }
-   ]
-  },
-  {
-   "tieu_de": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
-   "diem": 13,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "thanhnien.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "GELEX",
-    "SBI Holdings",
-    "FPT",
-    "VIXEX",
-    "Bộ Tài chính",
-    "Nhật Bản"
-   ],
-   "k": [
-    "Công nghệ & khởi nghiệp",
-    "Doanh nghiệp & thương vụ"
-   ],
-   "bai": [
-    {
-     "t": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
-     "u": "https://cafef.vn/sbi-holdings-fpt-gelex-va-vixex-bat-tay-hop-tac-mo-duong-cho-mot-thuong-vu-bom-tan-trong-linh-vuc-tai-san-so-188261225185145207.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 18:51",
-     "c": "kd",
-     "m": "Tập đoàn tài chính SBI Holdings của Nhật Bản đang xem xét phương án đầu tư vào VIXEX, một trong năm doanh nghiệp vượt qua vòng đánh giá sơ bộ đầu tiên của Bộ Tài chính để tham gia thị trường tài sản mã hóa tại Việt Nam."
-    },
-    {
-     "t": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
-     "u": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm",
+     "t": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+     "u": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-25 20:30",
-     "c": "kd",
-     "m": "Hoạt động hợp tác thể hiện quyết tâm mạnh mẽ của các doanh nghiệp trong nước kết nối với nguồn lực quốc tế để tiếp cận kinh nghiệm vận hành và các chuẩn mực quản trị tiên tiến, đồng thời từng bước xây dựng năng lực nội tại cho thị trường."
+     "d": "2026-12-25 23:25",
+     "c": "ct",
+     "m": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế."
     },
     {
-     "t": "SBI Holdings, FPT, GELEX và VIXEX hợp tác thúc đẩy kinh tế chuỗi khối",
-     "u": "https://thanhnien.vn/sbi-holdings-fpt-gelex-va-vixex-hop-tac-thuc-day-kinh-te-chuoi-khoi-185261225194400144.htm",
+     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với kiều bào trong 180 ngày",
+     "u": "https://thanhnien.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-doi-voi-kieu-bao-trong-180-ngay-185261226065012457.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-25 21:00",
+     "d": "2026-12-26 07:06",
      "c": "kd",
-     "m": "Hợp tác giữa các bên diễn ra trong bối cảnh Việt Nam thúc đẩy mạnh mẽ nền kinh tế số, thể hiện quyết tâm mạnh mẽ của các doanh nghiệp trong nước kết nối với nguồn lực quốc tế, tiếp cận kinh nghiệm vận hành và các chuẩn mực quản trị tiên tiến, đồng thời từng bước xây dựng năng lực nội tại cho thị trư"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Thông điệp Giáng sinh của Giáo hoàng Leo XIV: Đoàn kết trong một thế giới 'phức tạp'",
-   "diem": 12,
-   "c": "tg",
-   "nguon": [
-    "baoquocte.vn",
-    "thanhnien.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "Leo XIV",
-    "AI",
-    "Mỹ"
-   ],
-   "k": [
-    "Khoa học công nghệ & chuyển đổi số",
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Thông điệp Giáng sinh của Giáo hoàng Leo XIV: Đoàn kết trong một thế giới 'phức tạp'",
-     "u": "https://tuoitre.vn/thong-diep-giang-sinh-cua-giao-hoang-leo-xiv-doan-ket-trong-mot-the-gioi-phuc-tap-100261225113553568.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 12:11",
-     "c": "tg",
-     "m": "Giáo hoàng Leo XIV nhắc đến những rối ren của thời cuộc, kêu gọi con người quan tâm, chăm sóc lẫn nhau."
+     "m": "Nội dung này được đề cập tại Nghị quyết số 51/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế (Nghị quyết)."
     },
     {
-     "t": "Lời cảnh tỉnh của Giáo hoàng Leo XIV trong dịp Giáng sinh",
-     "u": "https://thanhnien.vn/loi-canh-tinh-cua-giao-hoang-leo-xiv-trong-dip-giang-sinh-185261225191856639.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 20:45",
-     "c": "tg",
-     "m": "Trong thông điệp Giáng sinh, Giáo hoàng Leo XIV kêu gọi cộng đồng quốc tế 'thức tỉnh' trước những rủi ro từ trí tuệ nhân tạo (AI) và nỗi đau mà các cuộc xung đột đang gây ra cho con người."
-    },
-    {
-     "t": "Giáo hoàng Leo XIV Tổng thống Mỹ và các nhà lãnh đạo thế giới gửi thông điệp Giáng sinh 2026",
-     "u": "https://baoquocte.vn/giao-hoang-leo-xiv-tong-thong-my-va-cac-nha-lanh-dao-the-gioi-gui-thong-diep-giang-sinh-2026-485821.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-26 10:19",
-     "c": "kd",
-     "m": "Nhân dịp lễ Giáng sinh 2026 Giáo hoàng Leo XIV cùng nhiều nhà lãnh đạo thế giới đã gửi đi những thông điệp đề cao tình yêu thương lòng nhân ái sự sẻ chia và tinh thần đoàn kết đồng thời nhấn mạnh trách nhiệm của con người trong việc xây dựng một thế giới hòa bình nhân văn và phát triển bền vững"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
-   "diem": 11,
-   "c": "ct",
-   "nguon": [
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Long Thành",
-    "Airbus A321",
-    "ORAT",
-    "AI"
-   ],
-   "k": [
-    "Hạ tầng chiến lược",
-    "Khoa học công nghệ & chuyển đổi số"
-   ],
-   "bai": [
-    {
-     "t": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
-     "u": "https://vnexpress.net/san-bay-long-thanh-dien-tap-phuc-vu-chuyen-bay-quoc-te-5159947.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 05:46",
-     "c": "ct",
-     "m": "Máy bay thật và nhân viên đóng vai hành khách được huy động để kiểm tra khả năng vận hành sân bay Long Thành trước khi khai thác thương mại, sáng 25/12."
-    },
-    {
-     "t": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
-     "u": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 13:13",
-     "c": "ct",
-     "m": "Lần đầu tiên có máy bay thật tham gia, chương trình ORAT tại sân bay Long Thành là bước quan trọng để kiểm chứng sự phối hợp giữa con người, thiết bị và quy trình phục vụ hành khách trước khi sân bay chính thức khai thác."
-    },
-    {
-     "t": "Những cỗ máy vận hành nhà ga sân bay Long Thành",
-     "u": "https://vnexpress.net/nhung-co-may-van-hanh-nha-ga-san-bay-long-thanh-5160100.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-25 15:22",
-     "c": "ct",
-     "m": "Nhiều thiết bị hiện đại như sinh trắc học tự động, quét hành lý hàng hóa, công nghệ AI... được đưa vào vận hành tại sân bay Long Thành."
+     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh không hoạt động tại địa chỉ đã đăng ký có tiền thuế nợ gốc dưới 50 triệu đồng",
+     "u": "https://xaydungchinhsach.chinhphu.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-voi-ca-nhan-kinh-doanh-co-tien-thue-no-goc-duoi-50-trieu-dong-119261226083107549.htm",
+     "s": "xaydungchinhsach.chinhphu.vn",
+     "d": "2026-12-26 08:40",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp không hoạt động tại địa chỉ đã đăng ký, có tiền thuế nợ gốc dưới ngưỡng 50 triệu đồng."
     }
    ]
   }
  ],
  "tang": [
   {
-   "ten": "VietPhoenixAir",
-   "gan_day": 10,
-   "nen": 0.0
-  },
-  {
-   "ten": "Airbus A321",
+   "ten": "December",
    "gan_day": 8,
-   "nen": 0.1
-  },
-  {
-   "ten": "Cục Thuế",
-   "gan_day": 10,
-   "nen": 0.5
-  },
-  {
-   "ten": "Noel",
-   "gan_day": 15,
-   "nen": 1.4
+   "nen": 0.2
   },
   {
    "ten": "Lan Thương",
    "gan_day": 7,
-   "nen": 0.1
-  },
-  {
-   "ten": "Techcombank International",
-   "gan_day": 6,
-   "nen": 0.0
-  },
-  {
-   "ten": "Mau",
-   "gan_day": 8,
-   "nen": 0.4
-  },
-  {
-   "ten": "Techcombank",
-   "gan_day": 9,
-   "nen": 0.8
-  },
-  {
-   "ten": "Huân",
-   "gan_day": 5,
-   "nen": 0.0
-  },
-  {
-   "ten": "Meta",
-   "gan_day": 5,
-   "nen": 0.0
-  },
-  {
-   "ten": "VIFC",
-   "gan_day": 6,
    "nen": 0.2
   },
   {
-   "ten": "Singapore",
-   "gan_day": 14,
-   "nen": 1.9
+   "ten": "VAT",
+   "gan_day": 8,
+   "nen": 0.5
   },
   {
-   "ten": "châu Á",
-   "gan_day": 19,
-   "nen": 3.0
+   "ten": "Hanoi",
+   "gan_day": 5,
+   "nen": 0.1
   },
   {
-   "ten": "Hạ tầng chiến lược",
-   "gan_day": 40,
-   "nen": 7.6
+   "ten": "Foreign Affairs",
+   "gan_day": 5,
+   "nen": 0.1
+  },
+  {
+   "ten": "VNeID",
+   "gan_day": 7,
+   "nen": 0.6
+  },
+  {
+   "ten": "Green SM",
+   "gan_day": 5,
+   "nen": 0.1
+  },
+  {
+   "ten": "Starlink",
+   "gan_day": 7,
+   "nen": 0.6
   },
   {
    "ten": "Reuters",
    "gan_day": 6,
-   "nen": 0.3
+   "nen": 0.4
+  },
+  {
+   "ten": "Masan",
+   "gan_day": 6,
+   "nen": 0.4
+  },
+  {
+   "ten": "Huân",
+   "gan_day": 5,
+   "nen": 0.2
+  },
+  {
+   "ten": "Tết",
+   "gan_day": 38,
+   "nen": 8.4
+  },
+  {
+   "ten": "HAGL Agrico",
+   "gan_day": 4,
+   "nen": 0.0
+  },
+  {
+   "ten": "Thanh Đa",
+   "gan_day": 4,
+   "nen": 0.0
+  },
+  {
+   "ten": "Long Thành",
+   "gan_day": 11,
+   "nen": 1.8
   }
  ]
 }
