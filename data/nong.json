@@ -1,105 +1,154 @@
 {
- "capnhat": "2026-12-26 01:29",
+ "capnhat": "2026-12-26 12:04",
  "tin": [
   {
-   "tieu_de": "Cục Thuế nói rõ cách tính thuế 2026 với hộ kinh doanh doanh thu vượt 3 tỉ",
-   "diem": 29,
+   "tieu_de": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
+   "diem": 35,
    "c": "kd",
    "nguon": [
     "cafef.vn",
     "dantri.com.vn",
     "thanhnien.vn",
-    "tienphong.vn",
     "tuoitre.vn",
     "vietnamnet.vn",
-    "vietnamplus.vn"
+    "vnexpress.net",
+    "xaydungchinhsach.chinhphu.vn"
    ],
    "e": [
-    "Cục Thuế",
-    "TNCN",
-    "Bộ Tài chính"
+    "Chính phủ",
+    "Cần Thơ",
+    "Huế",
+    "Bộ Ngoại giao",
+    "Tết",
+    "Lê Thị Thu Hằng"
    ],
    "k": [
-    "Doanh nghiệp & thương vụ",
     "Hộ kinh doanh & lập nghiệp"
    ],
    "bai": [
     {
-     "t": "Cục Thuế nói rõ cách tính thuế 2026 với hộ kinh doanh doanh thu vượt 3 tỉ",
-     "u": "https://thanhnien.vn/cuc-thue-noi-ro-cach-tinh-thue-2026-voi-ho-kinh-doanh-doanh-thu-vuot-3-ti-185261224125921231.htm",
+     "t": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
+     "u": "https://thanhnien.vn/nguoi-duoc-go-tam-hoan-xuat-canh-nguoi-van-cho-185261224213825032.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-24 14:13",
+     "d": "2026-12-25 06:00",
      "c": "kd",
-     "m": "Hộ kinh doanh đã lựa chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 không phải chuyển đổi phương pháp tính thuế trong năm, kể cả khi doanh thu thực tế vượt 3 tỉ đồng."
+     "m": "Trong 2 ngày qua, nhiều người nộp thuế bất ngờ nhận được thông báo hủy bỏ tạm hoãn xuất cảnh nhưng cũng còn nhiều người đứng ngồi không yên."
     },
     {
-     "t": "Doanh thu năm 2026 vượt 3 tỷ đồng, hộ kinh doanh chưa phải đổi cách tính thuế",
-     "u": "https://tienphong.vn/doanh-thu-nam-2026-vuot-3-ty-dong-ho-kinh-doanh-chua-phai-doi-cach-tinh-thue-post1905974.tpo",
-     "s": "tienphong.vn",
-     "d": "2026-12-24 15:58",
-     "c": "vl",
-     "m": "Cục Thuế vừa có hướng dẫn thống nhất về phương pháp tính thuế thu nhập cá nhân (TNCN) đối với hộ kinh doanh năm 2026. Theo đó, hộ đã lựa chọn tính thuế theo doanh thu từ đầu năm được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng. Lưu ý những chính sách thuế thay đổi từ năm"
-    },
-    {
-     "t": "Hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 đối với hộ kinh doanh",
-     "u": "https://dantri.com.vn/kinh-doanh/huong-dan-cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-doi-voi-ho-kinh-doanh-20261224152906245.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-24 16:08",
+     "t": "Thuế đã hủy tạm hoãn xuất cảnh, 14 ngày sau ra sân bay vẫn không thể bay",
+     "u": "https://thanhnien.vn/thue-da-huy-tam-hoan-xuat-canh-14-ngay-sau-ra-san-bay-van-khong-the-bay-185261225111104013.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-25 12:06",
      "c": "kd",
-     "m": "(Dân trí) - Hộ kinh doanh đã chọn tính thuế theo doanh thu từ đầu năm 2026 được giữ nguyên phương pháp này, kể cả khi doanh thu vượt 3 tỷ đồng."
+     "m": "Dù đã được cơ quan thuế thông báo hủy bỏ tạm hoãn xuất cảnh từ 14 ngày trước, người dân ra sân bay vẫn không thể bay. Có trường hợp đã nhận quyết định hủy bỏ tạm hoãn xuất cảnh từ thuế cơ sở gần 1 tháng nhưng website Cục Thuế vẫn chưa cập nhật."
     },
     {
-     "t": "Cục Thuế làm rõ cách tính thuế với hộ kinh doanh trong năm 2026",
-     "u": "https://www.vietnamplus.vn/cuc-thue-lam-ro-cach-tinh-thue-voi-ho-kinh-doanh-trong-nam-2026-post1156625.vnp",
-     "s": "vietnamplus.vn",
-     "d": "2026-12-24 19:36",
-     "c": "vl",
-     "m": "Hộ kinh doanh, cá nhân kinh doanh đã lựa chọn phương pháp tính thuế theo tỷ lệ trên doanh thu từ đầu năm 2026 thì tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng. Bộ Tài chính thông tin về các giải pháp quản lý thuế đối với hộ kinh doanh Chính sách thuế mới giảm áp lực tài c"
-    },
-    {
-     "t": "Cục Thuế ‘chốt’ cách tính thuế hộ kinh doanh vượt 3 tỷ đồng năm 2026",
-     "u": "https://vietnamnet.vn/cuc-thue-chot-cach-tinh-thue-ho-kinh-doanh-vuot-3-ty-nam-2026-2588294.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 20:36",
-     "c": "kd",
-     "m": "Cục Thuế khẳng định, hộ kinh doanh đã lựa chọn tính thuế thu nhập cá nhân theo tỷ lệ trên doanh thu từ đầu năm 2026 được giữ nguyên phương pháp này đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng."
-    },
-    {
-     "t": "Cục Thuế ‘chốt’ cách tính thuế hộ kinh doanh vượt 3 tỷ đồng năm 2026",
-     "u": "https://cafef.vn/cuc-thue-chot-cach-tinh-thue-ho-kinh-doanh-vuot-3-ty-dong-nam-2026-188261225070911782.chn",
+     "t": "Cơ quan Thuế thông báo: Tất cả các cá nhân trong danh sách sau chính thức bị tạm hoãn xuất cảnh từ 16/12",
+     "u": "https://cafef.vn/co-quan-thue-thong-bao-tat-ca-cac-ca-nhan-trong-danh-sach-sau-chinh-thuc-bi-tam-hoan-xuat-canh-tu-16-12-18826122513300781.chn",
      "s": "cafef.vn",
-     "d": "2026-12-25 07:09",
-     "c": "kd",
-     "m": "Cục Thuế khẳng định, hộ kinh doanh đã lựa chọn tính thuế thu nhập cá nhân theo tỷ lệ trên doanh thu từ đầu năm 2026 được giữ nguyên phương pháp này đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng."
+     "d": "2026-12-25 13:28",
+     "c": "vl",
+     "m": "Cơ quan thuế tại Cần Thơ và Huế thông báo tạm hoãn xuất cảnh đối với 19 cá nhân là người kinh doanh, chủ hộ kinh doanh và người đại diện theo pháp luật của doanh nghiệp."
     },
     {
-     "t": "Cục Thuế: Doanh thu vượt 3 tỉ đồng, hộ kinh doanh không phải đổi cách tính thuế",
-     "u": "https://tuoitre.vn/cuc-thue-doanh-thu-vuot-3-ti-dong-ho-kinh-doanh-khong-phai-doi-cach-tinh-thue-100261225150912498.htm",
+     "t": "Sẽ sớm ban hành nghị quyết gỡ vướng tạm hoãn xuất cảnh, kiều bào an tâm về đón Tết trọn vẹn",
+     "u": "https://tuoitre.vn/se-som-ban-hanh-nghi-quyet-go-vuong-tam-hoan-xuat-canh-kieu-bao-an-tam-ve-don-tet-tron-ven-100261225135845169.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-25 16:19",
+     "d": "2026-12-25 14:33",
+     "c": "tg",
+     "m": "Thứ trưởng Bộ Ngoại giao Lê Thị Thu Hằng cho biết nghị quyết gỡ vướng tạm hoãn xuất cảnh sẽ sớm được ban hành. Bà con có thể yên tâm về nước đón Tết, vui xuân, thăm thân trọn vẹn."
+    },
+    {
+     "t": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
+     "u": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-25 22:51",
      "c": "kd",
-     "m": "Hộ kinh doanh, cá nhân kinh doanh đã lựa chọn phương pháp tính thuế thu nhập cá nhân theo tỉ lệ trên doanh thu từ đầu năm 2026 được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỉ đồng."
+     "m": "(Dân trí) - Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế."
+    },
+    {
+     "t": "Tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế đến giữa năm 2028",
+     "u": "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 22:59",
+     "c": "kd",
+     "m": "Một số trường hợp không hoạt động tại địa chỉ đăng ký, có nợ thuế gốc dưới ngưỡng quy định, được tạm dừng hoãn xuất cảnh đến hết tháng 6/2028."
+    },
+    {
+     "t": "Chính phủ quyết định tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế",
+     "u": "https://vietnamnet.vn/chinh-phu-quyet-dinh-tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-2588634.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-25 23:17",
+     "c": "ct",
+     "m": "Người nộp thuế, doanh nghiệp không hoạt động tại địa chỉ đã đăng ký có số tiền nợ gốc dưới 50 triệu với cá nhân, dưới 500 triệu đồng với tổ chức sẽ được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh tới ngày 30/6/2028."
+    },
+    {
+     "t": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
+     "u": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-25 23:19",
+     "c": "kd",
+     "m": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định."
+    },
+    {
+     "t": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+     "u": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-25 23:25",
+     "c": "ct",
+     "m": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế."
+    },
+    {
+     "t": "Cơ quan thuế hủy bỏ một số trường hợp tạm hoãn xuất cảnh",
+     "u": "https://thanhnien.vn/co-quan-thue-huy-bo-mot-so-truong-hop-tam-hoan-xuat-canh-185261226060559387.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-26 06:34",
+     "c": "kd",
+     "m": "Ngay sau khi Chính phủ ban hành Nghị quyết số 51/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế (Nghị quyết), Cục Thuế đã ban hành Công điện số 43 để chỉ đạo cơ quan thuế các cấp tập trung triển khai Nghị quyết 51."
+    },
+    {
+     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh đối với kiều bào trong 180 ngày",
+     "u": "https://thanhnien.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-doi-voi-kieu-bao-trong-180-ngay-185261226065012457.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-26 07:06",
+     "c": "kd",
+     "m": "Nội dung này được đề cập tại Nghị quyết số 51/2026 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế (Nghị quyết)."
+    },
+    {
+     "t": "Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh không hoạt động tại địa chỉ đã đăng ký có tiền thuế nợ gốc dưới 50 triệu đồng",
+     "u": "https://xaydungchinhsach.chinhphu.vn/tam-ngung-ap-dung-bien-phap-tam-hoan-xuat-canh-voi-ca-nhan-kinh-doanh-co-tien-thue-no-goc-duoi-50-trieu-dong-119261226083107549.htm",
+     "s": "xaydungchinhsach.chinhphu.vn",
+     "d": "2026-12-26 08:40",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với cá nhân kinh doanh, chủ hộ kinh doanh, cá nhân là chủ sở hữu hưởng lợi của doanh nghiệp không hoạt động tại địa chỉ đã đăng ký, có tiền thuế nợ gốc dưới ngưỡng 50 triệu đồng."
+    },
+    {
+     "t": "Đã gỡ tạm hoãn xuất cảnh gần 200.000 người, gỡ tiếp 100.000 người hôm nay",
+     "u": "https://dantri.com.vn/kinh-doanh/da-go-tam-hoan-xuat-canh-gan-200000-nguoi-go-tiep-100000-nguoi-hom-nay-20261226091142716.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 10:52",
+     "c": "kd",
+     "m": "(Dân trí) - Đến ngày 26/12, cơ quan thuế đã gỡ biện pháp tạm hoãn xuất cảnh với gần 200.000 trường hợp theo các chính sách đặc thù và dự kiến xử lý thêm khoảng 100.000 trường hợp trong ngày."
     }
    ]
   },
   {
-   "tieu_de": "Tổng Bí thư, Chủ tịch nước: Người đứng đầu phải công tâm trong công tác cán bộ",
-   "diem": 29,
+   "tieu_de": "Tổng Bí thư, Chủ tịch nước: Một chính sách đúng có giá trị dân vận hơn nhiều lời nói",
+   "diem": 22,
    "c": "ct",
    "nguon": [
     "baoquocte.vn",
-    "thanhnien.vn",
     "tuoitre.vn",
     "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
     "Tô Lâm",
-    "Chính phủ",
     "Tết",
     "Bộ Chính trị",
     "Ban Bí thư",
-    "Hà Nội"
+    "Hà Nội",
+    "Ban Thường"
    ],
    "k": [
     "Hội nhập & đối ngoại",
@@ -107,38 +156,6 @@
     "Đại hội & nhân sự cấp cao"
    ],
    "bai": [
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Người đứng đầu phải công tâm trong công tác cán bộ",
-     "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-nguoi-dung-dau-phai-cong-tam-trong-cong-tac-can-bo-2588238.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 16:20",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm nêu rõ người đứng đầu phải công tâm trong việc bố trí cán bộ, tiết kiệm trong sử dụng của công, nghiêm khắc với chính mình và người thân."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Năm 2027, xử lý dứt điểm các dự án tồn đọng kéo dài",
-     "u": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-nam-2027-xu-ly-dut-diem-cac-du-an-ton-dong-keo-dai-185261224163458834.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-24 16:49",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu Đảng ủy Chính phủ chỉ đạo xử lý dứt điểm các dự án tồn đọng kéo dài và các cơ sở nhà, đất dôi dư sau sắp xếp. Việc này phải hoàn thành trong năm 2027. Dự án đủ điều kiện thì đẩy nhanh tiến độ, sớm đưa vào sử dụng."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Không đánh đồng rủi ro khi đổi mới với cố ý làm trái để vụ lợi",
-     "u": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-khong-danh-dong-rui-ro-khi-doi-moi-voi-co-y-lam-trai-de-vu-loi-5159807.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-24 17:19",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu khi xem xét trách nhiệm cán bộ phải đánh giá đúng động cơ, mức độ lỗi, khả năng dự báo và kiểm soát rủi ro tại thời điểm ra quyết định."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước: Tổ chức giám sát chuyên đề về trách nhiệm người đứng đầu ở các nơi công việc đình trệ",
-     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-chuc-giam-sat-chuyen-de-ve-trach-nhiem-nguoi-dung-dau-o-cac-noi-cong-viec-dinh-tre-100261224155240602.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-24 17:23",
-     "c": "ct",
-     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu sau mỗi vụ án, vụ việc nghiêm trọng, người đứng đầu cơ quan, địa phương liên quan phải làm rõ trách nhiệm, chấn chỉnh quản lý."
-    },
     {
      "t": "Tổng Bí thư, Chủ tịch nước: Một chính sách đúng có giá trị dân vận hơn nhiều lời nói",
      "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-chinh-sach-dung-hon-nhieu-loi-noi-2588512.html",
@@ -206,445 +223,51 @@
    ]
   },
   {
-   "tieu_de": "Techcombank International được chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-   "diem": 29,
+   "tieu_de": "Đóng mã số thuế tồn đọng từ 10 năm",
+   "diem": 17,
    "c": "kd",
    "nguon": [
-    "baochinhphu.vn",
-    "cafef.vn",
-    "nhandan.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn",
-    "znews.vn"
-   ],
-   "e": [
-    "Techcombank International",
-    "Techcombank",
-    "VIFC",
-    "HOSE",
-    "TCB",
-    "Kỹ Thương"
-   ],
-   "k": [
-    "Hội nhập kinh tế & FTA",
-    "Ngân hàng & lãi suất"
-   ],
-   "bai": [
-    {
-     "t": "Techcombank International được chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-     "u": "https://thanhnien.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-185261224193144919.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-24 19:23",
-     "c": "kd",
-     "m": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam (Techcombank, HOSE: TCB) công bố đã được cơ quan có thẩm quyền chấp thuận thành lập Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International), ngân hàng do Techcombank sở hữu 100% vốn, sẽ hoạt động tại Trung tâm Tài chính Quốc tế tại Việt Nam (V"
-    },
-    {
-     "t": "Ngân hàng đầu tiên công bố đã nhận giấy phép chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-     "u": "https://cafebiz.vn/ngan-hang-dau-tien-cong-bo-da-nhan-giay-phep-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-17626122419245295.chn",
-     "s": "cafebiz.vn",
-     "d": "2026-12-24 19:24",
-     "c": "kd",
-     "m": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam (Techcombank, HOSE: TCB) công bố đã được cơ quan có thẩm quyền chấp thuận thành lập Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International), ngân hàng do Techcombank sở hữu 100% vốn, sẽ hoạt động tại Trung tâm Tài chính Quốc tế tại Việt Nam (V"
-    },
-    {
-     "t": "Techcombank International được chấp thuận thành lập tại VIFC",
-     "u": "https://znews.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-vifc-post1705707.html",
-     "s": "znews.vn",
-     "d": "2026-12-24 19:50",
-     "c": "kd",
-     "m": "Techcombank International nằm trong danh sách nhóm ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế tại Việt Nam (VIFC)."
-    },
-    {
-     "t": "Techcombank International được chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-     "u": "https://nhandan.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-post1013053.html",
-     "s": "nhandan.vn",
-     "d": "2026-12-24 20:55",
-     "c": "kd",
-     "m": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam công bố đã được cơ quan có thẩm quyền chấp thuận thành lập Ngân hàng Trách nhiệm hữu hạn một thành viên Kỹ Thương quốc tế (Techcombank International hoạt động tại Trung tâm Tài chính quốc tế tại Việt Nam (VIFC). Techcombank trở thành “Ngân hàng mạnh nh"
-    },
-    {
-     "t": "Techcombank International - ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-     "u": "https://tuoitre.vn/techcombank-international-ngan-hang-dau-tien-duoc-cap-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-100261224203858927.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-24 22:52",
-     "c": "kd",
-     "m": "Techcombank International nằm trong danh sách nhóm các ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam - VIFC."
-    },
-    {
-     "t": "Techcombank International được chấp thuận thành lập tại VIFC",
-     "u": "https://vietnamnet.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-vifc-2588485.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 11:20",
-     "c": "kd",
-     "m": "Techcombank International, ngân hàng do Techcombank sở hữu 100% vốn, thuộc nhóm các ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC)."
-    },
-    {
-     "t": "Techcombank được chấp thuận thành lập ngân hàng tại VIFC",
-     "u": "https://baochinhphu.vn/techcombank-duoc-chap-thuan-thanh-lap-ngan-hang-tai-vifc-102261225114234847.htm",
-     "s": "baochinhphu.vn",
-     "d": "2026-12-25 11:30",
-     "c": "kd",
-     "m": "(Chinhphu.vn) - Techcombank công bố được chấp thuận thành lập Ngân hàng TNHH MTV Kỹ Thương Quốc tế tại Trung tâm Tài chính Quốc tế Việt Nam (VIFC). Ngân hàng định hướng phát triển dịch vụ tài chính xuyên biên giới, kết nối các định chế tài chính quốc tế."
-    }
-   ]
-  },
-  {
-   "tieu_de": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
-   "diem": 26,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
     "dantri.com.vn",
     "thanhnien.vn",
     "tuoitre.vn",
-    "vietnamnet.vn",
     "vnexpress.net"
    ],
-   "e": [
-    "Mau",
-    "Airbus A321",
-    "VietPhoenixAir",
-    "Hà Nội",
-    "Cà Mau",
-    "Vietnam Airlines"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
-     "u": "https://thanhnien.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-185261224161238653.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-24 15:58",
-     "c": "kd",
-     "m": "Ngay trong ngày đầu tiên Cảng hàng không Cà Mau khai thác trở lại sau thời gian nâng cấp, mở rộng, VietPhoenixAir chính thức khai trương đường bay thẳng kết nối Thủ đô với vùng đất cực Nam Tổ quốc. Cùng ngày, Hãng tiếp nhận thêm tàu bay Airbus A321, tiếp tục củng cố năng lực khai thác và tạo đà cho "
-    },
-    {
-     "t": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus A321",
-     "u": "https://dantri.com.vn/kinh-doanh/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-a321-20261224162738364.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-24 16:51",
-     "c": "kd",
-     "m": "(Dân trí) - VietPhoenixAir chính thức khai trương đường bay thẳng Hà Nội - Cà Mau ngay trong ngày đầu tiên sân bay Cà Mau hoạt động trở lại. Cùng ngày, hãng nhận thêm tàu bay Airbus A321, đáp ứng mục tiêu tăng tốc mở rộng mạng bay, nâng cao năng lực khai thác."
-    },
-    {
-     "t": "Vietnam Airlines mở lại đường bay TP.HCM – Cà Mau",
-     "u": "https://vietnamnet.vn/vietnam-airlines-mo-lai-duong-bay-tp-hcm-ca-mau-2588321.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 18:18",
-     "c": "kd",
-     "m": "Từ ngày 24/12/2026, Vietnam Airlines mở lại đường bay TP.HCM – Cà Mau bằng tàu bay Airbus A321 có sức chở lớn hơn, đáp ứng nhu cầu đi lại và tăng kết nối hàng không với vùng cực Nam Tổ quốc."
-    },
-    {
-     "t": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
-     "u": "https://tuoitre.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-100261224171138543.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-24 19:34",
-     "c": "kd",
-     "m": "Ngay trong ngày đầu tiên sân bay Cà Mau hoạt động trở lại sau nâng cấp, VietPhoenixAir chính thức khai trương đường bay thẳng Hà Nội - Cà Mau. Cùng ngày, hãng đón thêm tàu bay Airbus A321, tăng năng lực khai thác dịp cao điểm cuối năm."
-    },
-    {
-     "t": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, tiếp nhận thêm tàu bay",
-     "u": "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-24 20:00",
-     "c": "kd",
-     "m": "VietPhoenixAir khai trương đường bay thẳng Hà Nội - Cà Mau với tần suất 4 chuyến khứ hồi mỗi tuần, đồng thời bổ sung tàu bay Airbus A321."
-    },
-    {
-     "t": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus",
-     "u": "https://vietnamnet.vn/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-2588345.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 20:05",
-     "c": "kd",
-     "m": "Sáng 24/12, VietPhoenixAir khai trương đường bay thẳng Hà Nội - Cà Mau đúng ngày sân bay Cà Mau hoạt động trở lại. Cùng ngày, hãng nhận thêm một tàu bay Airbus A321."
-    },
-    {
-     "t": "VietPhoenixAir khai trương đường bay Hà Nội - Cà Mau, đón thêm tàu bay Airbus A321",
-     "u": "https://cafef.vn/vietphoenixair-khai-truong-duong-bay-ha-noi-ca-mau-don-them-tau-bay-airbus-a321-188261225073118159.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 08:00",
-     "c": "kd",
-     "m": "Ngay trong ngày đầu tiên Cảng hàng không Cà Mau khai thác trở lại sau thời gian nâng cấp, mở rộng, VietPhoenixAir chính thức khai trương đường bay thẳng kết nối Thủ đô với vùng đất cực Nam Tổ quốc. Cùng ngày, Hãng tiếp nhận thêm tàu bay Airbus A321, tiếp tục củng cố năng lực khai thác và tạo đà cho "
-    }
-   ]
-  },
-  {
-   "tieu_de": "Nhiều người bất ngờ được gỡ lệnh tạm hoãn xuất cảnh",
-   "diem": 21,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "Cần Thơ",
-    "Huế",
-    "Bộ Ngoại giao",
-    "Tết",
-    "Lê Thị Thu Hằng",
-    "Nguyễn Văn Thắng"
-   ],
+   "e": [],
    "k": [
     "Hộ kinh doanh & lập nghiệp"
    ],
    "bai": [
     {
-     "t": "Nhiều người bất ngờ được gỡ lệnh tạm hoãn xuất cảnh",
-     "u": "https://cafef.vn/nhieu-nguoi-bat-ngo-duoc-go-lenh-tam-hoan-xuat-canh-188261224133709701.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-24 14:14",
-     "c": "kd",
-     "m": "Nhiều người bất ngờ nhận được thông báo gỡ lệnh tạm hoãn xuất cảnh với lý do “tạm dừng để xử lý theo chính sách đặc thù về tháo gỡ khó khăn cho người nộp thuế”. Thông tin này khiến những người trong tình cảnh tương tự cũng hy vọng sớm được xuất cảnh, đoàn tụ với gia đình."
-    },
-    {
-     "t": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
-     "u": "https://thanhnien.vn/nguoi-duoc-go-tam-hoan-xuat-canh-nguoi-van-cho-185261224213825032.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 06:00",
-     "c": "kd",
-     "m": "Trong 2 ngày qua, nhiều người nộp thuế bất ngờ nhận được thông báo hủy bỏ tạm hoãn xuất cảnh nhưng cũng còn nhiều người đứng ngồi không yên."
-    },
-    {
-     "t": "Thuế đã hủy tạm hoãn xuất cảnh, 14 ngày sau ra sân bay vẫn không thể bay",
-     "u": "https://thanhnien.vn/thue-da-huy-tam-hoan-xuat-canh-14-ngay-sau-ra-san-bay-van-khong-the-bay-185261225111104013.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 12:06",
-     "c": "kd",
-     "m": "Dù đã được cơ quan thuế thông báo hủy bỏ tạm hoãn xuất cảnh từ 14 ngày trước, người dân ra sân bay vẫn không thể bay. Có trường hợp đã nhận quyết định hủy bỏ tạm hoãn xuất cảnh từ thuế cơ sở gần 1 tháng nhưng website Cục Thuế vẫn chưa cập nhật."
-    },
-    {
-     "t": "Cơ quan Thuế thông báo: Tất cả các cá nhân trong danh sách sau chính thức bị tạm hoãn xuất cảnh từ 16/12",
-     "u": "https://cafef.vn/co-quan-thue-thong-bao-tat-ca-cac-ca-nhan-trong-danh-sach-sau-chinh-thuc-bi-tam-hoan-xuat-canh-tu-16-12-18826122513300781.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 13:28",
-     "c": "vl",
-     "m": "Cơ quan thuế tại Cần Thơ và Huế thông báo tạm hoãn xuất cảnh đối với 19 cá nhân là người kinh doanh, chủ hộ kinh doanh và người đại diện theo pháp luật của doanh nghiệp."
-    },
-    {
-     "t": "Sẽ sớm ban hành nghị quyết gỡ vướng tạm hoãn xuất cảnh, kiều bào an tâm về đón Tết trọn vẹn",
-     "u": "https://tuoitre.vn/se-som-ban-hanh-nghi-quyet-go-vuong-tam-hoan-xuat-canh-kieu-bao-an-tam-ve-don-tet-tron-ven-100261225135845169.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 14:33",
-     "c": "tg",
-     "m": "Thứ trưởng Bộ Ngoại giao Lê Thị Thu Hằng cho biết nghị quyết gỡ vướng tạm hoãn xuất cảnh sẽ sớm được ban hành. Bà con có thể yên tâm về nước đón Tết, vui xuân, thăm thân trọn vẹn."
-    },
-    {
-     "t": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
-     "u": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 22:51",
-     "c": "kd",
-     "m": "(Dân trí) - Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế."
-    },
-    {
-     "t": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
-     "u": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 23:19",
-     "c": "kd",
-     "m": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định."
-    },
-    {
-     "t": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
-     "u": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 23:25",
-     "c": "ct",
-     "m": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà soát nghĩa vụ thuế."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Giá vàng hôm nay 24/12: Vàng miếng, vàng nhẫn SJC tăng 1 triệu đồng",
-   "diem": 19,
-   "c": "kd",
-   "nguon": [
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "SJC",
-    "Fed",
-    "PNJ"
-   ],
-   "k": [
-    "Kinh tế toàn cầu",
-    "Ngân hàng & lãi suất",
-    "Tỷ giá & vàng"
-   ],
-   "bai": [
-    {
-     "t": "Giá vàng hôm nay 24/12: Vàng miếng, vàng nhẫn SJC tăng 1 triệu đồng",
-     "u": "https://vietnamnet.vn/gia-vang-hom-nay-24-12-vang-the-gioi-thung-3-600-sjc-di-ngang-2587985.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 14:12",
-     "c": "kd",
-     "m": "Giá vàng trong nước đầu giờ chiều 24/12 đồng loạt tăng. Vàng miếng và vàng nhẫn SJC cùng đắt thêm 1 triệu đồng/lượng, trong khi các thương hiệu khác điều chỉnh tăng 400.000 đồng/lượng."
-    },
-    {
-     "t": "Giá vàng ngày Giáng sinh hồi phục gần 43 USD/ounce, SJC tăng 1 triệu đồng/lượng",
-     "u": "https://tuoitre.vn/gia-vang-ngay-giang-sinh-hoi-phuc-gan-43-usd-ounce-sjc-tang-1-trieu-dong-luong-100261224205335413.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-24 21:17",
-     "c": "kd",
-     "m": "Giá vàng thế giới tối 24-12 hồi phục lên vùng 3.646 USD/ounce sau khi chạm đáy gần một tháng. Trong nước, giá vàng miếng và vàng nhẫn SJC cùng tăng 1 triệu đồng/lượng."
-    },
-    {
-     "t": "Giá vàng hôm nay 25-12: Vàng thế giới giảm 3 tuần liên tiếp, SJC tăng 1 triệu đồng/lượng",
-     "u": "https://tuoitre.vn/gia-vang-hom-nay-25-12-vang-the-gioi-giam-3-tuan-lien-tiep-sjc-tang-1-trieu-dong-luong-100261225070946768.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-25 07:16",
-     "c": "kd",
-     "m": "Dù hồi phục trong phiên giao dịch trước kỳ nghỉ Giáng sinh, giá vàng thế giới vẫn khép lại tuần giảm thứ ba liên tiếp. Trong nước, giá vàng miếng SJC tăng lên 135,5 triệu đồng/lượng."
-    },
-    {
-     "t": "Giá vàng miếng SJC giảm khoảng 30% từ đỉnh",
-     "u": "https://dantri.com.vn/kinh-doanh/gia-vang-mieng-sjc-giam-khoang-30-tu-dinh-20261224110346102.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 08:39",
-     "c": "kd",
-     "m": "(Dân trí) - Giá vàng thế giới đã bốc hơi 35% từ đỉnh tháng 1 giữa kỳ vọng Fed tiếp tục tăng lãi suất. Tại trong nước, vàng miếng SJC đang cao hơn thế giới quy đổi khoảng 21 triệu đồng/lượng."
-    },
-    {
-     "t": "Giá vàng hôm nay 25.12.2026: Vàng nhẫn PNJ thấp hơn các thương hiệu khác 5 triệu đồng/lượng",
-     "u": "https://thanhnien.vn/gia-vang-hom-nay-25122026-vang-nhan-pnj-thap-hon-cac-thuong-hieu-khac-5-trieu-dong-luong-185261225085701266.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-25 09:04",
-     "c": "kd",
-     "m": "Giá vàng nhẫn PNJ thấp hơn các công ty khác khoảng 5 triệu đồng/lượng. Thị trường vẫn diễn biến ảm đạm khi chỉ còn vài ngày nữa kết thúc năm."
-    },
-    {
-     "t": "Giá vàng ngày 25/12: Tín hiệu mới sau phiên tăng mạnh",
-     "u": "https://vietnamnet.vn/gia-vang-hom-nay-25-12-phuc-hoi-truoc-ky-nghi-giang-sinh-2588371.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 09:21",
-     "c": "kd",
-     "m": "Giá vàng hôm nay 25/12 chững lại sau phiên tăng 1 triệu đồng/lượng. Vàng miếng SJC neo ở mức 135,5 triệu đồng/lượng, vàng nhẫn bám sát với mức chênh lệch chỉ 200.000 đồng/lượng."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Giá xăng dầu đồng loạt tăng, xăng E10 đắt thêm gần 600 đồng/lít",
-   "diem": 19,
-   "c": "kd",
-   "nguon": [
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "E10",
-    "E10RON95-III",
-    "E5RON92"
-   ],
-   "k": [
-    "Giá cả & năng lượng"
-   ],
-   "bai": [
-    {
-     "t": "Giá xăng dầu đồng loạt tăng, xăng E10 đắt thêm gần 600 đồng/lít",
-     "u": "https://vietnamnet.vn/gia-xang-dau-dong-loat-tang-xang-e10-dat-them-gan-600-dong-lit-2588180.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 14:37",
-     "c": "kd",
-     "m": "Tại kỳ điều hành ngày 24/12, giá xăng dầu trong nước đồng loạt được điều chỉnh tăng. Trong đó, giá xăng E10RON95-III tăng 587 đồng/lít, lên mức 18.631 đồng/lít."
-    },
-    {
-     "t": "Giá xăng, dầu cùng tăng",
-     "u": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
+     "t": "Đóng mã số thuế tồn đọng từ 10 năm",
+     "u": "https://vnexpress.net/dong-ma-so-thue-ton-dong-tu-10-nam-5160369.html",
      "s": "vnexpress.net",
-     "d": "2026-12-24 14:38",
+     "d": "2026-12-25 23:34",
      "c": "kd",
-     "m": "Từ 15h hôm nay, giá xăng, dầu cùng tăng 140-590 đồng một lít, kg, theo diễn biến thị trường năng lượng thế giới."
+     "m": "Người nộp thuế ngừng hoạt động từ đủ 10 năm liên tục, không còn nợ và đáp ứng các điều kiện khác sẽ được cơ quan thuế đóng mã số thuế."
     },
     {
-     "t": "Giá xăng dầu đồng loạt tăng, có loại tăng gần 600 đồng/lít",
-     "u": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-dong-loat-tang-co-loai-tang-gan-600-donglit-20261224142527242.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-24 14:39",
-     "c": "kd",
-     "m": "(Dân trí) - Từ 15h ngày 24/12, giá xăng dầu đồng loạt tăng. Trong đó, giá xăng tăng 560-590 đồng/lít."
-    },
-    {
-     "t": "Giá xăng dầu mới nhất, áp dụng từ 15 giờ hôm nay 24.12",
-     "u": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-15-gio-hom-nay-2412-185261224150807776.htm",
+     "t": "Chính thức hơn 500.000 người nộp thuế được tự động đóng mã số thuế",
+     "u": "https://thanhnien.vn/chinh-thuc-hon-500000-nguoi-nop-thue-duoc-tu-dong-dong-ma-so-thue-185261225234923649.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-24 15:15",
+     "d": "2026-12-26 07:19",
      "c": "kd",
-     "m": "Bộ Công thương công bố thông tin điều hành giá xăng dầu mới nhất, áp dụng trên thị trường ngay từ 15 giờ hôm nay 24.12. Giá xăng dầu trong nước đồng loạt tăng nhưng vẫn thấp hơn nhiều nước lân cận."
+     "m": "Người nộp thuế ở trạng thái ngừng hoạt động nhưng chưa đóng mã số thuế (03) hoặc không hoạt động tại địa chỉ đã đăng ký (06) từ đủ 10 năm liên tục trở lên sẽ được tự động đóng mã số thuế nếu đáp ứng điều kiện."
     },
     {
-     "t": "Giá xăng dầu hôm nay 25/12: Xăng E5RON92 lên sát 18.000 đồng/lít",
-     "u": "https://vietnamnet.vn/gia-xang-dau-hom-nay-25-12-xang-e5ron92-len-sat-18-000-dong-lit-2588413.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-25 08:24",
-     "c": "kd",
-     "m": "Giá xăng dầu hôm nay (25/12) trên thị trường quốc tế nghỉ giao dịch trong ngày Giáng sinh. Trong nước, giá xăng dầu được điều chỉnh tăng từ chiều qua. Trong đó, giá xăng E5RON92 lên sát 18.000 đồng/lít."
-    },
-    {
-     "t": "Nguyên nhân giá xăng dầu đồng loạt tăng, xăng E10 lên hơn 18.600 đồng/lít",
-     "u": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-dau-dong-loat-tang-xang-e10-len-hon-18600-donglit-20261225115804953.htm",
+     "t": "Xử lý mã số thuế tồn đọng từ 10 năm, nhiều trường hợp nợ thuế được tạm ngưng hoãn xuất cảnh",
+     "u": "https://dantri.com.vn/kinh-doanh/xu-ly-ma-so-thue-ton-dong-tu-10-nam-nhieu-truong-hop-no-thue-duoc-tam-ngung-hoan-xuat-canh-20261226000838424.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-25 12:14",
+     "d": "2026-12-26 07:25",
      "c": "kd",
-     "m": "(Dân trí) - Giá xăng dầu trong nước đồng loạt tăng từ chiều 24/12 sau khi giá thành phẩm thế giới đi lên, trong bối cảnh thị trường dầu thô biến động mạnh bởi lo ngại nguồn cung và tồn kho."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
-   "diem": 17,
-   "c": "kd",
-   "nguon": [
-    "baoquocte.vn",
-    "congthuong.vn",
-    "dantri.com.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Trung Quốc"
-   ],
-   "k": [
-    "Xuất nhập khẩu"
-   ],
-   "bai": [
-    {
-     "t": "Xuất khẩu sầu riêng lập kỷ lục nhưng chủ yếu xuất sang Trung Quốc",
-     "u": "https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-24 14:57",
-     "c": "kd",
-     "m": "Xuất khẩu sầu riêng đạt 4,3 tỷ USD sau 11 tháng, vượt kỷ lục cả năm ngoái, nhưng gần 96% kim ngạch đến từ Trung Quốc."
+     "m": "(Dân trí) - Người không hoạt động tại địa chỉ đã đăng ký, người xuất cảnh định cư và kiều bào có nợ thuế gốc dưới ngưỡng quy định được tạm ngưng biện pháp tạm hoãn xuất cảnh đến hết ngày 30/6/2028, trừ trường hợp đang bị xác định trốn thuế, gian lận thuế."
     },
     {
-     "t": "Sầu riêng lập kỷ lục xuất khẩu 4,33 tỷ USD, giá trong nước bắt đầu hạ nhiệt",
-     "u": "https://dantri.com.vn/kinh-doanh/sau-rieng-lap-ky-luc-xuat-khau-433-ty-usd-gia-trong-nuoc-bat-dau-ha-nhiet-20261225081622691.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-25 08:25",
+     "t": "Đóng mã số thuế, doanh nghiệp ngừng hoạt động được giảm đến 70% tiền phạt",
+     "u": "https://tuoitre.vn/dong-ma-so-thue-doanh-nghiep-ngung-hoat-dong-duoc-giam-den-70-tien-phat-100261226080718226.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-26 08:30",
      "c": "kd",
-     "m": "(Dân trí) - Dù kim ngạch xuất khẩu lập đỉnh mới, giá sầu riêng trong nước những ngày cuối năm đã hạ nhiệt sau thời gian tăng mạnh."
-    },
-    {
-     "t": "Giá cà phê hôm nay 25 12 robusta lập đỉnh 3 tuần nông dân tiếp tục găm hàng chờ giá lên Xuất khẩu sầu riêng Việt lập kỷ lục nhưng rủi ro cao",
-     "u": "https://baoquocte.vn/gia-ca-phe-hom-nay-25-12-robusta-lap-dinh-3-tuan-nong-dan-tiep-tuc-gam-hang-cho-gia-len-xuat-khau-sau-rieng-viet-lap-ky-luc-nhung-rui-ro-cao-485617.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-25 11:45",
-     "c": "kd",
-     "m": "Báo Thế giới và Việt Nam cập nhật giá nông sản hôm nay 25 12 2026 giá cà phê giá tiêu giá gạo xuất khẩu giao dịch trên thị trường quốc tế và trong nước"
-    },
-    {
-     "t": "Xuất khẩu hồ tiêu năm 2026 lập kỷ lục 1,8 tỷ USD",
-     "u": "https://congthuong.vn/xuat-khau-ho-tieu-nam-2026-lap-ky-luc-1-8-ty-usd-486681.html",
-     "s": "congthuong.vn",
-     "d": "2026-12-25 14:55",
-     "c": "kd",
-     "m": "Xuất khẩu hồ tiêu năm 2026 ước đạt 277.000 tấn, kim ngạch 1,8 tỷ USD, xác lập mức cao nhất từ trước đến nay, củng cố vị thế của Việt Nam trên thị trường gia vị thế giới."
+     "m": "Không chỉ được gỡ tạm hoãn xuất cảnh, người nộp thuế thuộc diện áp dụng chính sách đặc thù còn được cắt giảm hồ sơ khai thuế, thủ tục về hóa đơn. Mức giảm tiền phạt vi phạm hành chính về thủ tục thuế lên đến 70% đối với doanh nghiệp và 85% đối với hộ kinh doanh."
     }
    ]
   },
@@ -702,8 +325,229 @@
    ]
   },
   {
-   "tieu_de": "Sức hấp dẫn của nhà ở xã hội Viglacera",
-   "diem": 15,
+   "tieu_de": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
+   "diem": 14,
+   "c": "vl",
+   "nguon": [
+    "baochinhphu.vn",
+    "cafef.vn",
+    "sggp.org.vn"
+   ],
+   "e": [
+    "Bộ Nội vụ"
+   ],
+   "k": [
+    "Làm thêm & việc tự do",
+    "Quốc hội & lập pháp",
+    "Thể chế & cải cách",
+    "Trợ cấp & quyền lợi lao động"
+   ],
+   "bai": [
+    {
+     "t": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
+     "u": "https://baochinhphu.vn/bo-noi-vu-de-xuat-rut-ngan-thoi-han-giai-quyet-11-thu-tuc-bao-hiem-xa-hoi-102261225102036948.htm",
+     "s": "baochinhphu.vn",
+     "d": "2026-12-25 10:22",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Nhằm đơn giản hóa thủ tục hành chính, nâng cao hiệu quả giải quyết chế độ bảo hiểm xã hội, Bộ Nội vụ đề xuất nhiều quy định cải cách đáng chú ý trong dự thảo Nghị định hướng dẫn thi hành Luật Bảo hiểm xã hội sửa đổi."
+    },
+    {
+     "t": "Bộ Nội vụ đề xuất rút ngắn thời hạn giải quyết 11 thủ tục bảo hiểm xã hội",
+     "u": "https://cafef.vn/bo-noi-vu-de-xuat-rut-ngan-thoi-han-giai-quyet-11-thu-tuc-bao-hiem-xa-hoi-188261225103013332.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-25 11:24",
+     "c": "vl",
+     "m": "Nhằm đơn giản hóa thủ tục hành chính, nâng cao hiệu quả giải quyết chế độ bảo hiểm xã hội, Bộ Nội vụ đề xuất 11 quy định cải cách đáng chú ý trong dự thảo Nghị định hướng dẫn thi hành Luật Bảo hiểm xã hội sửa đổi."
+    },
+    {
+     "t": "Từ năm 2027, người tham gia bảo hiểm xã hội có thêm nhiều quyền lợi",
+     "u": "https://www.sggp.org.vn/tu-nam-2027-nguoi-tham-gia-bao-hiem-xa-hoi-co-them-nhieu-quyen-loi-post888595.html",
+     "s": "sggp.org.vn",
+     "d": "2026-12-26 10:23",
+     "c": "vl",
+     "m": "Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội năm 2026 có hiệu lực từ ngày 1-3-2027, với nhiều điều chỉnh liên quan trực tiếp đến người lao động, người hưởng lương hưu và các chế độ bảo hiểm xã hội. Cử tri kiến nghị mở rộng bảo hiểm xã hội với người lao động phi chính thức Những thay đổ"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Cấm xe qua hầm Thủ Thiêm trong 4 đêm để kiểm định",
+   "diem": 14,
+   "c": "ct",
+   "nguon": [
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Sài Gòn",
+    "Thủ Thiêm",
+    "TP HCM"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Cấm xe qua hầm Thủ Thiêm trong 4 đêm để kiểm định",
+     "u": "https://vnexpress.net/cam-xe-qua-ham-thu-thiem-trong-4-dem-de-kiem-dinh-5160231.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 16:01",
+     "c": "ct",
+     "m": "Trong 4 đêm từ 25 đến 28/12, cơ quan chức năng cấm tất cả xe qua hầm Thủ Thiêm (hầm sông Sài Gòn) để kiểm định toàn diện sau 15 năm khai thác."
+    },
+    {
+     "t": "Hầm Thủ Thiêm tạm ngưng lưu thông 4 đêm để kiểm định sau 15 năm khai thác",
+     "u": "https://thanhnien.vn/ham-thu-thiem-tam-ngung-luu-thong-4-dem-de-kiem-dinh-sau-15-nam-khai-thac-185261225165708133.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-25 17:01",
+     "c": "kd",
+     "m": "Sau 15 năm đưa vào sử dụng, đường hầm sông Sài Gòn (hầm Thủ Thiêm) sẽ được kiểm định toàn diện tình trạng kỹ thuật và khả năng chịu lực. Để phục vụ công tác này, hầm sẽ tạm đóng cửa vào ban đêm từ 25 - 28.12."
+    },
+    {
+     "t": "Tạm cấm xe qua hầm sông Sài Gòn vào ban đêm để kiểm định sau 15 năm khai thác từ tối nay",
+     "u": "https://tuoitre.vn/tam-cam-xe-qua-ham-song-sai-gon-vao-ban-dem-de-kiem-dinh-sau-15-nam-khai-thac-tu-toi-nay-100261225171657957.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-25 18:19",
+     "c": "ct",
+     "m": "TP.HCM tạm cấm xe từ 23h đến 4h sáng hôm sau kể từ tối nay đến 28-12, để kiểm định nhằm đánh giá tình trạng kết cấu, khả năng chịu lực và mức độ an toàn của công trình."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Đề xuất sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+   "diem": 14,
+   "c": "ct",
+   "nguon": [
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Bộ Chính trị",
+    "Bộ Quốc phòng"
+   ],
+   "k": [
+    "Tinh gọn bộ máy",
+    "Xung đột & an ninh",
+    "Đại hội & nhân sự cấp cao"
+   ],
+   "bai": [
+    {
+     "t": "Đề xuất sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+     "u": "https://vietnamnet.vn/de-xuat-sap-nhap-canh-sat-bien-vao-bo-doi-bien-phong-2588568.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-25 16:16",
+     "c": "ct",
+     "m": "Đề án tiếp tục điều chỉnh tổ chức Quân đội tinh, gọn, mạnh, hiện đại đã được Quân ủy Trung ương thông qua và trình Bộ Chính trị xem xét, trong đó có phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng."
+    },
+    {
+     "t": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
+     "u": "https://vnexpress.net/trinh-bo-chinh-tri-phuong-an-sap-nhap-canh-sat-bien-vao-bo-doi-bien-phong-5160267.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 16:47",
+     "c": "ct",
+     "m": "Đề án về tổ chức quân đội trình Bộ Chính trị đề xuất sáp nhập Cảnh sát biển Việt Nam vào Bộ đội Biên phòng, tổ chức lại Tổng cục Công nghiệp quốc phòng thành cục."
+    },
+    {
+     "t": "Đề xuất sáp nhập Cảnh sát biển Việt Nam vào Bộ đội Biên phòng, sáp nhập một số Binh đoàn",
+     "u": "https://tuoitre.vn/de-xuat-sap-nhap-canh-sat-bien-viet-nam-vao-bo-doi-bien-phong-sap-nhap-mot-so-binh-doan-100261225170426287.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-25 17:55",
+     "c": "ct",
+     "m": "Theo đề án, Bộ Quốc phòng tiếp tục điều chỉnh tổ chức, biên chế một số cơ quan, đơn vị theo hướng tinh gọn, phù hợp với yêu cầu, nhiệm vụ trong tình hình mới."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Hải Phòng đầu tư gần 40.000 tỉ đồng mở rộng cửa ngõ giao thương quốc tế",
+   "diem": 13,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Hải Phòng",
+    "Lạch Huyện",
+    "Tết"
+   ],
+   "k": [
+    "Lương thưởng & thu nhập"
+   ],
+   "bai": [
+    {
+     "t": "Hải Phòng đầu tư gần 40.000 tỉ đồng mở rộng cửa ngõ giao thương quốc tế",
+     "u": "https://thanhnien.vn/hai-phong-dau-tu-gan-40000-ti-dong-mo-rong-cua-ngo-giao-thuong-quoc-te-185261225081938755.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-25 08:46",
+     "c": "kd",
+     "m": "Với việc đầu tư gần 40.000 tỉ đồng xây dựng thêm 6 bến cảng nước sâu tại Lạch Huyện, cảng biển Hải Phòng đang mở rộng cửa ngõ giao thương quốc tế, đón đầu những tuyến hàng hải xuyên lục địa."
+    },
+    {
+     "t": "Thưởng Tết ở Hải Phòng từ 475.000 đến 143 triệu đồng",
+     "u": "https://vnexpress.net/thuong-tet-o-hai-phong-tu-475-000-den-143-trieu-dong-5160325.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 21:05",
+     "c": "ct",
+     "m": "Mức thưởng Tết Nguyên đán 2027 tại Hải Phòng dự kiến bình quân 8,18 triệu đồng một người, tăng 11% so với năm trước, mức cao nhất gấp hơn 300 lần thấp nhất."
+    },
+    {
+     "t": "Hải Phòng thu nội địa gần 104.000 tỷ đồng năm 2026",
+     "u": "https://dantri.com.vn/kinh-doanh/hai-phong-thu-noi-dia-gan-104000-ty-dong-nam-2026-20261225225515226.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-26 07:14",
+     "c": "kd",
+     "m": "(Dân trí) - Thu nội địa Hải Phòng năm 2026 ước đạt 103.866 tỷ đồng, năm thứ hai liên tiếp vượt mốc 100.000 tỷ đồng. Năm tới, thành phố được Trung ương giao thu 117.020 tỷ đồng."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Thuế VAT từ ngày 1/1/2027, thông tin mới nhất từ Bộ Tài chính",
+   "diem": 13,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Bộ Tài chính",
+    "VAT"
+   ],
+   "k": [
+    "Doanh nghiệp & thương vụ",
+    "Giá cả & năng lượng",
+    "Hộ kinh doanh & lập nghiệp"
+   ],
+   "bai": [
+    {
+     "t": "Thuế VAT từ ngày 1/1/2027, thông tin mới nhất từ Bộ Tài chính",
+     "u": "https://vietnamnet.vn/thue-vat-tu-ngay-1-1-2027-thong-tin-moi-nhat-tu-bo-tai-chinh-2588419.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-25 09:15",
+     "c": "kd",
+     "m": "Bộ Tài chính cho biết, từ 1/1/2027, hàng hóa, dịch vụ đang được giảm 2% thuế VAT sẽ trở lại mức thuế suất 10%. Cơ quan này cũng đề xuất khôi phục việc kê khai, nộp thuế VAT đối với xăng dầu sau khi chính sách ưu đãi hiện hành hết hiệu lực."
+    },
+    {
+     "t": "Bộ Tài chính: Chưa nâng ngưỡng doanh thu miễn thuế hộ kinh doanh lên 3 tỷ đồng",
+     "u": "https://vnexpress.net/bo-tai-chinh-chua-nang-nguong-doanh-thu-mien-thue-ho-kinh-doanh-len-3-ty-dong-5160263.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 16:32",
+     "c": "kd",
+     "m": "Bộ Tài chính cho rằng chưa cần nâng ngưỡng doanh thu miễn thuế lên 3 tỷ đồng một năm, bởi với mức 1 tỷ đồng, hơn 96% hộ kinh doanh đã không phải nộp thuế."
+    },
+    {
+     "t": "Bộ Tài chính: Ngưỡng doanh thu miễn thuế 1 tỷ đồng là phù hợp",
+     "u": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-nguong-doanh-thu-mien-thue-1-ty-dong-la-phu-hop-20261225174525841.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-25 17:57",
+     "c": "kd",
+     "m": "(Dân trí) - Trước kiến nghị nâng ngưỡng doanh thu miễn thuế thu nhập cá nhân, không chịu thuế giá trị gia tăng lên 3 tỷ đồng/năm, Bộ Tài chính cho rằng mức 1 tỷ đồng hiện hành là phù hợp."
+    }
+   ]
+  },
+  {
+   "tieu_de": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
+   "diem": 13,
    "c": "kd",
    "nguon": [
     "cafef.vn",
@@ -711,156 +555,131 @@
     "tuoitre.vn"
    ],
    "e": [
-    "Hà Nội",
-    "Tiên Dương",
-    "FLC",
-    "Phúc Thịnh",
-    "Đại Mỗ",
-    "FLC Premier Parc"
+    "GELEX",
+    "SBI Holdings",
+    "FPT",
+    "VIXEX",
+    "Bộ Tài chính",
+    "Nhật Bản"
    ],
    "k": [
-    "Bất động sản"
+    "Công nghệ & khởi nghiệp",
+    "Doanh nghiệp & thương vụ"
    ],
    "bai": [
     {
-     "t": "Sức hấp dẫn của nhà ở xã hội Viglacera",
-     "u": "https://thanhnien.vn/suc-hap-dan-cua-nha-o-xa-hoi-viglacera-185261203163208021.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-24 18:00",
-     "c": "kd",
-     "m": ""
-    },
-    {
-     "t": "Viglacera sắp mở bán 2.633 căn nhà ở xã hội ở Hà Nội với giá gần 30 triệu/m2",
-     "u": "https://cafef.vn/viglacera-sap-mo-ban-2633-can-nha-o-xa-hoi-o-ha-noi-voi-gia-gan-30-trieu-m2-188261224231858638.chn",
+     "t": "SBI Holdings, FPT, GELEX và VIXEX bắt tay hợp tác, mở đường cho một thương vụ bom tấn trong lĩnh vực tài sản số",
+     "u": "https://cafef.vn/sbi-holdings-fpt-gelex-va-vixex-bat-tay-hop-tac-mo-duong-cho-mot-thuong-vu-bom-tan-trong-linh-vuc-tai-san-so-188261225185145207.chn",
      "s": "cafef.vn",
-     "d": "2026-12-24 23:18",
+     "d": "2026-12-25 18:51",
      "c": "kd",
-     "m": "Từ quý I/2027, người dân có thể nộp hồ sơ đăng ký tại dự án Tiên Dương 1, xã Phúc Thịnh. Giá bán tạm tính là 29,868 triệu đồng/m2."
+     "m": "Tập đoàn tài chính SBI Holdings của Nhật Bản đang xem xét phương án đầu tư vào VIXEX, một trong năm doanh nghiệp vượt qua vòng đánh giá sơ bộ đầu tiên của Bộ Tài chính để tham gia thị trường tài sản mã hóa tại Việt Nam."
     },
     {
-     "t": "Hà Nội sắp mở bán hàng nghìn căn nhà ở xã hội, giá gần 30 triệu đồng/m²",
-     "u": "https://tuoitre.vn/ha-noi-sap-mo-ban-hang-nghin-can-nha-o-xa-hoi-gia-gan-30-trieu-dong-m-100261225095245695.htm",
+     "t": "GELEX bắt tay hợp tác quốc tế lĩnh vực blockchain và tài chính số",
+     "u": "https://tuoitre.vn/gelex-bat-tay-hop-tac-quoc-te-linh-vuc-blockchain-va-tai-chinh-so-100261225201812189.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-25 11:05",
+     "d": "2026-12-25 20:30",
      "c": "kd",
-     "m": "Hơn 2.600 căn nhà ở xã hội tại dự án Tiên Dương 1 dự kiến tiếp nhận hồ sơ đăng ký mua từ quý 1-2027, với giá tạm tính gần 29,9 triệu đồng/m². Cùng đó, dự án nhà ở xã hội của Tập đoàn FLC tại phường Đại Mỗ cũng chuẩn bị mở bán, giá cao nhất hơn 33,35 triệu đồng/m²."
+     "m": "Hoạt động hợp tác thể hiện quyết tâm mạnh mẽ của các doanh nghiệp trong nước kết nối với nguồn lực quốc tế để tiếp cận kinh nghiệm vận hành và các chuẩn mực quản trị tiên tiến, đồng thời từng bước xây dựng năng lực nội tại cho thị trường."
     },
     {
-     "t": "Giám đốc công ty bị điều tra vì rao bán 'suất ngoại giao' nhà ở xã hội",
-     "u": "https://cafef.vn/giam-doc-cong-ty-bi-dieu-tra-vi-rao-ban-suat-ngoai-giao-nha-o-xa-hoi-188261225135617318.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 14:10",
+     "t": "SBI Holdings, FPT, GELEX và VIXEX hợp tác thúc đẩy kinh tế chuỗi khối",
+     "u": "https://thanhnien.vn/sbi-holdings-fpt-gelex-va-vixex-hop-tac-thuc-day-kinh-te-chuoi-khoi-185261225194400144.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-25 21:00",
      "c": "kd",
-     "m": "Giám đốc doanh nghiệp bị điều tra vì rao bán “suất ngoại giao” nhà ở xã hội tại hàng loạt dự án ở Hà Nội, sử dụng chiêu thức ký hợp đồng tư vấn để lừa đảo, chiếm đoạt tiền của người dân."
-    },
-    {
-     "t": "FLC mở bán nhà ở xã hội gần Aeon Mall Hà Đông giá từ 1,4 tỷ đồng/căn: Điều kiện nào để được mua?",
-     "u": "https://cafef.vn/flc-mo-ban-nha-o-xa-hoi-gan-aeon-mall-ha-dong-gia-tu-14-ty-dong-can-dieu-kien-nao-de-duoc-mua-188261225165051577.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-25 16:50",
-     "c": "kd",
-     "m": "Nhà ở xã hội tại dự án FLC Premier Parc (Hà Nội) có giá từ khoảng 1,4 tỷ đồng/căn, dự kiến nhận hồ sơ đăng ký từ ngày 21/1/2027. Tuy nhiên, người mua phải đáp ứng các điều kiện về đối tượng, nhà ở và thu nhập theo quy định."
+     "m": "Hợp tác giữa các bên diễn ra trong bối cảnh Việt Nam thúc đẩy mạnh mẽ nền kinh tế số, thể hiện quyết tâm mạnh mẽ của các doanh nghiệp trong nước kết nối với nguồn lực quốc tế, tiếp cận kinh nghiệm vận hành và các chuẩn mực quản trị tiên tiến, đồng thời từng bước xây dựng năng lực nội tại cho thị trư"
     }
    ]
   },
   {
-   "tieu_de": "Năm 2026, kỷ luật 8.095 đảng viên, trong đó 10 cán bộ diện Trung ương quản lý",
-   "diem": 14,
-   "c": "ct",
+   "tieu_de": "Thông điệp Giáng sinh của Giáo hoàng Leo XIV: Đoàn kết trong một thế giới 'phức tạp'",
+   "diem": 12,
+   "c": "tg",
    "nguon": [
+    "baoquocte.vn",
     "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
+    "tuoitre.vn"
    ],
    "e": [
-    "Bộ Chính trị",
-    "Ban Bí thư",
-    "Ủy ban Kiểm tra Trung ương"
+    "Leo XIV",
+    "AI",
+    "Mỹ"
    ],
    "k": [
-    "Đại hội & nhân sự cấp cao"
+    "Khoa học công nghệ & chuyển đổi số",
+    "Xung đột & an ninh"
    ],
    "bai": [
     {
-     "t": "Năm 2026, kỷ luật 8.095 đảng viên, trong đó 10 cán bộ diện Trung ương quản lý",
-     "u": "https://tuoitre.vn/nam-2026-ky-luat-8095-dang-vien-trong-do-10-can-bo-dien-trung-uong-quan-ly-100261224142749252.htm",
+     "t": "Thông điệp Giáng sinh của Giáo hoàng Leo XIV: Đoàn kết trong một thế giới 'phức tạp'",
+     "u": "https://tuoitre.vn/thong-diep-giang-sinh-cua-giao-hoang-leo-xiv-doan-ket-trong-mot-the-gioi-phuc-tap-100261225113553568.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-24 15:01",
-     "c": "ct",
-     "m": "Trong năm 2026, cấp ủy, ủy ban kiểm tra các cấp đã thi hành kỷ luật 8.095 đảng viên, trong đó Bộ Chính trị, Ban Bí thư, Ủy ban Kiểm tra Trung ương đã kỷ luật 10 cán bộ diện Trung ương quản lý."
+     "d": "2026-12-25 12:11",
+     "c": "tg",
+     "m": "Giáo hoàng Leo XIV nhắc đến những rối ren của thời cuộc, kêu gọi con người quan tâm, chăm sóc lẫn nhau."
     },
     {
-     "t": "Năm 2026, kỷ luật 10 cán bộ diện Trung ương quản lý",
-     "u": "https://vietnamnet.vn/nam-2026-ky-luat-10-can-bo-dien-trung-uong-quan-ly-2588203.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 15:02",
-     "c": "ct",
-     "m": "Trong năm 2026, cấp ủy, ủy ban kiểm tra các cấp đã thi hành kỷ luật 8.095 đảng viên. Trong đó, Bộ Chính trị, Ban Bí thư, Ủy ban Kiểm tra Trung ương đã kỷ luật 10 cán bộ diện Trung ương quản lý."
-    },
-    {
-     "t": "Năm 2026 có 8.095 đảng viên bị kỷ luật",
-     "u": "https://thanhnien.vn/nam-2026-co-8095-dang-vien-bi-ky-luat-185261224174316293.htm",
+     "t": "Lời cảnh tỉnh của Giáo hoàng Leo XIV trong dịp Giáng sinh",
+     "u": "https://thanhnien.vn/loi-canh-tinh-cua-giao-hoang-leo-xiv-trong-dip-giang-sinh-185261225191856639.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-24 18:52",
-     "c": "ct",
-     "m": "Trong năm 2026, cấp ủy, ủy ban kiểm tra các cấp đã thi hành kỷ luật 8.095 đảng viên. Qua thanh tra, phát hiện vi phạm về kinh tế gần 142.000 tỉ đồng, 8.952 ha đất; chuyển 69 vụ việc có dấu hiệu tội phạm sang cơ quan điều tra."
+     "d": "2026-12-25 20:45",
+     "c": "tg",
+     "m": "Trong thông điệp Giáng sinh, Giáo hoàng Leo XIV kêu gọi cộng đồng quốc tế 'thức tỉnh' trước những rủi ro từ trí tuệ nhân tạo (AI) và nỗi đau mà các cuộc xung đột đang gây ra cho con người."
+    },
+    {
+     "t": "Giáo hoàng Leo XIV Tổng thống Mỹ và các nhà lãnh đạo thế giới gửi thông điệp Giáng sinh 2026",
+     "u": "https://baoquocte.vn/giao-hoang-leo-xiv-tong-thong-my-va-cac-nha-lanh-dao-the-gioi-gui-thong-diep-giang-sinh-2026-485821.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-26 10:19",
+     "c": "kd",
+     "m": "Nhân dịp lễ Giáng sinh 2026 Giáo hoàng Leo XIV cùng nhiều nhà lãnh đạo thế giới đã gửi đi những thông điệp đề cao tình yêu thương lòng nhân ái sự sẻ chia và tinh thần đoàn kết đồng thời nhấn mạnh trách nhiệm của con người trong việc xây dựng một thế giới hòa bình nhân văn và phát triển bền vững"
     }
    ]
   },
   {
-   "tieu_de": "LPBank có tân nữ Chủ tịch sinh năm 1981",
-   "diem": 14,
-   "c": "kd",
+   "tieu_de": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
+   "diem": 11,
+   "c": "ct",
    "nguon": [
-    "cafef.vn",
-    "vietnamnet.vn",
+    "tuoitre.vn",
     "vnexpress.net"
    ],
    "e": [
-    "LPBank",
-    "Dương Hoài Liên",
-    "HĐQT",
-    "Hồ Nam Tiến",
-    "VIB",
-    "Sacombank"
+    "Long Thành",
+    "Airbus A321",
+    "ORAT",
+    "AI"
    ],
    "k": [
-    "Ngân hàng & lãi suất",
-    "Đại hội & nhân sự cấp cao"
+    "Hạ tầng chiến lược",
+    "Khoa học công nghệ & chuyển đổi số"
    ],
    "bai": [
     {
-     "t": "LPBank có tân nữ Chủ tịch sinh năm 1981",
-     "u": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-24 15:05",
-     "c": "kd",
-     "m": "Bà Dương Hoài Liên, người có 21 năm kinh nghiệm trong lĩnh vực tài chính – ngân hàng vừa được bầu làm Chủ tịch HĐQT LPBank."
-    },
-    {
-     "t": "Ngân hàng LPBank có chủ tịch mới",
-     "u": "https://vnexpress.net/ngan-hang-lpbank-co-chu-tich-moi-5159781.html",
+     "t": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
+     "u": "https://vnexpress.net/san-bay-long-thanh-dien-tap-phuc-vu-chuyen-bay-quoc-te-5159947.html",
      "s": "vnexpress.net",
-     "d": "2026-12-24 15:15",
-     "c": "kd",
-     "m": "LPBank bầu bà Dương Hoài Liên giữ chức Chủ tịch HĐQT, phân công ông Hồ Nam Tiến làm Phó chủ tịch thường trực, hướng đến củng cố năng lực quản trị, triển khai các mục tiêu phát triển."
+     "d": "2026-12-25 05:46",
+     "c": "ct",
+     "m": "Máy bay thật và nhân viên đóng vai hành khách được huy động để kiểm tra khả năng vận hành sân bay Long Thành trước khi khai thác thương mại, sáng 25/12."
     },
     {
-     "t": "LPBank có Chủ tịch Hội đồng quản trị mới, hướng tới giai đoạn phát triển 2027",
-     "u": "https://vietnamnet.vn/lpbank-co-chu-tich-hoi-dong-quan-tri-moi-huong-toi-giai-doan-phat-trien-2027-2588261.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-24 16:15",
-     "c": "kd",
-     "m": "Bà Dương Hoài Liên được Hội đồng quản trị (HĐQT) LPBank tín nhiệm bầu giữ chức Chủ tịch HĐQT từ ngày 24/12/2026."
+     "t": "Airbus A321 hoàn thành chuyến bay kiểm chứng hàng loạt quy trình ở sân bay Long Thành",
+     "u": "https://tuoitre.vn/airbus-a321-hoan-thanh-chuyen-bay-kiem-chung-hang-loat-quy-trinh-o-san-bay-long-thanh-100261225121509894.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-25 13:13",
+     "c": "ct",
+     "m": "Lần đầu tiên có máy bay thật tham gia, chương trình ORAT tại sân bay Long Thành là bước quan trọng để kiểm chứng sự phối hợp giữa con người, thiết bị và quy trình phục vụ hành khách trước khi sân bay chính thức khai thác."
     },
     {
-     "t": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
-     "u": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-24 21:20",
-     "c": "kd",
-     "m": "Bắt đầu sự nghiệp ngân hàng ở tuổi 23, bà Dương Hoài Liên đã trải qua 2 ngân hàng gồm VIB, Sacombank từ vị trí nhân viên đến quản lý cấp trung trước khi gia nhập LPBank."
+     "t": "Những cỗ máy vận hành nhà ga sân bay Long Thành",
+     "u": "https://vnexpress.net/nhung-co-may-van-hanh-nha-ga-san-bay-long-thanh-5160100.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-25 15:22",
+     "c": "ct",
+     "m": "Nhiều thiết bị hiện đại như sinh trắc học tự động, quét hành lý hàng hóa, công nghệ AI... được đưa vào vận hành tại sân bay Long Thành."
     }
    ]
   }
@@ -873,18 +692,8 @@
   },
   {
    "ten": "Airbus A321",
-   "gan_day": 9,
-   "nen": 0.0
-  },
-  {
-   "ten": "Noel",
-   "gan_day": 17,
-   "nen": 1.3
-  },
-  {
-   "ten": "Mau",
-   "gan_day": 9,
-   "nen": 0.3
+   "gan_day": 8,
+   "nen": 0.1
   },
   {
    "ten": "Cục Thuế",
@@ -892,23 +701,23 @@
    "nen": 0.5
   },
   {
+   "ten": "Noel",
+   "gan_day": 15,
+   "nen": 1.4
+  },
+  {
+   "ten": "Lan Thương",
+   "gan_day": 7,
+   "nen": 0.1
+  },
+  {
    "ten": "Techcombank International",
    "gan_day": 6,
    "nen": 0.0
   },
   {
-   "ten": "Singapore",
-   "gan_day": 16,
-   "nen": 1.8
-  },
-  {
-   "ten": "Cà Mau",
-   "gan_day": 11,
-   "nen": 1.0
-  },
-  {
-   "ten": "Starlink",
-   "gan_day": 7,
+   "ten": "Mau",
+   "gan_day": 8,
    "nen": 0.4
   },
   {
@@ -917,12 +726,12 @@
    "nen": 0.8
   },
   {
-   "ten": "Cần Giờ",
+   "ten": "Huân",
    "gan_day": 5,
    "nen": 0.0
   },
   {
-   "ten": "WHO",
+   "ten": "Meta",
    "gan_day": 5,
    "nen": 0.0
   },
@@ -932,14 +741,24 @@
    "nen": 0.2
   },
   {
-   "ten": "Bến Thành",
-   "gan_day": 5,
-   "nen": 0.1
+   "ten": "Singapore",
+   "gan_day": 14,
+   "nen": 1.9
   },
   {
-   "ten": "Vũ trụ & thiên văn",
-   "gan_day": 33,
-   "nen": 6.2
+   "ten": "châu Á",
+   "gan_day": 19,
+   "nen": 3.0
+  },
+  {
+   "ten": "Hạ tầng chiến lược",
+   "gan_day": 40,
+   "nen": 7.6
+  },
+  {
+   "ten": "Reuters",
+   "gan_day": 6,
+   "nen": 0.3
   }
  ]
 }
