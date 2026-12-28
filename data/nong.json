@@ -1,76 +1,141 @@
 {
- "capnhat": "2026-12-28 12:21",
+ "capnhat": "2026-12-29 05:08",
  "tin": [
   {
-   "tieu_de": "VIFC-HCMC trao giấy phép thành lập và hoạt động ngân hàng thành viên, mở đường cho những giao dịch đầu tiên 2027",
-   "diem": 22,
-   "c": "kd",
+   "tieu_de": "Lịch chi trả gộp 2 tháng lương hưu trước tết 2027 tại 34 tỉnh, thành",
+   "diem": 26,
+   "c": "vl",
    "nguon": [
     "cafef.vn",
     "thanhnien.vn",
+    "tienphong.vn",
     "tuoitre.vn",
-    "vietnamnet.vn",
-    "znews.vn"
+    "vietnamplus.vn",
+    "xaydungchinhsach.chinhphu.vn"
    ],
    "e": [
-    "VIFC-HCMC",
-    "Techcombank International",
-    "MB Global",
-    "TP HCM",
-    "Hồ Chí Minh"
+    "Tết",
+    "Tết Vị",
+    "Đinh Mùi",
+    "NGUYÊN ĐÁN"
    ],
    "k": [
-    "Hội nhập kinh tế & FTA",
-    "Ngân hàng & lãi suất"
+    "Lương thưởng & thu nhập",
+    "Thể chế & cải cách",
+    "Trợ cấp & quyền lợi lao động"
    ],
    "bai": [
     {
-     "t": "VIFC-HCMC trao giấy phép thành lập và hoạt động ngân hàng thành viên, mở đường cho những giao dịch đầu tiên 2027",
-     "u": "https://cafebiz.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-2027-176261227121927356.chn",
-     "s": "cafebiz.vn",
-     "d": "2026-12-27 12:19",
-     "c": "kd",
-     "m": "Ngày 27/12/2026, Trung tâm tài chính quốc tế Việt Nam tại Thành phố Hồ Chí Minh (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn cầu (MB Global)."
-    },
-    {
-     "t": "Hai ngân hàng đầu tiên được trao giấy phép thành lập tại Trung tâm Tài chính quốc tế",
-     "u": "https://tuoitre.vn/hai-ngan-hang-dau-tien-duoc-trao-giay-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-100261227125354495.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 13:38",
-     "c": "kd",
-     "m": "Hôm nay 27-12, Trung tâm Tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) đã tổ chức lễ trao giấy phép thành lập và hoạt động cho MB Global và Techcombank International."
-    },
-    {
-     "t": "VIFC-HCMC trao Giấy phép thành lập và hoạt động cho Techcombank International",
-     "u": "https://thanhnien.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-cho-techcombank-international-185261227143232186.htm",
+     "t": "Lịch chi trả gộp 2 tháng lương hưu trước tết 2027 tại 34 tỉnh, thành",
+     "u": "https://thanhnien.vn/lich-chi-tra-gop-2-thang-luong-huu-truoc-tet-2027-tai-34-tinh-thanh-185261228173824261.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-27 14:25",
-     "c": "kd",
-     "m": "Trung tâm Tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn cầu (MB Global)."
+     "d": "2026-12-28 18:12",
+     "c": "vl",
+     "m": "Người hưởng lương hưu, trợ cấp bảo hiểm xã hội (BHXH) qua tài khoản cá nhân sẽ được nhận gộp tiền của tháng 1 và tháng 2.2027 vào ngày 4.1 hoặc 5.1.2027, tùy địa phương."
     },
     {
-     "t": "VIFC-HCMC trao giấy phép thành lập và hoạt động ngân hàng thành viên",
-     "u": "https://znews.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-ngan-hang-thanh-vien-post1706245.html",
-     "s": "znews.vn",
-     "d": "2026-12-27 15:16",
-     "c": "kd",
-     "m": "Trung tâm tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) tổ chức lễ trao giấy phép thành lập và hoạt động cho Techcombank International và MB Global."
-    },
-    {
-     "t": "VIFC-HCMC trao giấy phép cho 2 ngân hàng thành viên, mở đường cho những giao dịch đầu tiên trong 2027",
-     "u": "https://tuoitre.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-trong-2027-100261227134624243.htm",
+     "t": "Gộp chi trả lương hưu tháng 1 và 2-2027 cùng một kỳ trước Tết Nguyên đán",
+     "u": "https://tuoitre.vn/gop-chi-tra-luong-huu-thang-1-va-2-2027-cung-mot-ky-truoc-tet-nguyen-dan-10026122817405993.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-27 15:17",
-     "c": "kd",
-     "m": "Trung tâm tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) tổ chức Lễ trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn cầu (MB Global)."
+     "d": "2026-12-28 18:17",
+     "c": "ct",
+     "m": "Lương hưu, trợ cấp bảo hiểm xã hội của tháng 1 và tháng 2-2027 sẽ được chi trả cùng lúc vào kỳ chi trả tháng 1, áp dụng cho cả người nhận qua tài khoản và nhận tiền mặt."
     },
     {
-     "t": "VIFC-HCMC trao giấy phép cho 2 ngân hàng thành viên đầu tiên",
-     "u": "https://vietnamnet.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-dau-tien-2589021.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-27 16:57",
+     "t": "Chi trả gộp 2 tháng lương hưu ngay đầu năm 2027",
+     "u": "https://tienphong.vn/chi-tra-gop-2-thang-luong-huu-ngay-dau-nam-2027-post1907150.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-28 18:19",
+     "c": "vl",
+     "m": "Lương hưu, trợ cấp bảo hiểm xã hội tháng 1 và tháng 2/2027 sẽ được chi trả gộp trong kỳ chi trả tháng 1 trên cả nước, áp dụng với cả người nhận qua tài khoản và nhận tiền mặt. Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết Vị tướng 102 tuổi trích lương hưu, gửi món quà đặc biệt đến người "
+    },
+    {
+     "t": "Bảo hiểm xã hội chi trả gộp hai tháng lương hưu và trợ cấp trước Tết Nguyên đán",
+     "u": "https://www.vietnamplus.vn/bao-hiem-xa-hoi-chi-tra-gop-hai-thang-luong-huu-va-tro-cap-truoc-tet-nguyen-dan-post1157205.vnp",
+     "s": "vietnamplus.vn",
+     "d": "2026-12-28 21:21",
+     "c": "vl",
+     "m": "Tháng 1/2027, Bảo hiểm xã hội chi trả gộp lương hưu và trợ cấp của tháng 1 và 2 trên cả nước, giúp người hưởng chủ động đón Tết Đinh Mùi. Ngành Nội vụ năm 2027: Trọng tâm cải cách tiền lương, nâng cao hiệu quả bộ máy Sửa đổi nhiều quy định về chính sách bảo hiểm xã hội, bảo đảm quyền lợi người lao đ"
+    },
+    {
+     "t": "Chi trả gộp 2 tháng lương hưu ngay đầu năm 2027",
+     "u": "https://soha.vn/chi-tra-gop-2-thang-luong-huu-ngay-dau-nam-2027-198261228202439411.htm",
+     "s": "soha.vn",
+     "d": "2026-12-28 22:24",
+     "c": "vl",
+     "m": "Lương hưu, trợ cấp bảo hiểm xã hội tháng 1 và tháng 2/2027 sẽ được chi trả gộp trong kỳ chi trả tháng 1 trên cả nước, áp dụng với cả người nhận qua tài khoản và nhận tiền mặt."
+    },
+    {
+     "t": "TẾT NGUYÊN ĐÁN 2027: Triển khai chi trả gộp hai tháng lương hưu, trợ cấp BHXH trong tháng 1/2027",
+     "u": "https://xaydungchinhsach.chinhphu.vn/tet-nguyen-dan-2027-trien-khai-chi-tra-gop-hai-thang-luong-huu-tro-cap-bhxh-trong-thang-1-2027-119261228235852576.htm",
+     "s": "xaydungchinhsach.chinhphu.vn",
+     "d": "2026-12-28 23:58",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Ngay trong kỳ chi trả tháng 1/2027, Bảo hiểm xã hội (BHXH) Việt Nam sẽ chi trả gộp hai tháng lương hưu, trợ cấp BHXH hằng tháng (tháng 1 và tháng 2/2027) cho người hưởng trên cả nước, bao gồm cả người nhận qua tài khoản cá nhân và người nhận bằng tiền mặt, tạo điều kiện để người hưởn"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+   "diem": 21,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Đức",
+    "HAG",
+    "Hoàng Anh Gia Lai",
+    "Đoàn Nguyên Đức",
+    "HAGL"
+   ],
+   "k": [
+    "Chứng khoán"
+   ],
+   "bai": [
+    {
+     "t": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
+     "u": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-28 13:56",
      "c": "kd",
-     "m": "Ngày 27/12/2026, Trung tâm tài chính quốc tế Việt Nam tại TP.HCM (VIFC-HCMC) trao Giấy phép thành lập và hoạt động cho Ngân hàng TNHH MTV Kỹ Thương Quốc tế (Techcombank International) và Ngân hàng TNHH Một thành viên MB Toàn cầu (MB Global)."
+     "m": "Khối lượng cổ phiếu bầu Đức đăng ký mua lần này gấp hơn 2 lần tổng số cổ phiếu vị doanh nhân đã mua trong 5 đợt giao dịch trước đó kể từ đầu năm 2026."
+    },
+    {
+     "t": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
+     "u": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 14:38",
+     "c": "kd",
+     "m": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAG, bằng lượng từng mua năm 2020 và gấp hơn hai lần tổng số gom trong 5 đợt năm nay."
+    },
+    {
+     "t": "Bầu Đức sắp chi gần 700 tỉ đồng mua thêm cổ phiếu Hoàng Anh Gia Lai",
+     "u": "https://tuoitre.vn/bau-duc-sap-chi-gan-700-ti-dong-mua-them-co-phieu-hoang-anh-gia-lai-100261228161400141.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 16:29",
+     "c": "kd",
+     "m": "Ông Đoàn Nguyên Đức (bầu Đức) đăng ký mua thêm 50 triệu cổ phiếu HAG, dự kiến nâng tỉ lệ sở hữu cá nhân lên 29,66% vốn điều lệ Hoàng Anh Gia Lai. Nếu tính vùng giá hiện nay, số tiền ông Đức dự chi khoảng 680 tỉ đồng."
+    },
+    {
+     "t": "Bầu Đức muốn mua thêm 50 triệu cổ phiếu HAG",
+     "u": "https://dantri.com.vn/kinh-doanh/bau-duc-muon-mua-them-50-trieu-co-phieu-hag-20261228165149122.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-28 17:06",
+     "c": "kd",
+     "m": "(Dân trí) - Ông Đoàn Nguyên Đức (bầu Đức) đăng ký mua vào 50 triệu cổ phiếu HAG qua khớp lệnh, đánh dấu đợt mua có khối lượng lớn nhất kể từ tháng 10/2020."
+    },
+    {
+     "t": "Bầu Đức chi gần 700 tỉ đồng mua vào 50 triệu cổ phiếu Hoàng Anh Gia Lai",
+     "u": "https://thanhnien.vn/bau-duc-chi-gan-700-ti-dong-mua-vao-50-trieu-co-phieu-hoang-anh-gia-lai-185261228165251261.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 18:06",
+     "c": "kd",
+     "m": "Bầu Đức - Chủ tịch Hoàng Anh Gia Lai sẽ chi tiếp gần 700 tỉ đồng để mua vào lượng lớn cổ phiếu HAG. Tính từ đầu năm tới nay, bầu Đức đã chi khoảng 1.000 tỉ đồng mua cổ phiếu HAG."
     }
    ]
   },
@@ -137,65 +202,115 @@
    ]
   },
   {
-   "tieu_de": "Thủ tướng Chính phủ Lê Minh Hưng lên đường dự Hội nghị cấp cao Hợp tác Mekong Lan Thương",
-   "diem": 15,
-   "c": "kd",
+   "tieu_de": "Việt Nam phản đối sử dụng vũ lực, kêu gọi chấm dứt ngay các hoạt động quân sự nhằm vào Cuba",
+   "diem": 18,
+   "c": "ct",
    "nguon": [
     "baoquocte.vn",
-    "thanhnien.vn",
-    "vietnamnet.vn"
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
    ],
    "e": [
-    "Lê Minh Hưng",
-    "Lan Thương",
-    "Mekong",
-    "Trung Quốc",
-    "Chính phủ",
-    "Hà Nội"
+    "Cuba",
+    "Mỹ"
    ],
    "k": [
-    "Ngoại giao & thượng đỉnh"
+    "Biển Đông & chủ quyền",
+    "Xung đột & an ninh"
    ],
    "bai": [
     {
-     "t": "Thủ tướng Chính phủ Lê Minh Hưng lên đường dự Hội nghị cấp cao Hợp tác Mekong Lan Thương",
-     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-len-duong-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-486205.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-27 08:36",
-     "c": "kd",
-     "m": "Sáng 27 12 Thủ tướng Chính phủ Lê Minh Hưng và đoàn đại biểu cấp cao Việt Nam rời thủ đô Hà Nội lên đường tham dự Hội nghị cấp cao Hợp tác Mekong Lan Thương lần thứ 5 tại Trung Quốc từ 27 28 12 theo lời mời của Thủ tướng Quốc vụ viện nước Cộng hòa Nhân dân Trung Hoa Lý Cường"
-    },
-    {
-     "t": "Thủ tướng Lê Minh Hưng lên đường dự Hội nghị cấp cao Mê Kông - Lan Thương",
-     "u": "https://thanhnien.vn/thu-tuong-le-minh-hung-len-duong-du-hoi-nghi-cap-cao-me-kong-lan-thuong-185261227083539254.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-27 09:02",
+     "t": "Việt Nam phản đối sử dụng vũ lực, kêu gọi chấm dứt ngay các hoạt động quân sự nhằm vào Cuba",
+     "u": "https://tuoitre.vn/viet-nam-phan-doi-su-dung-vu-luc-keu-goi-cham-dut-ngay-cac-hoat-dong-quan-su-nham-vao-cuba-10026122817483365.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 20:27",
      "c": "ct",
-     "m": "Thủ tướng Lê Minh Hưng đã lên đường tham dự Hội nghị cấp cao Hợp tác Mê Kông - Lan Thương lần thứ 5 tại Trung Quốc từ ngày 27 - 28.12."
+     "m": "Lập trường nhất quán của Việt Nam là phản đối mọi hành động sử dụng vũ lực xâm phạm độc lập, chủ quyền và toàn vẹn lãnh thổ của các quốc gia. Việt Nam khẳng định ủng hộ kiên định đối với độc lập, chủ quyền và toàn vẹn lãnh thổ của Cuba."
     },
     {
-     "t": "Thủ tướng Lê Minh Hưng tới Trung Quốc bắt đầu chuyến công tác dự Hội nghị cấp cao Hợp tác Mekong Lan Thương",
-     "u": "https://baoquocte.vn/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-486165.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-27 10:24",
-     "c": "kd",
-     "m": "Sáng 27 12 Thủ tướng Chính phủ Lê Minh Hưng và đoàn đại biểu cấp cao Việt Nam đã tới thành phố Quế Lâm Quảng Tây Trung Quốc bắt đầu chuyến công tác tham dự Hội nghị cấp cao Hợp tác Mekong Lan Thương MLC lần thứ 5 từ 27 28 12 theo lời mời của Thủ tướng Quốc vụ viện nước Cộng hòa Nhân dân Trung Hoa Lý"
+     "t": "Việt Nam kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào Cuba",
+     "u": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-hoat-dong-quan-su-nham-vao-cuba-5161211.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 20:45",
+     "c": "tg",
+     "m": "Việt Nam ủng hộ kiên định độc lập, chủ quyền và toàn vẹn lãnh thổ của Cuba, kêu gọi chấm dứt ngay hoạt động quân sự nhằm vào nước này."
     },
     {
-     "t": "Thủ tướng tới Trung Quốc, tham dự hội nghị hợp tác Mekong - Lan Thương",
-     "u": "https://vietnamnet.vn/thu-tuong-len-duong-toi-trung-quoc-du-hoi-nghi-cap-cao-mekong-lan-thuong-2588962.html",
+     "t": "Việt Nam kêu gọi Mỹ chấm dứt ngay các hoạt động quân sự nhằm vào Cuba",
+     "u": "https://vietnamnet.vn/viet-nam-keu-goi-my-cham-dut-ngay-cac-hoat-dong-quan-su-nham-vao-cuba-2589375.html",
      "s": "vietnamnet.vn",
-     "d": "2026-12-27 11:11",
+     "d": "2026-12-28 20:56",
      "c": "ct",
-     "m": "Sáng 27/12, Thủ tướng Lê Minh Hưng và đoàn đại biểu cấp cao Việt Nam đã tới TP Quế Lâm, tỉnh Quảng Tây, Trung Quốc, bắt đầu chuyến công tác tham dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương lần thứ 5 theo lời mời của Thủ tướng Trung Quốc Lý Cường."
+     "m": "Việt Nam kêu gọi chấm dứt ngay các hoạt động quân sự nhằm vào Cuba, không để căng thẳng và xung đột leo thang."
     },
     {
-     "t": "Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Đề xuất nhiều sáng kiến thúc đẩy phát triển bền vững",
-     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-du-hoi-nghi-cap-cao-mekong-lan-thuong-lan-thu-5-de-xuat-nhieu-sang-kien-thuc-day-phat-trien-ben-vung-486565.html",
+     "t": "Việt Nam ủng hộ độc lập chủ quyền và toàn vẹn lãnh thổ của Cộng hòa Cuba kêu gọi chấm dứt ngay các hoạt động quân sự nhằm vào Cuba",
+     "u": "https://baoquocte.vn/viet-nam-ung-ho-doc-lap-chu-quyen-va-toan-ven-lanh-tho-cua-cong-hoa-cuba-keu-goi-cham-dut-ngay-cac-hoat-dong-quan-su-nham-vao-cuba-486697.html",
      "s": "baoquocte.vn",
-     "d": "2026-12-28 11:19",
+     "d": "2026-12-28 23:30",
      "c": "kd",
-     "m": "Sáng 28 12 tại thành phố Quế Lâm Quảng Tây Trung Quốc Thủ tướng Chính phủ Lê Minh Hưng tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mekong Lan Thương MLC lần thứ 5 với chủ đề Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai"
+     "m": "Việt Nam khẳng định ủng hộ kiên định đối với độc lập chủ quyền và toàn vẹn lãnh thổ của Cộng hòa Cuba"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Cận cảnh 17km vành đai 3 TP.HCM trên cao trước khi thông xe vào ngày mai 28-12",
+   "diem": 16,
+   "c": "ct",
+   "nguon": [
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "TP HCM",
+    "Long Thành",
+    "Tân Vạn"
+   ],
+   "k": [
+    "Hạ tầng chiến lược"
+   ],
+   "bai": [
+    {
+     "t": "Cận cảnh 17km vành đai 3 TP.HCM trên cao trước khi thông xe vào ngày mai 28-12",
+     "u": "https://tuoitre.vn/can-canh-17km-vanh-dai-3-tphcm-tren-cao-truoc-khi-thong-xe-vao-ngay-mai-28-12-100261227164128813.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-27 17:31",
+     "c": "ct",
+     "m": "Đoạn đường sắp thông xe này, sau hơn 3 năm thi công, sẽ mở thêm hướng kết nối giao thông tại cửa ngõ phía Đông TP.HCM."
+    },
+    {
+     "t": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
+     "u": "https://thanhnien.vn/17-km-dau-tien-cua-vanh-dai-3-tphcm-chinh-thuc-thong-xe-185261228091410382.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 09:17",
+     "c": "kd",
+     "m": "Sáng nay (28.12), Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TP.HCM tổ chức lễ thông xe đoạn tuyến chính cao tốc Vành đai 3 TP.HCM (đoạn từ nút giao cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn)."
+    },
+    {
+     "t": "Thông xe 17km tuyến chính vành đai 3 TP.HCM: Giảm ùn tắc cửa ngõ phía Đông, kết nối đến sân bay Long Thành",
+     "u": "https://tuoitre.vn/thong-xe-17km-tuyen-chinh-vanh-dai-3-tphcm-giam-un-tac-cua-ngo-phia-dong-ket-noi-den-san-bay-long-thanh-100261228083352762.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 09:52",
+     "c": "ct",
+     "m": "17km tuyến chính đường vành đai 3 TP.HCM (đoạn từ nút giao với cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn) đã chính thức thông xe vào khoảng 9h sáng 28-12."
+    },
+    {
+     "t": "Diện mạo 17 km Vành đai 3 TP HCM ngày đầu khai thác",
+     "u": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 12:33",
+     "c": "ct",
+     "m": "Đoạn Vành đai 3 trên cao dài 17 km thông xe sáng 28/12, nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây, mở hướng đi mới cho khu đông thành phố."
+    },
+    {
+     "t": "Ngày đầu thông xe vành đai 3 TP.HCM trên cao, xe cộ đi lại ra sao?",
+     "u": "https://tuoitre.vn/ngay-dau-thong-xe-vanh-dai-3-tphcm-tren-cao-xe-co-di-lai-ra-sao-100261228202348189.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 21:20",
+     "c": "ct",
+     "m": "Chiều tối 28-12, sau lễ thông xe vào buổi sáng, 17km đường vành đai 3 TP.HCM trên cao chính thức mở cho người dân đi lại. Trong những giờ đầu khai thác, lượng ô tô di chuyển trên tuyến đường này còn ít."
     }
    ]
   },
@@ -242,50 +357,239 @@
    ]
   },
   {
-   "tieu_de": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
-   "diem": 13,
-   "c": "kd",
+   "tieu_de": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
+   "diem": 14,
+   "c": "ct",
    "nguon": [
-    "dantri.com.vn",
-    "sggp.org.vn",
+    "thanhnien.vn",
+    "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "TP HCM",
-    "Techcombank International",
-    "MB Global",
-    "VIFC-HCMC",
-    "Trương Minh Huy Vũ",
-    "Techcombank"
+    "Lan Thương",
+    "Lê Minh Hưng",
+    "Mekong",
+    "Quế Lâm",
+    "Trung Quốc",
+    "Mê Kông"
    ],
    "k": [
-    "Hội nhập kinh tế & FTA",
+    "Ngoại giao & thượng đỉnh"
+   ],
+   "bai": [
+    {
+     "t": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
+     "u": "https://vietnamnet.vn/thu-tuong-tiep-nhan-vai-tro-dong-chu-tri-hoi-nghi-cap-cao-mekong-lan-thuong-2589159.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-28 11:21",
+     "c": "ct",
+     "m": "Sáng 28/12, tại thành phố Quế Lâm (Quảng Tây, Trung Quốc), Thủ tướng Lê Minh Hưng tham dự phiên họp toàn thể hội nghị cấp cao hợp tác Mekong - Lan Thương lần thứ 5 với chủ đề \"Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai\"."
+    },
+    {
+     "t": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
+     "u": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 14:46",
+     "c": "tg",
+     "m": "Thủ tướng Lê Minh Hưng đề xuất loạt định hướng, sáng kiến nhằm xây dựng khu vực Mekong - Lan Thương hòa bình, ổn định, bền vững và thịnh vượng."
+    },
+    {
+     "t": "Việt Nam lần đầu tiên đảm nhận vai trò đồng chủ trì Mê Kông - Lan Thương",
+     "u": "https://thanhnien.vn/viet-nam-lan-dau-tien-dam-nhan-vai-tro-dong-chu-tri-me-kong-lan-thuong-18526122816551579.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 17:13",
+     "c": "ct",
+     "m": "Sáng 28.12, tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc, Thủ tướng Lê Minh Hưng dẫn đầu đoàn đại biểu cấp cao Việt Nam đã tham dự và phát biểu tại Hội nghị cấp cao Hợp tác Mê Kông - Lan Thương (MLC) lần thứ 5."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tăng lương từ 1-1-2027, tiền đóng bảo hiểm xã hội cũng thay đổi",
+   "diem": 14,
+   "c": "vl",
+   "nguon": [
+    "baochinhphu.vn",
+    "sggp.org.vn",
+    "tuoitre.vn"
+   ],
+   "e": [],
+   "k": [
+    "Lương thưởng & thu nhập",
+    "Trợ cấp & quyền lợi lao động"
+   ],
+   "bai": [
+    {
+     "t": "Tăng lương từ 1-1-2027, tiền đóng bảo hiểm xã hội cũng thay đổi",
+     "u": "https://tuoitre.vn/tang-luong-tu-1-1-2027-tien-dong-bao-hiem-xa-hoi-cung-thay-doi-100261228131308849.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 14:42",
+     "c": "ct",
+     "m": "Lương tối thiểu vùng tăng từ 1-1-2027 kéo theo việc điều chỉnh tiền lương làm căn cứ đóng bảo hiểm của nhiều người lao động."
+    },
+    {
+     "t": "Chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1-2027",
+     "u": "https://www.sggp.org.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-post888950.html",
+     "s": "sggp.org.vn",
+     "d": "2026-12-28 18:32",
+     "c": "vl",
+     "m": "Việc chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội áp dụng trên toàn quốc, với cả người nhận qua tài khoản cá nhân và tiền mặt. Người già yếu, neo đơn, ốm đau không thể đến điểm chi trả sẽ được nhận tại nhà. Lương hưu, trợ cấp bảo hiểm xã hội tháng 12 được chi trả vào ngày 1 và 2-12 Đại biể"
+    },
+    {
+     "t": "Chi trả gộp hai tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1/2027",
+     "u": "https://baochinhphu.vn/chi-tra-gop-hai-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-102261228194305294.htm",
+     "s": "baochinhphu.vn",
+     "d": "2026-12-28 20:18",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Ngay trong kỳ chi trả tháng 1/2027, Bảo hiểm xã hội (BHXH) Việt Nam sẽ chi trả gộp hai tháng lương hưu, trợ cấp BHXH hằng tháng (tháng 1 và tháng 2/2027) cho người hưởng trên cả nước, bao gồm cả người nhận qua tài khoản cá nhân và người nhận bằng tiền mặt, tạo điều kiện để người hưởn"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương, chế độ đãi ngộ",
+   "diem": 14,
+   "c": "ct",
+   "nguon": [
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Tô Lâm"
+   ],
+   "k": [
+    "Lương thưởng & thu nhập",
+    "Thể chế & cải cách",
+    "Tinh gọn bộ máy",
+    "Việc nhà nước & công chức",
+    "Đại hội & nhân sự cấp cao"
+   ],
+   "bai": [
+    {
+     "t": "Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương, chế độ đãi ngộ",
+     "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-nghien-cuu-cai-cach-tien-luong-2589258.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-28 16:00",
+     "c": "ct",
+     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu nghiên cứu cải cách tiền lương, chế độ đãi ngộ phù hợp với vị trí, trách nhiệm, năng lực và kết quả công việc."
+    },
+    {
+     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Nghiên cứu cải cách tiền lương, đãi ngộ phù hợp vị trí, kết quả công việc",
+     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-nghien-cuu-cai-cach-tien-luong-dai-ngo-phu-hop-vi-tri-ket-qua-cong-viec-100261228152145882.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 16:02",
+     "c": "ct",
+     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh tinh giản biên chế phải đi đôi với cơ cấu lại và nâng cao chất lượng đội ngũ cán bộ, không làm máy móc, không chia đều, cào bằng."
+    },
+    {
+     "t": "Tổng Bí thư, Chủ tịch nước: Nghiên cứu cải cách tiền lương theo vị trí, năng lực",
+     "u": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-nghien-cuu-cai-cach-tien-luong-theo-vi-tri-nang-luc-5161106.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 16:21",
+     "c": "ct",
+     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu nghiên cứu cải cách tiền lương, chế độ đãi ngộ khu vực công phù hợp với vị trí, trách nhiệm, năng lực và kết quả công việc."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+   "diem": 14,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn"
+   ],
+   "e": [
+    "Ngân hàng Nhà nước",
+    "Nguyễn Thị Kiều Anh",
+    "TMCP Sài Gòn Tài Lộc",
+    "SACOMBANK",
+    "NHNN-QLGS",
+    "Sacombank"
+   ],
+   "k": [
     "Ngân hàng & lãi suất"
    ],
    "bai": [
     {
-     "t": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
-     "u": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-27 11:07",
+     "t": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+     "u": "https://thanhnien.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-185261228170353837.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 16:55",
      "c": "kd",
-     "m": "Techcombank International và MB Global vừa được cấp phép thành lập và hoạt động tại Trung tâm tài chính quốc tế Việt Nam tại TP HCM (VIFC-HCMC)."
+     "m": "Ngày 28.12.2026, Ngân hàng Nhà nước có Công văn số 12168/NHNN-QLGS về việc chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh."
     },
     {
-     "t": "Hai ngân hàng chính thức được cấp phép hoạt động tại VIFC-HCMC",
-     "u": "https://www.sggp.org.vn/hai-ngan-hang-chinh-thuc-duoc-cap-phep-hoat-dong-tai-vifc-hcmc-post888780.html",
-     "s": "sggp.org.vn",
-     "d": "2026-12-27 14:19",
-     "c": "kd",
-     "m": "Phó Chủ tịch UBND TPHCM Trương Minh Huy Vũ nhấn mạnh, năm 2027 sẽ là năm đưa các cơ chế của Trung tâm Tài chính quốc tế Việt Nam vào vận hành, hướng đến những sản phẩm cụ thể và giao dịch thực chất. Techcombank được chấp thuận thành lập ngân hàng tại VIFC MB và Techcombank được chấp thuận thành lập "
-    },
-    {
-     "t": "Hai ngân hàng đầu tiên được cấp phép ở Trung tâm tài chính quốc tế",
-     "u": "https://dantri.com.vn/kinh-doanh/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-quoc-te-20261227133438997.htm",
+     "t": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc Sacombank",
+     "u": "https://dantri.com.vn/kinh-doanh/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-20261228170505847.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-27 18:24",
+     "d": "2026-12-28 17:11",
      "c": "kd",
-     "m": "(Dân trí) - Techcombank International và MB Global là hai ngân hàng đầu tiên gia nhập hệ sinh thái Trung tâm tài chính quốc tế ở TPHCM, mở đường cho những giao dịch tài chính đầu tiên năm 2027."
+     "m": "(Dân trí) - Ngày 28/12, Ngân hàng Nhà nước có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) đối với bà Nguyễn Thị Kiều Anh."
+    },
+    {
+     "t": "SACOMBANK có Tổng giám đốc mới",
+     "u": "https://thanhnien.vn/sacombank-co-tong-giam-doc-moi-185261228181339652.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 18:47",
+     "c": "kd",
+     "m": "Ngày 28.12, Ngân hàng Nhà nước có công văn 12168 về việc chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh."
+    },
+    {
+     "t": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+     "u": "https://tuoitre.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-100261228183524925.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 18:56",
+     "c": "kd",
+     "m": "Hôm nay, 28-12, Ngân hàng Nhà nước đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Thủ tướng Lê Minh Hưng và Thủ tướng Trung Quốc lần đầu hội đàm trực tiếp",
+   "diem": 14,
+   "c": "ct",
+   "nguon": [
+    "baoquocte.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "Lê Minh Hưng",
+    "Trung Quốc",
+    "Lý Cường",
+    "Chính phủ",
+    "Quế Lâm",
+    "Choang Quảng"
+   ],
+   "k": [
+    "Hội nhập & đối ngoại",
+    "Ngoại giao & thượng đỉnh"
+   ],
+   "bai": [
+    {
+     "t": "Thủ tướng Lê Minh Hưng và Thủ tướng Trung Quốc lần đầu hội đàm trực tiếp",
+     "u": "https://tuoitre.vn/thu-tuong-le-minh-hung-va-thu-tuong-trung-quoc-lan-dau-hoi-dam-truc-tiep-100261228174023567.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 19:21",
+     "c": "ct",
+     "m": "Thủ tướng Trung Quốc Lý Cường nhiệt liệt chào mừng Thủ tướng Lê Minh Hưng có chuyến công tác đầu tiên đến Trung Quốc trên cương vị người đứng đầu Chính phủ."
+    },
+    {
+     "t": "Thủ tướng Lê Minh Hưng lần đầu hội đàm trực tiếp với Thủ tướng Trung Quốc",
+     "u": "https://vietnamnet.vn/thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-2589348.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-28 19:32",
+     "c": "ct",
+     "m": "Chiều 28/12, tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc, Thủ tướng Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Trung Quốc Lý Cường."
+    },
+    {
+     "t": "Thủ tướng Chính phủ Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
+     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-486649.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-28 20:38",
+     "c": "kd",
+     "m": "Chiều 28 12 tại thành phố Quế Lâm Khu tự trị dân tộc Choang Quảng Tây Trung Quốc nhân dịp tham dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Thủ tướng Chính phủ Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Quốc vụ viện Trung Quốc Lý Cường"
     }
    ]
   },
@@ -335,273 +639,14 @@
      "m": "Chứng khoán Mỹ tăng nhẹ trong phiên rút ngắn 24-12. Trong nước, 299 cổ phiếu HNX bắt đầu giao dịch tại HOSE từ hôm nay, PNJ thay chủ tịch tại công ty con giám định kim cương."
     }
    ]
-  },
-  {
-   "tieu_de": "Đòn tấn công đáng kể nhất của Israel vào Hezbollah dưới thời Thủ tướng Eisenkot",
-   "diem": 12,
-   "c": "tg",
-   "nguon": [
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Israel",
-    "Hezbollah",
-    "Beirut",
-    "Eisenkot",
-    "Lebanon",
-    "Bilal Abu Issa"
-   ],
-   "k": [
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Đòn tấn công đáng kể nhất của Israel vào Hezbollah dưới thời Thủ tướng Eisenkot",
-     "u": "https://vietnamnet.vn/don-tan-cong-dang-ke-nhat-cua-israel-vao-hezbollah-2588938.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-27 07:01",
-     "c": "tg",
-     "m": "Quân đội Israel tuyên bố nhắm mục tiêu và nhiều khả năng đã tiêu diệt chỉ huy quân sự cấp cao nhất của Hezbollah trong một cuộc không kích khu vực phía nam thủ đô Beirut của Lebanon."
-    },
-    {
-     "t": "Israel không kích gần Beirut, nhắm vào thủ lĩnh Hezbollah",
-     "u": "https://thanhnien.vn/israel-khong-kich-gan-beirut-nham-vao-thu-linh-hezbollah-185261227070055269.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-27 07:05",
-     "c": "tg",
-     "m": "Quân đội Israel ngày 26.12 thông báo đã tiến hành cuộc không kích nhằm vào một thành viên cấp cao thuộc cánh quân sự của Hezbollah ở khu vực phía nam thủ đô Beirut (Lebanon) để 'loại bỏ mối đe dọa tức thời'."
-    },
-    {
-     "t": "Israel lần đầu tiêu diệt chỉ huy quân sự Hezbollah dưới thời Thủ tướng Eisenkot",
-     "u": "https://tuoitre.vn/israel-lan-dau-tieu-diet-chi-huy-quan-su-hezbollah-duoi-thoi-thu-tuong-eisenkot-100261227163414988.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 16:45",
-     "c": "tg",
-     "m": "Israel đã tiêu diệt ông Bilal Abu Issa, chỉ huy quân sự của Hezbollah, trong một cuộc không kích ở phía nam thủ đô Beirut."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Bộ trưởng Chiến tranh Mỹ gặp rắc rối vì tuyển quân ồ ạt",
-   "diem": 12,
-   "c": "tg",
-   "nguon": [
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Mỹ",
-    "Lầu Năm Góc",
-    "Pete Hegseth",
-    "Iran"
-   ],
-   "k": [
-    "Tăng trưởng & ngân sách",
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Bộ trưởng Chiến tranh Mỹ gặp rắc rối vì tuyển quân ồ ạt",
-     "u": "https://thanhnien.vn/bo-truong-chien-tranh-my-gap-rac-roi-vi-tuyen-quan-o-at-185261227065421978.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-27 07:08",
-     "c": "tg",
-     "m": "Bộ trưởng Chiến tranh Mỹ Pete Hegseth đối mặt cáo buộc quản lý kém vấn đề tài chính của Lầu Năm Góc, sau khi quân đội nước này tuyển dư hàng ngàn tân binh so với kế hoạch."
-    },
-    {
-     "t": "Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển quân vượt chỉ tiêu",
-     "u": "https://vietnamnet.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-quan-vuot-chi-tieu-2588960.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-27 10:30",
-     "c": "tg",
-     "m": "Bộ trưởng Chiến tranh Mỹ đang phải đối mặt với những chỉ trích ngày càng gia tăng về tình hình tài chính của Lầu Năm Góc vì tuyển dư hàng nghìn quân nhân so với kế hoạch."
-    },
-    {
-     "t": "Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ",
-     "u": "https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 13:13",
-     "c": "tg",
-     "m": "Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Ông Putin ca ngợi quan hệ với ông Trump, hy vọng xung đột Ukraine sớm kết thúc",
-   "diem": 12,
-   "c": "tg",
-   "nguon": [
-    "cafef.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Putin",
-    "Trump",
-    "Ukraine",
-    "Thâm Quyến"
-   ],
-   "k": [
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Ông Putin ca ngợi quan hệ với ông Trump, hy vọng xung đột Ukraine sớm kết thúc",
-     "u": "https://vietnamnet.vn/tong-thong-putin-ca-ngoi-quan-he-voi-ong-trump-2589095.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-28 06:21",
-     "c": "tg",
-     "m": "Tổng thống Putin khẳng định ông và Tổng thống Trump tin tưởng lẫn nhau, đồng thời hy vọng cuộc xung đột tại Ukraine sẽ kết thúc \"càng sớm càng tốt\"."
-    },
-    {
-     "t": "Ông Putin ca ngợi quan hệ với ông Trump, hy vọng xung đột Ukraine sớm kết thúc",
-     "u": "https://cafef.vn/ong-putin-ca-ngoi-quan-he-voi-ong-trump-hy-vong-xung-dot-ukraine-som-ket-thuc-188261228074007178.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-28 08:24",
-     "c": "kd",
-     "m": "Tổng thống Putin khẳng định ông và Tổng thống Trump tin tưởng lẫn nhau, đồng thời hy vọng cuộc xung đột tại Ukraine sẽ kết thúc 'càng sớm càng tốt'."
-    },
-    {
-     "t": "Ông Putin từ chối tiết lộ lời thì thầm của ông Trump",
-     "u": "https://vnexpress.net/ong-putin-tu-choi-tiet-lo-loi-thi-tham-cua-ong-trump-5160871.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 11:04",
-     "c": "tg",
-     "m": "Tổng thống Putin được hỏi về lời thì thầm của ông Trump trong cuộc gặp ở Thâm Quyến, nhưng từ chối tiết lộ vì đó là \"chuyện riêng giữa hai người\"."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ",
-   "diem": 12,
-   "c": "tg",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "Trump",
-    "Fed",
-    "Mỹ"
-   ],
-   "k": [
-    "Kinh tế toàn cầu",
-    "Ngân hàng & lãi suất"
-   ],
-   "bai": [
-    {
-     "t": "Tổng thống Trump gọi Fed là 'kẻ thù lớn nhất' của nước Mỹ",
-     "u": "https://tuoitre.vn/tong-thong-trump-goi-fed-la-ke-thu-lon-nhat-cua-nuoc-my-1002612280702132.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 07:26",
-     "c": "tg",
-     "m": "Tổng thống Trump nhấn mạnh 'Mỹ cần có mức lãi suất thấp nhất thế giới', khi ông chỉ trích Cục Dự trữ liên bang Mỹ (Fed)."
-    },
-    {
-     "t": "Tổng thống Donald Trump gọi Fed là “kẻ thù lớn và nguy hiểm nhất” của Mỹ",
-     "u": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-goi-fed-la-ke-thu-lon-va-nguy-hiem-nhat-cua-my-20261228083338936.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-28 08:34",
-     "c": "tg",
-     "m": "(Dân trí) - Tổng thống Mỹ Donald Trump chỉ trích gay gắt Cục Dự trữ Liên bang (Fed) là “kẻ thù lớn nhất và nguy hiểm nhất” của đất nước do chính sách lãi suất đang đặt gánh nặng lên nước Mỹ."
-    },
-    {
-     "t": "Tổng thống Trump: FED là kẻ thù nguy hiểm nhất của nước Mỹ",
-     "u": "https://cafef.vn/tong-thong-trump-fed-la-ke-thu-nguy-hiem-nhat-cua-nuoc-my-188261228095910223.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-28 09:59",
-     "c": "kd",
-     "m": "Chưa đầy ba tuần sau khi Fed tăng lãi suất lần thứ hai trong năm, Tổng thống Mỹ Donald Trump công khai chĩa mũi dùi vào chính ngân hàng trung ương nước mình."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Thời tiết hôm nay 27-12: Bắc Bộ rét dưới 3 độ C, Nam Bộ sáng sớm se lạnh",
-   "diem": 11,
-   "c": "ct",
-   "nguon": [
-    "thanhnien.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "TP HCM"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Thời tiết hôm nay 27-12: Bắc Bộ rét dưới 3 độ C, Nam Bộ sáng sớm se lạnh",
-     "u": "https://tuoitre.vn/thoi-tiet-hom-nay-27-12-bac-bo-ret-duoi-3-do-c-nam-bo-sang-som-se-lanh-1002612261646537.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 00:42",
-     "c": "ct",
-     "m": "Hôm nay 27-12, thời tiết Bắc Bộ rét đậm rét hại, nhiệt độ có nơi xuống dưới 3 độ C, trong khi đó nắng nóng ở Nam Bộ cũng tạm giảm, nhiệt độ sáng sớm giảm mạnh, có lúc se lạnh."
-    },
-    {
-     "t": "Thời tiết hôm nay 28-12: Bắc Bộ rét đậm, có nơi băng giá, Nam Bộ sáng sớm dịu mát",
-     "u": "https://tuoitre.vn/thoi-tiet-hom-nay-28-12-bac-bo-ret-dam-co-noi-bang-gia-nam-bo-sang-som-diu-mat-100261227202757875.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 05:07",
-     "c": "ct",
-     "m": "Hôm nay 28-12, thời tiết Bắc Bộ tiếp tục rét đậm, nhiệt độ giảm sâu, có nơi dưới 4 độ C. Nam Bộ trời mát mẻ đầu giờ sáng, có nơi se lạnh."
-    },
-    {
-     "t": "TP.HCM và Nam bộ trời se lạnh còn kéo dài?",
-     "u": "https://thanhnien.vn/tphcm-va-nam-bo-troi-se-lanh-con-keo-dai-185261228091252193.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-28 09:19",
-     "c": "kd",
-     "m": "Hôm nay (28.12), thời tiết TP.HCM và Nam bộ se lạnh với mức nhiệt thấp nhất khu vực dưới 19 độ C. Tiết trời se lạnh này sẽ còn kéo dài đến khi nào?"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Hà Nội xuống 9 độ, TP HCM giảm còn 22 độ C",
-   "diem": 11,
-   "c": "ct",
-   "nguon": [
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Hà Nội",
-    "TP HCM",
-    "Mẫu Sơn",
-    "Lạng Sơn"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Hà Nội xuống 9 độ, TP HCM giảm còn 22 độ C",
-     "u": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-giam-con-22-do-c-5160634.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-27 09:48",
-     "c": "ct",
-     "m": "Nhiệt độ thấp nhất sáng 27/12 tại Mẫu Sơn (Lạng Sơn) xuống 2 độ, nhiều trạm vùng núi phía Bắc dưới 5 độ, Hà Nội thấp nhất 9,2 độ."
-    },
-    {
-     "t": "Hà Nội xuống 9 độ, TP HCM 22,5 độ C",
-     "u": "https://vnexpress.net/ha-noi-xuong-9-do-tp-hcm-22-5-do-c-5160634.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-27 09:48",
-     "c": "ct",
-     "m": "Sáng 27/12, nhiệt độ thấp nhất Hà Nội xuống 9,2 độ, TP HCM 22,5 độ C, trong khi 5 trạm khí tượng ở miền Bắc ghi nhận dưới 5 độ C."
-    },
-    {
-     "t": "Sáng sớm nay, Hà Nội xuống 9 độ C, thấp nhất từ đầu mùa đông",
-     "u": "https://tuoitre.vn/sang-som-nay-ha-noi-xuong-9-do-c-thap-nhat-tu-dau-mua-dong-100261228080722742.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 08:27",
-     "c": "ct",
-     "m": "Do ảnh hưởng của không khí lạnh mạnh sáng sớm 28-12, nhiệt độ tại thủ đô Hà Nội và nhiều tỉnh trung du và đồng bằng Bắc Bộ xuống ngưỡng từ 8-11 độ C, trời rét buốt. Còn phía Nam trời se lạnh."
-    }
-   ]
   }
  ],
  "tang": [
+  {
+   "ten": "Cuba",
+   "gan_day": 40,
+   "nen": 0.4
+  },
   {
    "ten": "MB Global",
    "gan_day": 16,
@@ -613,19 +658,29 @@
    "nen": 0.1
   },
   {
-   "ten": "Techcombank International",
-   "gan_day": 13,
-   "nen": 0.4
-  },
-  {
    "ten": "Lan Thương",
-   "gan_day": 14,
-   "nen": 0.6
+   "gan_day": 21,
+   "nen": 0.7
   },
   {
    "ten": "Mekong",
-   "gan_day": 13,
+   "gan_day": 19,
    "nen": 0.8
+  },
+  {
+   "ten": "Techcombank International",
+   "gan_day": 14,
+   "nen": 0.4
+  },
+  {
+   "ten": "Quế Lâm",
+   "gan_day": 9,
+   "nen": 0.0
+  },
+  {
+   "ten": "Havana",
+   "gan_day": 9,
+   "nen": 0.0
   },
   {
    "ten": "Hezbollah",
@@ -638,44 +693,29 @@
    "nen": 0.0
   },
   {
+   "ten": "Vietnamese",
+   "gan_day": 7,
+   "nen": 0.1
+  },
+  {
    "ten": "Beirut",
    "gan_day": 6,
    "nen": 0.0
   },
   {
-   "ten": "Quế Lâm",
-   "gan_day": 6,
+   "ten": "Hưng Yên",
+   "gan_day": 8,
+   "nen": 0.6
+  },
+  {
+   "ten": "HAG",
+   "gan_day": 5,
    "nen": 0.0
-  },
-  {
-   "ten": "Cuba",
-   "gan_day": 8,
-   "nen": 0.4
-  },
-  {
-   "ten": "Vietnamese",
-   "gan_day": 6,
-   "nen": 0.1
-  },
-  {
-   "ten": "December",
-   "gan_day": 8,
-   "nen": 0.5
-  },
-  {
-   "ten": "Lê Minh Hưng",
-   "gan_day": 29,
-   "nen": 5.2
   },
   {
    "ten": "Lebanon",
    "gan_day": 6,
    "nen": 0.3
-  },
-  {
-   "ten": "VAT",
-   "gan_day": 8,
-   "nen": 0.8
   }
  ]
 }
