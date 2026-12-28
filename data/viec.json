@@ -1,5 +1,19 @@
 [
  {
+  "t": "Technical Customer Support Engineer, APAC (Weekend Coverage)",
+  "cty": "Hercules",
+  "u": "https://himalayas.app/companies/hercules/jobs/technical-customer-support-engineer-apac-weekend-coverage-7441570408",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Customer Service",
+  "luong": "60.000–125.000 USD/năm",
+  "tv": false,
+  "d": "2026-12-28",
+  "het": "2027-02-26"
+ },
+ {
   "t": "ABAC Compliance Lead Specialist – APAC",
   "cty": "GE Vernova",
   "u": "https://himalayas.app/companies/ge-vernova/jobs/abac-compliance-lead-specialist-apac-5614324879",
@@ -78,20 +92,6 @@
   "t": "Senior Sales Manager AMEA",
   "cty": "Freightos",
   "u": "https://himalayas.app/companies/freightos/jobs/senior-sales-manager-amea-8950766823",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-26",
-  "het": "2027-02-24"
- },
- {
-  "t": "Airline Account Manager",
-  "cty": "Freightos",
-  "u": "https://himalayas.app/companies/freightos/jobs/airline-account-manager-3245108359",
   "loai": "Full Time",
   "cap": [
    "Senior"
@@ -1390,6 +1390,34 @@
   "het": "2027-02-07"
  },
  {
+  "t": "Vietnamese OPI\\VRI Medical Interpretation Vacancy",
+  "cty": "AsiaLocalize",
+  "u": "https://himalayas.app/companies/asialocalize/jobs/vietnamese-opi-vri-medical-interpretation-vacancy-3352062910",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Content Creator",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-09",
+  "het": "2027-02-07"
+ },
+ {
+  "t": "Senior Business Analyst",
+  "cty": "People Profilers Vietnam",
+  "u": "https://himalayas.app/companies/people-profilers-vietnam/jobs/senior-business-analyst",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Data Science",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-08",
+  "het": "2027-01-05"
+ },
+ {
   "t": "We are hiring Remote Freelance Native Language Teachers!",
   "cty": "Lingo Galaxy",
   "u": "https://himalayas.app/companies/lingo-galaxy/jobs/we-are-hiring-remote-freelance-native-language-teachers-9639363044",
@@ -1783,19 +1811,5 @@
   "tv": true,
   "d": "2026-11-01",
   "het": "2026-12-29"
- },
- {
-  "t": "Business Development Manager – Data Centers (ASEAN)",
-  "cty": "Consult Group",
-  "u": "https://himalayas.app/companies/consult-group/jobs/business-development-manager-data-centers-asean",
-  "loai": "Full Time",
-  "cap": [
-   "Manager"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": true,
-  "d": "2026-11-01",
-  "het": "2026-12-28"
  }
 ]

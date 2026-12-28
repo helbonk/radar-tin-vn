@@ -1,6 +1,6 @@
 {
- "capnhat": "2026-12-28 00:53",
- "moi": 214,
+ "capnhat": "2026-12-28 12:21",
+ "moi": 220,
  "thang": {
   "2026-06": 2,
   "2026-07": 16,
@@ -8,7 +8,7 @@
   "2026-09": 393,
   "2026-10": 873,
   "2026-11": 1544,
-  "2026-12": 6431
+  "2026-12": 6651
  },
  "loi": [
   "https://nongnghiepmoitruong.vn/khoa-hoc---cong-nghe.rss: HTTPError: HTTP Error 403: Forbidden"
