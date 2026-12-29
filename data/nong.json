@@ -1,23 +1,26 @@
 {
- "capnhat": "2026-12-29 05:08",
+ "capnhat": "2026-12-29 13:25",
  "tin": [
   {
    "tieu_de": "Lịch chi trả gộp 2 tháng lương hưu trước tết 2027 tại 34 tỉnh, thành",
-   "diem": 26,
+   "diem": 34,
    "c": "vl",
    "nguon": [
     "cafef.vn",
+    "sggp.org.vn",
     "thanhnien.vn",
     "tienphong.vn",
     "tuoitre.vn",
     "vietnamplus.vn",
+    "vov.vn",
     "xaydungchinhsach.chinhphu.vn"
    ],
    "e": [
     "Tết",
-    "Tết Vị",
     "Đinh Mùi",
-    "NGUYÊN ĐÁN"
+    "Tết Vị",
+    "NGUYÊN ĐÁN",
+    "TP HCM"
    ],
    "k": [
     "Lương thưởng & thu nhập",
@@ -72,6 +75,96 @@
      "d": "2026-12-28 23:58",
      "c": "vl",
      "m": "(Chinhphu.vn) - Ngay trong kỳ chi trả tháng 1/2027, Bảo hiểm xã hội (BHXH) Việt Nam sẽ chi trả gộp hai tháng lương hưu, trợ cấp BHXH hằng tháng (tháng 1 và tháng 2/2027) cho người hưởng trên cả nước, bao gồm cả người nhận qua tài khoản cá nhân và người nhận bằng tiền mặt, tạo điều kiện để người hưởn"
+    },
+    {
+     "t": "Chi trả gộp 2 tháng lương hưu, trợ cấp BHXH dịp Tết Nguyên đán 2027",
+     "u": "https://vov.vn/xa-hoi/chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-dip-tet-nguyen-dan-2027-post1801932.vov",
+     "s": "vov.vn",
+     "d": "2026-12-29 11:11",
+     "c": "vl",
+     "m": "VOV.VN - BHXH Việt Nam vừa ban hành Công văn số 5652 ngày 28/12/2026 về việc chi trả lương hưu, trợ cấp BHXH tháng 1 và tháng 2/2027. Theo đó, người hưởng sẽ được nhận gộp 2 tháng lương hưu, trợ cấp BHXH trong cùng kỳ chi trả tháng 1/2027, nhằm bảo đảm quyền lợi và tạo điều kiện để người dân đón Tết"
+    },
+    {
+     "t": "TPHCM chi trả gộp 2 tháng lương hưu, trợ cấp BHXH dịp Tết Đinh Mùi 2027",
+     "u": "https://www.sggp.org.vn/tphcm-chi-tra-gop-2-thang-luong-huu-tro-cap-bhxh-dip-tet-dinh-mui-2027-post889041.html",
+     "s": "sggp.org.vn",
+     "d": "2026-12-29 13:08",
+     "c": "vl",
+     "m": "BHXH TPHCM thông tin sẽ chi trả gộp lương hưu, trợ cấp BHXH tháng 1 và tháng 2-2027 vào kỳ chi trả tháng 1-2027, nhằm tạo điều kiện để người hưởng vui xuân, đón tết. Lương hưu, trợ cấp bảo hiểm xã hội tháng 12 được chi trả vào ngày 1 và 2-12"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tổng thống Putin lên tiếng vụ tên lửa Nga bị bắn hạ khi lạc vào Phần Lan",
+   "diem": 24,
+   "c": "tg",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Putin",
+    "Nga",
+    "Phần Lan",
+    "Phần Lan Alexander Stubb",
+    "Stubb"
+   ],
+   "k": [
+    "Hội nhập & đối ngoại",
+    "Xung đột & an ninh"
+   ],
+   "bai": [
+    {
+     "t": "Tổng thống Putin lên tiếng vụ tên lửa Nga bị bắn hạ khi lạc vào Phần Lan",
+     "u": "https://dantri.com.vn/the-gioi/tong-thong-putin-len-tieng-vu-ten-lua-nga-bi-ban-ha-khi-lac-vao-phan-lan-20261229045942913.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 05:57",
+     "c": "tg",
+     "m": "(Dân trí) - Tổng thống Nga Vladimir Putin xác nhận một sự cố kỹ thuật đã khiến một tên lửa của Nga bay lệch vào không phận Phần Lan vào tuần trước."
+    },
+    {
+     "t": "Ông Putin lên tiếng về tên lửa Nga bị bắn hạ trên lãnh thổ Phần Lan",
+     "u": "https://vietnamnet.vn/ong-putin-len-tieng-ve-ten-lua-nga-bi-ban-ha-o-phan-lan-2589427.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 07:05",
+     "c": "tg",
+     "m": "Sau cuộc điện đàm với người đồng cấp Phần Lan Alexander Stubb, Tổng thống Nga Vladimir Putin hôm 28/12 cho biết sự cố kỹ thuật khiến một tên lửa Nga đi chệch hướng và xâm nhập không phận Phần Lan tuần trước."
+    },
+    {
+     "t": "Tổng thống Putin nói gì vụ tên lửa Nga bị bắn hạ ở Phần Lan?",
+     "u": "https://thanhnien.vn/tong-thong-putin-noi-gi-vu-ten-lua-nga-bi-ban-ha-o-phan-lan-185261229070759948.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-29 07:34",
+     "c": "tg",
+     "m": "Tổng thống Nga Vladimir Putin đã lên tiếng về vụ Không quân Phần Lan đã bắn hạ một tên lửa Nga trên bầu trời miền trung Phần Lan hôm 23.12."
+    },
+    {
+     "t": "Tổng thống Vladimir Putin xác nhận sự cố tên lửa Nga bay vào Phần Lan",
+     "u": "https://cafef.vn/tong-thong-vladimir-putin-xac-nhan-su-co-ten-lua-nga-bay-vao-phan-lan-188261229082556656.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 09:53",
+     "c": "kd",
+     "m": "Tổng thống Nga Vladimir Putin xác nhận sau cuộc điện đàm với người đồng cấp Phần Lan Alexander Stubb, rằng một sự cố kỹ thuật đã khiến một tên lửa của Nga bay chệch hướng vào không phận Phần Lan tuần trước."
+    },
+    {
+     "t": "Phần Lan nói ông Putin 'xin lỗi' vì vụ tên lửa Nga bay vào không phận",
+     "u": "https://vnexpress.net/phan-lan-noi-ong-putin-xin-loi-vi-vu-ten-lua-nga-bay-vao-khong-phan-5161276.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-29 09:55",
+     "c": "tg",
+     "m": "Tổng thống Stubb điện đàm với người đồng cấp Putin, lãnh đạo Nga nói tên lửa nước này gặp trục trặc và bay lạc vào không phận Phần Lan."
+    },
+    {
+     "t": "Tổng thống Putin hé lộ điều Nga đã làm khi phát hiện tên lửa bay lạc vào Phần Lan",
+     "u": "https://tuoitre.vn/tong-thong-putin-he-lo-dieu-nga-da-lam-khi-phat-hien-ten-lua-bay-lac-vao-phan-lan-100261228232231666.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 11:02",
+     "c": "tg",
+     "m": "Tổng thống Putin cho biết một sự cố kỹ thuật khiến tên lửa Nga chệch hướng và đi vào không phận Phần Lan tuần trước."
     }
    ]
   },
@@ -140,64 +233,188 @@
    ]
   },
   {
-   "tieu_de": "Giáo sư hóa học trở thành ứng viên Tổng thống hàng đầu ở Serbia",
+   "tieu_de": "Cuba cắt đứt quan hệ ngoại giao với Mỹ, Washington khuyến cáo công dân ở Cuba trú ẩn tại chỗ",
    "diem": 20,
    "c": "tg",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Cuba",
+    "Mỹ",
+    "Havana",
+    "Bruno Rodriguez",
+    "Bruno Rodriguez Parrilla"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Cuba cắt đứt quan hệ ngoại giao với Mỹ, Washington khuyến cáo công dân ở Cuba trú ẩn tại chỗ",
+     "u": "https://tuoitre.vn/cuba-cat-dut-quan-he-ngoai-giao-voi-my-washington-khuyen-cao-cong-dan-o-cuba-tru-an-tai-cho-100261228212750267.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-28 21:55",
+     "c": "ct",
+     "m": "Ngoại trưởng Cuba tuyên bố nước này đã cắt đứt quan hệ ngoại giao với Mỹ, sau khi Washington tấn công Havana."
+    },
+    {
+     "t": "Cuba tuyên bố cắt đứt quan hệ ngoại giao với Mỹ",
+     "u": "https://thanhnien.vn/cuba-tuyen-bo-cat-dut-quan-he-ngoai-giao-voi-my-185261228221202964.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 22:13",
+     "c": "tg",
+     "m": "Ngoại trưởng Cuba Bruno Rodriguez thông báo Cuba đã cắt đứt quan hệ ngoại giao với Mỹ sau khi nước này thực hiện một cuộc tấn công vào Havana vào rạng sáng cùng ngày."
+    },
+    {
+     "t": "Cuba cắt quan hệ ngoại giao với Mỹ",
+     "u": "https://vnexpress.net/cuba-cat-quan-he-ngoai-giao-voi-my-5161234.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 22:31",
+     "c": "tg",
+     "m": "Cuba tuyên bố cắt quan hệ ngoại giao với Mỹ và sẽ trục xuất các nhà ngoại giao nước này, sau khi Washington tập kích Havana."
+    },
+    {
+     "t": "Cuba cắt quan hệ ngoại giao với Mỹ",
+     "u": "https://dantri.com.vn/the-gioi/cuba-cat-quan-he-ngoai-giao-voi-my-20261228233403661.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 05:54",
+     "c": "tg",
+     "m": "(Dân trí) - Cuba tuyên bố cắt đứt quan hệ ngoại giao với Mỹ sau cuộc tấn công quân sự của Washington nhắm vào Havana."
+    },
+    {
+     "t": "Cuba cắt đứt quan hệ ngoại giao với Mỹ sau cuộc tấn công của Washington",
+     "u": "https://vietnamnet.vn/cuba-cat-dut-quan-he-ngoai-giao-voi-my-2589412.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 08:45",
+     "c": "tg",
+     "m": "Ngoại trưởng Cuba Bruno Rodriguez Parrilla tuyên bố Havana đã cắt đứt quan hệ ngoại giao với Washington sau cuộc tấn công quân sự của Mỹ nhằm vào thủ đô Cuba."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Đề xuất nhiều sáng kiến thúc đẩy phát triển bền vững",
+   "diem": 18,
+   "c": "kd",
+   "nguon": [
+    "baoquocte.vn",
+    "thanhnien.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Lê Minh Hưng",
+    "Lan Thương",
+    "Mekong",
+    "Trung Quốc",
+    "Chính phủ",
+    "MLC"
+   ],
+   "k": [
+    "Hội nhập & đối ngoại",
+    "Ngoại giao & thượng đỉnh"
+   ],
+   "bai": [
+    {
+     "t": "Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Đề xuất nhiều sáng kiến thúc đẩy phát triển bền vững",
+     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-du-hoi-nghi-cap-cao-mekong-lan-thuong-lan-thu-5-de-xuat-nhieu-sang-kien-thuc-day-phat-trien-ben-vung-486565.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-28 11:19",
+     "c": "kd",
+     "m": "Sáng 28 12 tại thành phố Quế Lâm Quảng Tây Trung Quốc Thủ tướng Chính phủ Lê Minh Hưng tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mekong Lan Thương MLC lần thứ 5 với chủ đề Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai"
+    },
+    {
+     "t": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
+     "u": "https://vietnamnet.vn/thu-tuong-tiep-nhan-vai-tro-dong-chu-tri-hoi-nghi-cap-cao-mekong-lan-thuong-2589159.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-28 11:21",
+     "c": "ct",
+     "m": "Sáng 28/12, tại thành phố Quế Lâm (Quảng Tây, Trung Quốc), Thủ tướng Lê Minh Hưng tham dự phiên họp toàn thể hội nghị cấp cao hợp tác Mekong - Lan Thương lần thứ 5 với chủ đề \"Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai\"."
+    },
+    {
+     "t": "Thủ tướng Lê Minh Hưng dự Phiên toàn thể Hội nghị cấp cao Mê Kông- Lan Thương",
+     "u": "https://thanhnien.vn/thu-tuong-le-minh-hung-du-phien-toan-the-hoi-nghi-cap-cao-me-kong-lan-thuong-185261228123407922.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-28 12:55",
+     "c": "ct",
+     "m": "Sáng 28.12, tại thành phố Quế Lâm, Quảng Tây (Trung Quốc), Thủ tướng Lê Minh Hưng đã tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mê Kông - Lan Thương (MLC) lần thứ 5 với chủ đề 'Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai'."
+    },
+    {
+     "t": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
+     "u": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-28 14:46",
+     "c": "tg",
+     "m": "Thủ tướng Lê Minh Hưng đề xuất loạt định hướng, sáng kiến nhằm xây dựng khu vực Mekong - Lan Thương hòa bình, ổn định, bền vững và thịnh vượng."
+    },
+    {
+     "t": "Thủ tướng Chính phủ Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
+     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-486649.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-28 20:38",
+     "c": "kd",
+     "m": "Chiều 28 12 tại thành phố Quế Lâm Khu tự trị dân tộc Choang Quảng Tây Trung Quốc nhân dịp tham dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Thủ tướng Chính phủ Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Quốc vụ viện Trung Quốc Lý Cường"
+    }
+   ]
+  },
+  {
+   "tieu_de": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+   "diem": 18,
+   "c": "kd",
    "nguon": [
     "cafef.vn",
     "dantri.com.vn",
     "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
+    "tuoitre.vn"
    ],
    "e": [
-    "Serbia",
-    "Radomir Saicic"
+    "Sacom",
+    "NQ-CP",
+    "GP-BTC"
    ],
-   "k": [
-    "Bầu cử & chính trường",
-    "Quốc hội & lập pháp"
-   ],
+   "k": [],
    "bai": [
     {
-     "t": "Giáo sư hóa học trở thành ứng viên Tổng thống hàng đầu ở Serbia",
-     "u": "https://vietnamnet.vn/giao-su-hoa-hoc-tro-thanh-ung-vien-tong-thong-hang-dau-o-serbia-2589043.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-27 18:47",
-     "c": "tg",
-     "m": "Sau vụ nổ nhà máy quốc phòng, giáo sư hóa học Radomir Saicic đã trở thành ứng viên dẫn đầu trong các cuộc thăm dò trước thềm cuộc bầu cử Tổng thống ở Serbia."
-    },
-    {
-     "t": "Giáo sư hóa học trở thành ứng viên Tổng thống hàng đầu ở Serbia",
-     "u": "https://cafef.vn/giao-su-hoa-hoc-tro-thanh-ung-vien-tong-thong-hang-dau-o-serbia-188261227210747289.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-27 22:00",
-     "c": "kd",
-     "m": "Sau vụ nổ nhà máy quốc phòng, giáo sư hóa học Radomir Saicic đã trở thành ứng viên dẫn đầu trong các cuộc thăm dò trước thềm cuộc bầu cử Tổng thống ở Serbia."
-    },
-    {
-     "t": "Giáo sư hóa học Radomir Saicic đắc cử Tổng thống Serbia",
-     "u": "https://thanhnien.vn/giao-su-hoa-hoc-radomir-saicic-dac-cu-tong-thong-serbia-185261228065808316.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-28 07:07",
-     "c": "tg",
-     "m": "Giáo sư hóa học Radomir Saicic trở thành Tổng thống Serbia sau khi liên danh tranh cử Danh sách Sinh viên (Student List) giành được thế đa số tại quốc hội."
-    },
-    {
-     "t": "Giáo sư hóa học đắc cử tổng thống Serbia",
-     "u": "https://dantri.com.vn/the-gioi/giao-su-hoa-hoc-dac-cu-tong-thong-serbia-20261228074107649.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-28 08:02",
-     "c": "tg",
-     "m": "(Dân trí) - Giáo sư Radomir Saicic giành được số phiếu áp đảo trong cuộc bầu cử tổng thống Serbia."
-    },
-    {
-     "t": "Giáo sư hóa học trên đường trở thành tân Tổng thống Serbia với chiến thắng áp đảo",
-     "u": "https://tuoitre.vn/giao-su-hoa-hoc-tren-duong-tro-thanh-tan-tong-thong-serbia-voi-chien-thang-ap-dao-100261228084532505.htm",
+     "t": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "u": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-28 09:17",
-     "c": "tg",
-     "m": "Giáo sư hóa học Radomir Saicic tuyên bố đắc cử Tổng thống Serbia khi giành 86,6% số phiếu theo kết quả sơ bộ."
+     "d": "2026-12-28 17:34",
+     "c": "kd",
+     "m": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam."
+    },
+    {
+     "t": "Chính thức: Việt Nam có sàn tài sản mã hóa đầu tiên được cấp phép hoạt động",
+     "u": "https://cafef.vn/chinh-thuc-viet-nam-co-san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-hoat-dong-18826122818022264.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-28 18:02",
+     "c": "kd",
+     "m": "CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa trở thành sàn giao dịch tài sản mã hoá đầu tiên được cấp phép hoạt động tại Việt Nam."
+    },
+    {
+     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp được cấp phép tại Việt Nam",
+     "u": "https://thanhnien.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-duoc-cap-phep-tai-viet-nam-185261228192549732.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-29 09:00",
+     "c": "kd",
+     "m": "Ngày 24.12.2026, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24.12.2026)."
+    },
+    {
+     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên được cấp phép tại Việt Nam",
+     "u": "https://dantri.com.vn/kinh-doanh/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-duoc-cap-phep-tai-viet-nam-20261229092327824.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 09:29",
+     "c": "kd",
+     "m": "(Dân trí) - Ngày 24/12, Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam."
+    },
+    {
+     "t": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
+     "u": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 12:21",
+     "c": "kd",
+     "m": "Bên cạnh những cái tên quen thuộc trên thị trường tài sản mã hóa thế giới, danh sách còn có sự xuất hiện của hai token được bảo chứng bằng vàng vật chất."
     }
    ]
   },
@@ -255,8 +472,65 @@
    ]
   },
   {
-   "tieu_de": "Cận cảnh 17km vành đai 3 TP.HCM trên cao trước khi thông xe vào ngày mai 28-12",
+   "tieu_de": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
    "diem": 16,
+   "c": "tg",
+   "nguon": [
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Hội đồng Bảo an",
+    "Liên Hợp Quốc",
+    "Cuba",
+    "Mỹ",
+    "Trump",
+    "Miguel Diaz-Canel"
+   ],
+   "k": [
+    "Ngoại giao & thượng đỉnh",
+    "Xung đột & an ninh"
+   ],
+   "bai": [
+    {
+     "t": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+     "u": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-29 07:25",
+     "c": "tg",
+     "m": "Hội đồng Bảo an Liên Hợp Quốc sẽ họp khẩn vào ngày 29/12 về cuộc không kích của Mỹ vào Cuba."
+    },
+    {
+     "t": "Hội đồng Bảo an Liên Hiệp Quốc họp khẩn về Cuba",
+     "u": "https://thanhnien.vn/hoi-dong-bao-an-lien-hiep-quoc-hop-khan-ve-cuba-185261229064633403.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-29 07:50",
+     "c": "tg",
+     "m": "Hội đồng Bảo an Liên Hiệp Quốc sẽ tổ chức họp khẩn hôm 29.12 liên quan quyết định tấn công Cuba của Tổng thống Mỹ Donald Trump."
+    },
+    {
+     "t": "Hội đồng Bảo an sắp họp khẩn về tình hình Cuba",
+     "u": "https://tuoitre.vn/hoi-dong-bao-an-sap-hop-khan-ve-tinh-hinh-cuba-100261229085253204.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 08:58",
+     "c": "tg",
+     "m": "Hội đồng Bảo an Liên hợp quốc sẽ tiến hành cuộc họp khẩn vào ngày 29-12 để thảo luận về tình hình Cuba."
+    },
+    {
+     "t": "Chủ tịch Cuba xuống đường phản đối Mỹ, Hội đồng Bảo an LHQ họp khẩn",
+     "u": "https://vietnamnet.vn/chu-tich-cuba-xuong-duong-phan-doi-my-hoi-dong-bao-an-hop-khan-2589423.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 10:21",
+     "c": "tg",
+     "m": "Chủ tịch Cuba Miguel Diaz-Canel, trong trang phục quân đội, đã cùng hàng nghìn người biểu tình bên ngoài Đại sứ quán Mỹ tại Havana, khẳng định rằng quốc đảo này sẽ không cúi đầu trước các mối đe dọa từ Washington."
+    }
+   ]
+  },
+  {
+   "tieu_de": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
+   "diem": 14,
    "c": "ct",
    "nguon": [
     "thanhnien.vn",
@@ -272,14 +546,6 @@
     "Hạ tầng chiến lược"
    ],
    "bai": [
-    {
-     "t": "Cận cảnh 17km vành đai 3 TP.HCM trên cao trước khi thông xe vào ngày mai 28-12",
-     "u": "https://tuoitre.vn/can-canh-17km-vanh-dai-3-tphcm-tren-cao-truoc-khi-thong-xe-vao-ngay-mai-28-12-100261227164128813.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 17:31",
-     "c": "ct",
-     "m": "Đoạn đường sắp thông xe này, sau hơn 3 năm thi công, sẽ mở thêm hướng kết nối giao thông tại cửa ngõ phía Đông TP.HCM."
-    },
     {
      "t": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
      "u": "https://thanhnien.vn/17-km-dau-tien-cua-vanh-dai-3-tphcm-chinh-thuc-thong-xe-185261228091410382.htm",
@@ -303,103 +569,6 @@
      "d": "2026-12-28 12:33",
      "c": "ct",
      "m": "Đoạn Vành đai 3 trên cao dài 17 km thông xe sáng 28/12, nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây, mở hướng đi mới cho khu đông thành phố."
-    },
-    {
-     "t": "Ngày đầu thông xe vành đai 3 TP.HCM trên cao, xe cộ đi lại ra sao?",
-     "u": "https://tuoitre.vn/ngay-dau-thong-xe-vanh-dai-3-tphcm-tren-cao-xe-co-di-lai-ra-sao-100261228202348189.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 21:20",
-     "c": "ct",
-     "m": "Chiều tối 28-12, sau lễ thông xe vào buổi sáng, 17km đường vành đai 3 TP.HCM trên cao chính thức mở cho người dân đi lại. Trong những giờ đầu khai thác, lượng ô tô di chuyển trên tuyến đường này còn ít."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Bộ Chính trị: Nơi còn dư địa tiếp tục giảm biên chế, không coi 10% là giới hạn",
-   "diem": 14,
-   "c": "ct",
-   "nguon": [
-    "tuoitre.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Bộ Chính trị"
-   ],
-   "k": [
-    "Đại hội & nhân sự cấp cao"
-   ],
-   "bai": [
-    {
-     "t": "Bộ Chính trị: Nơi còn dư địa tiếp tục giảm biên chế, không coi 10% là giới hạn",
-     "u": "https://vietnamnet.vn/bo-chinh-tri-noi-con-du-dia-phai-tiep-tuc-giam-bien-che-2589070.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-27 20:51",
-     "c": "ct",
-     "m": "Bộ Chính trị nhấn mạnh nơi còn dư địa phải tiếp tục giảm biên chế, không coi mức giảm 10% là giới hạn cuối cùng; không cắt giảm cơ học, cào bằng, nhất là đối với đội ngũ trực tiếp phục vụ nhân dân."
-    },
-    {
-     "t": "Bộ Chính trị kết luận mới về vị trí việc làm và phương án biên chế",
-     "u": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-27 22:48",
-     "c": "ct",
-     "m": "Bộ Chính trị yêu cầu đến năm 2031, thực hiện mục tiêu giảm khoảng 10% biên chế của toàn hệ thống chính trị so với biên chế được cấp có thẩm quyền giao năm 2026."
-    },
-    {
-     "t": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
-     "u": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 02:00",
-     "c": "ct",
-     "m": "Bộ Chính trị đặt mục tiêu đến năm 2031 giảm khoảng 10% biên chế toàn hệ thống chính trị, yêu cầu những nơi còn dư địa phải tiếp tục giảm."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
-   "diem": 14,
-   "c": "ct",
-   "nguon": [
-    "thanhnien.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Lan Thương",
-    "Lê Minh Hưng",
-    "Mekong",
-    "Quế Lâm",
-    "Trung Quốc",
-    "Mê Kông"
-   ],
-   "k": [
-    "Ngoại giao & thượng đỉnh"
-   ],
-   "bai": [
-    {
-     "t": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
-     "u": "https://vietnamnet.vn/thu-tuong-tiep-nhan-vai-tro-dong-chu-tri-hoi-nghi-cap-cao-mekong-lan-thuong-2589159.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-28 11:21",
-     "c": "ct",
-     "m": "Sáng 28/12, tại thành phố Quế Lâm (Quảng Tây, Trung Quốc), Thủ tướng Lê Minh Hưng tham dự phiên họp toàn thể hội nghị cấp cao hợp tác Mekong - Lan Thương lần thứ 5 với chủ đề \"Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai\"."
-    },
-    {
-     "t": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
-     "u": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 14:46",
-     "c": "tg",
-     "m": "Thủ tướng Lê Minh Hưng đề xuất loạt định hướng, sáng kiến nhằm xây dựng khu vực Mekong - Lan Thương hòa bình, ổn định, bền vững và thịnh vượng."
-    },
-    {
-     "t": "Việt Nam lần đầu tiên đảm nhận vai trò đồng chủ trì Mê Kông - Lan Thương",
-     "u": "https://thanhnien.vn/viet-nam-lan-dau-tien-dam-nhan-vai-tro-dong-chu-tri-me-kong-lan-thuong-18526122816551579.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-28 17:13",
-     "c": "ct",
-     "m": "Sáng 28.12, tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc, Thủ tướng Lê Minh Hưng dẫn đầu đoàn đại biểu cấp cao Việt Nam đã tham dự và phát biểu tại Hội nghị cấp cao Hợp tác Mê Kông - Lan Thương (MLC) lần thứ 5."
     }
    ]
   },
@@ -544,148 +713,28 @@
      "m": "Hôm nay, 28-12, Ngân hàng Nhà nước đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh."
     }
    ]
-  },
-  {
-   "tieu_de": "Thủ tướng Lê Minh Hưng và Thủ tướng Trung Quốc lần đầu hội đàm trực tiếp",
-   "diem": 14,
-   "c": "ct",
-   "nguon": [
-    "baoquocte.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Lê Minh Hưng",
-    "Trung Quốc",
-    "Lý Cường",
-    "Chính phủ",
-    "Quế Lâm",
-    "Choang Quảng"
-   ],
-   "k": [
-    "Hội nhập & đối ngoại",
-    "Ngoại giao & thượng đỉnh"
-   ],
-   "bai": [
-    {
-     "t": "Thủ tướng Lê Minh Hưng và Thủ tướng Trung Quốc lần đầu hội đàm trực tiếp",
-     "u": "https://tuoitre.vn/thu-tuong-le-minh-hung-va-thu-tuong-trung-quoc-lan-dau-hoi-dam-truc-tiep-100261228174023567.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 19:21",
-     "c": "ct",
-     "m": "Thủ tướng Trung Quốc Lý Cường nhiệt liệt chào mừng Thủ tướng Lê Minh Hưng có chuyến công tác đầu tiên đến Trung Quốc trên cương vị người đứng đầu Chính phủ."
-    },
-    {
-     "t": "Thủ tướng Lê Minh Hưng lần đầu hội đàm trực tiếp với Thủ tướng Trung Quốc",
-     "u": "https://vietnamnet.vn/thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-2589348.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-28 19:32",
-     "c": "ct",
-     "m": "Chiều 28/12, tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc, Thủ tướng Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Trung Quốc Lý Cường."
-    },
-    {
-     "t": "Thủ tướng Chính phủ Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
-     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-486649.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-28 20:38",
-     "c": "kd",
-     "m": "Chiều 28 12 tại thành phố Quế Lâm Khu tự trị dân tộc Choang Quảng Tây Trung Quốc nhân dịp tham dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Thủ tướng Chính phủ Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Quốc vụ viện Trung Quốc Lý Cường"
-    }
-   ]
-  },
-  {
-   "tieu_de": "PNJ lại có biến ở công ty giám định kim cương",
-   "diem": 13,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "PNJ",
-    "Nguyễn Thanh Liêm",
-    "Đặng Thị Lài",
-    "Mỹ",
-    "HNX",
-    "HOSE"
-   ],
-   "k": [
-    "Chứng khoán"
-   ],
-   "bai": [
-    {
-     "t": "PNJ lại có biến ở công ty giám định kim cương",
-     "u": "https://cafef.vn/pnj-lai-co-bien-o-cong-ty-giam-dinh-kim-cuong-188261227213032588.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-27 21:30",
-     "c": "kd",
-     "m": "Nữ lãnh đạo có 36 năm gắn bó với PNJ vừa rời ghế Chủ tịch công ty giám định kim cương."
-    },
-    {
-     "t": "Công ty giám định kim cương PNJ thay lãnh đạo",
-     "u": "https://vnexpress.net/cong-ty-giam-dinh-kim-cuong-pnj-thay-lanh-dao-5160785.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-27 22:26",
-     "c": "kd",
-     "m": "Ông Nguyễn Thanh Liêm làm Chủ tịch Công ty PNJ-Lab thay bà Đặng Thị Lài, chị gái của nguyên giám đốc liên quan đường dây buôn lậu 28.000 viên kim cương."
-    },
-    {
-     "t": "Đọc nhanh 28-12: PNJ thay lãnh đạo công ty giám định kim cương",
-     "u": "https://tuoitre.vn/doc-nhanh-28-12-pnj-thay-lanh-dao-cong-ty-giam-dinh-kim-cuong-100261228075833805.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 08:16",
-     "c": "kd",
-     "m": "Chứng khoán Mỹ tăng nhẹ trong phiên rút ngắn 24-12. Trong nước, 299 cổ phiếu HNX bắt đầu giao dịch tại HOSE từ hôm nay, PNJ thay chủ tịch tại công ty con giám định kim cương."
-    }
-   ]
   }
  ],
  "tang": [
   {
    "ten": "Cuba",
-   "gan_day": 40,
-   "nen": 0.4
-  },
-  {
-   "ten": "MB Global",
-   "gan_day": 16,
-   "nen": 0.1
-  },
-  {
-   "ten": "VIFC-HCMC",
-   "gan_day": 14,
-   "nen": 0.1
-  },
-  {
-   "ten": "Lan Thương",
-   "gan_day": 21,
-   "nen": 0.7
-  },
-  {
-   "ten": "Mekong",
-   "gan_day": 19,
-   "nen": 0.8
-  },
-  {
-   "ten": "Techcombank International",
-   "gan_day": 14,
-   "nen": 0.4
-  },
-  {
-   "ten": "Quế Lâm",
-   "gan_day": 9,
-   "nen": 0.0
+   "gan_day": 72,
+   "nen": 0.5
   },
   {
    "ten": "Havana",
-   "gan_day": 9,
+   "gan_day": 17,
    "nen": 0.0
   },
   {
-   "ten": "Hezbollah",
-   "gan_day": 9,
-   "nen": 0.3
+   "ten": "MB Global",
+   "gan_day": 13,
+   "nen": 0.4
+  },
+  {
+   "ten": "VIFC-HCMC",
+   "gan_day": 11,
+   "nen": 0.4
   },
   {
    "ten": "Radomir Saicic",
@@ -693,29 +742,54 @@
    "nen": 0.0
   },
   {
-   "ten": "Vietnamese",
+   "ten": "Miguel Diaz-Canel",
+   "gan_day": 7,
+   "nen": 0.0
+  },
+  {
+   "ten": "Techcombank International",
+   "gan_day": 11,
+   "nen": 0.6
+  },
+  {
+   "ten": "Lan Thương",
+   "gan_day": 14,
+   "nen": 1.2
+  },
+  {
+   "ten": "Quế Lâm",
    "gan_day": 7,
    "nen": 0.1
   },
   {
-   "ten": "Beirut",
+   "ten": "HAG",
    "gan_day": 6,
    "nen": 0.0
   },
   {
-   "ten": "Hưng Yên",
-   "gan_day": 8,
-   "nen": 0.6
+   "ten": "Mekong",
+   "gan_day": 13,
+   "nen": 1.2
   },
   {
-   "ten": "HAG",
+   "ten": "Phần Lan",
+   "gan_day": 10,
+   "nen": 0.7
+  },
+  {
+   "ten": "Bến Thành",
+   "gan_day": 8,
+   "nen": 0.5
+  },
+  {
+   "ten": "Putin",
+   "gan_day": 26,
+   "nen": 4.0
+  },
+  {
+   "ten": "Vinachem",
    "gan_day": 5,
    "nen": 0.0
-  },
-  {
-   "ten": "Lebanon",
-   "gan_day": 6,
-   "nen": 0.3
   }
  ]
 }
