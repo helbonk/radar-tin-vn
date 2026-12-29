@@ -1,12 +1,14 @@
 {
- "capnhat": "2026-12-29 13:25",
+ "capnhat": "2026-12-30 02:44",
  "tin": [
   {
    "tieu_de": "Lịch chi trả gộp 2 tháng lương hưu trước tết 2027 tại 34 tỉnh, thành",
-   "diem": 34,
+   "diem": 43,
    "c": "vl",
    "nguon": [
+    "baochinhphu.vn",
     "cafef.vn",
+    "hanoimoi.vn",
     "sggp.org.vn",
     "thanhnien.vn",
     "tienphong.vn",
@@ -20,7 +22,8 @@
     "Đinh Mùi",
     "Tết Vị",
     "NGUYÊN ĐÁN",
-    "TP HCM"
+    "TP HCM",
+    "Hà Nội"
    ],
    "k": [
     "Lương thưởng & thu nhập",
@@ -51,6 +54,22 @@
      "d": "2026-12-28 18:19",
      "c": "vl",
      "m": "Lương hưu, trợ cấp bảo hiểm xã hội tháng 1 và tháng 2/2027 sẽ được chi trả gộp trong kỳ chi trả tháng 1 trên cả nước, áp dụng với cả người nhận qua tài khoản và nhận tiền mặt. Thủ tướng: Chi trả gộp 2 tháng lương hưu, trợ cấp dịp Tết Vị tướng 102 tuổi trích lương hưu, gửi món quà đặc biệt đến người "
+    },
+    {
+     "t": "Chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1-2027",
+     "u": "https://www.sggp.org.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-post888950.html",
+     "s": "sggp.org.vn",
+     "d": "2026-12-28 18:32",
+     "c": "vl",
+     "m": "Việc chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội áp dụng trên toàn quốc, với cả người nhận qua tài khoản cá nhân và tiền mặt. Người già yếu, neo đơn, ốm đau không thể đến điểm chi trả sẽ được nhận tại nhà. Lương hưu, trợ cấp bảo hiểm xã hội tháng 12 được chi trả vào ngày 1 và 2-12 Đại biể"
+    },
+    {
+     "t": "Chi trả gộp hai tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1/2027",
+     "u": "https://baochinhphu.vn/chi-tra-gop-hai-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-102261228194305294.htm",
+     "s": "baochinhphu.vn",
+     "d": "2026-12-28 20:18",
+     "c": "vl",
+     "m": "(Chinhphu.vn) - Ngay trong kỳ chi trả tháng 1/2027, Bảo hiểm xã hội (BHXH) Việt Nam sẽ chi trả gộp hai tháng lương hưu, trợ cấp BHXH hằng tháng (tháng 1 và tháng 2/2027) cho người hưởng trên cả nước, bao gồm cả người nhận qua tài khoản cá nhân và người nhận bằng tiền mặt, tạo điều kiện để người hưởn"
     },
     {
      "t": "Bảo hiểm xã hội chi trả gộp hai tháng lương hưu và trợ cấp trước Tết Nguyên đán",
@@ -91,6 +110,14 @@
      "d": "2026-12-29 13:08",
      "c": "vl",
      "m": "BHXH TPHCM thông tin sẽ chi trả gộp lương hưu, trợ cấp BHXH tháng 1 và tháng 2-2027 vào kỳ chi trả tháng 1-2027, nhằm tạo điều kiện để người hưởng vui xuân, đón tết. Lương hưu, trợ cấp bảo hiểm xã hội tháng 12 được chi trả vào ngày 1 và 2-12"
+    },
+    {
+     "t": "Hà Nội chi trả gộp lương hưu, trợ cấp bảo hiểm xã hội tháng 1 và 2-2027",
+     "u": "https://hanoimoi.vn/ha-noi-chi-tra-gop-luong-huu-tro-cap-bao-hiem-xa-hoi-thang-1-va-2-2027-1773032.html",
+     "s": "hanoimoi.vn",
+     "d": "2026-12-29 17:47",
+     "c": "vl",
+     "m": "Thực hiện Công văn số 5652/BHXH-TCKT ngày 28-12-2026 của Bảo hiểm xã hội (BHXH) Việt Nam, nhằm tạo điều kiện thuận lợi để người hưởng chủ động chi tiêu, đón Tết Nguyên đán Đinh Mùi năm 2027 vui tươi, an toàn, BHXH thành phố Hà Nội tổ chức chi trả gộp 2 tháng lương hưu, trợ cấp BHXH hằng tháng (tháng"
     }
    ]
   },
@@ -169,66 +196,169 @@
    ]
   },
   {
-   "tieu_de": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
-   "diem": 21,
+   "tieu_de": "Bà Mai Kiều Liên nộp đơn từ nhiệm chức Tổng giám đốc, Thành viên HĐQT Vinamilk",
+   "diem": 24,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Mai Kiều Liên",
+    "Vinamilk",
+    "HĐQT",
+    "Trường Thọ",
+    "ĐHĐCĐ",
+    "Nguyễn Mai Chi"
+   ],
+   "k": [
+    "Doanh nghiệp & thương vụ"
+   ],
+   "bai": [
+    {
+     "t": "Bà Mai Kiều Liên nộp đơn từ nhiệm chức Tổng giám đốc, Thành viên HĐQT Vinamilk",
+     "u": "https://tuoitre.vn/ba-mai-kieu-lien-nop-don-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-100261229220845382.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 22:14",
+     "c": "kd",
+     "m": "Bà Mai Kiều Liên vừa có đơn từ nhiệm tư cách thành viên HĐQT và chức danh Tổng giám đốc Vinamilk."
+    },
+    {
+     "t": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
+     "u": "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-29 22:26",
+     "c": "kd",
+     "m": "Từ một kỹ sư sản xuất tại nhà máy sữa Trường Thọ, bà Mai Kiều Liên trở thành người điều hành Vinamilk suốt hơn 34 năm, trước khi xin từ nhiệm từ tháng 1/2027."
+    },
+    {
+     "t": "Bà Mai Kiều Liên sẽ từ nhiệm chức Tổng giám đốc, thành viên HĐQT Vinamilk",
+     "u": "https://dantri.com.vn/kinh-doanh/ba-mai-kieu-lien-se-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-20261229223407823.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 22:41",
+     "c": "kd",
+     "m": "(Dân trí) - Vinamilk (VNM) vừa công bố tài liệu họp cổ đông bất thường tháng 1/2027, trong đó có đơn từ nhiệm của bà Mai Kiều Liên khỏi chức Tổng giám đốc, thành viên HĐQT công ty."
+    },
+    {
+     "t": "Bà Mai Kiều Liên từ nhiệm",
+     "u": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 22:52",
+     "c": "kd",
+     "m": "Trước đó, ngày 28/12/2026, bà Mai Kiều Liên có đơn từ nhiệm tư cách thành viên HĐQT và chức danh Tổng Giám đốc Vinamilk với thời điểm đề nghị được từ nhiệm đối với cả hai vị trí là ngày 21/01/2027."
+    },
+    {
+     "t": "Bà Mai Kiều Liên rời ghế CEO và Thành viên HĐQT Vinamilk sau hơn 34 năm điều hành",
+     "u": "https://cafef.vn/ba-mai-kieu-lien-roi-ghe-ceo-va-thanh-vien-hdqt-vinamilk-sau-hon-34-nam-dieu-hanh-188261229225326866.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 22:53",
+     "c": "kd",
+     "m": "Theo tài liệu ĐHĐCĐ bất thường vừa công bố, bà Mai Kiều Liên đã nộp đơn từ nhiệm cả chức danh Tổng Giám đốc và Thành viên HĐQT Vinamilk theo lộ trình kế nhiệm, hiệu lực từ ngày 21/1/2027."
+    },
+    {
+     "t": "Bà Mai Kiều Liên từ nhiệm Tổng giám đốc Vinamilk",
+     "u": "https://vietnamnet.vn/ba-mai-kieu-lien-tu-nhiem-tong-giam-doc-vinamilk-2589228.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 22:54",
+     "c": "kd",
+     "m": "Bà Mai Kiều Liên xin từ nhiệm vị trí thành viên HĐQT và Tổng giám đốc Vinamilk kể từ ngày 21/1/2027. Lý do được đưa ra là theo lộ trình kế nhiệm của công ty và kế hoạch cá nhân."
+    },
+    {
+     "t": "Con gái sinh năm 1985 của bà Mai Kiều Liên được đề cử vào HĐQT Vinamilk: Người đứng sau chiến dịch thay đổi bộ nhận diện thương hiệu Vinamilk năm 2023",
+     "u": "https://cafef.vn/con-gai-sinh-nam-1985-cua-ba-mai-kieu-lien-duoc-de-cu-vao-hdqt-vinamilk-nguoi-dung-sau-chien-dich-thay-doi-bo-nhan-dien-thuong-hieu-vinamilk-nam-2023-18826122923225345.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 23:23",
+     "c": "kd",
+     "m": "Bà Nguyễn Mai Chi từng có nhiều năm làm việc tại các tập đoàn lớn ở Mỹ trước khi trở về Việt Nam, phụ trách mảng kinh doanh có quy mô doanh thu khoảng 1,8 tỷ USD của Vinamilk."
+    },
+    {
+     "t": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
+     "u": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-30 00:10",
+     "c": "kd",
+     "m": "Nữ ứng viên sinh năm 1985, từng làm quản lý cấp cao tại Amazon và hiện phụ trách mảng kinh doanh quy mô 1,8 tỷ USD của Vinamilk."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+   "diem": 20,
    "c": "kd",
    "nguon": [
     "cafef.vn",
     "dantri.com.vn",
     "thanhnien.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
+    "tuoitre.vn"
    ],
    "e": [
-    "Đức",
-    "HAG",
-    "Hoàng Anh Gia Lai",
-    "Đoàn Nguyên Đức",
-    "HAGL"
+    "Sacom",
+    "NQ-CP",
+    "GP-BTC",
+    "SCEX"
    ],
    "k": [
-    "Chứng khoán"
+    "Công nghệ & khởi nghiệp"
    ],
    "bai": [
     {
-     "t": "Từng tuyên bố “nếu lỗ cứ kêu tôi ra chửi”, bầu Đức bất ngờ đăng ký mua 50 triệu cổ phiếu Hoàng Anh Gia Lai (HAG)",
-     "u": "https://cafef.vn/tung-tuyen-bo-neu-lo-cu-keu-toi-ra-chui-bau-duc-bat-ngo-dang-ky-mua-50-trieu-co-phieu-hoang-anh-gia-lai-hag-188261228135647772.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-28 13:56",
-     "c": "kd",
-     "m": "Khối lượng cổ phiếu bầu Đức đăng ký mua lần này gấp hơn 2 lần tổng số cổ phiếu vị doanh nhân đã mua trong 5 đợt giao dịch trước đó kể từ đầu năm 2026."
-    },
-    {
-     "t": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
-     "u": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 14:38",
-     "c": "kd",
-     "m": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAG, bằng lượng từng mua năm 2020 và gấp hơn hai lần tổng số gom trong 5 đợt năm nay."
-    },
-    {
-     "t": "Bầu Đức sắp chi gần 700 tỉ đồng mua thêm cổ phiếu Hoàng Anh Gia Lai",
-     "u": "https://tuoitre.vn/bau-duc-sap-chi-gan-700-ti-dong-mua-them-co-phieu-hoang-anh-gia-lai-100261228161400141.htm",
+     "t": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "u": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-28 16:29",
+     "d": "2026-12-28 17:34",
      "c": "kd",
-     "m": "Ông Đoàn Nguyên Đức (bầu Đức) đăng ký mua thêm 50 triệu cổ phiếu HAG, dự kiến nâng tỉ lệ sở hữu cá nhân lên 29,66% vốn điều lệ Hoàng Anh Gia Lai. Nếu tính vùng giá hiện nay, số tiền ông Đức dự chi khoảng 680 tỉ đồng."
+     "m": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam."
     },
     {
-     "t": "Bầu Đức muốn mua thêm 50 triệu cổ phiếu HAG",
-     "u": "https://dantri.com.vn/kinh-doanh/bau-duc-muon-mua-them-50-trieu-co-phieu-hag-20261228165149122.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-28 17:06",
+     "t": "Chính thức: Việt Nam có sàn tài sản mã hóa đầu tiên được cấp phép hoạt động",
+     "u": "https://cafef.vn/chinh-thuc-viet-nam-co-san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-hoat-dong-18826122818022264.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-28 18:02",
      "c": "kd",
-     "m": "(Dân trí) - Ông Đoàn Nguyên Đức (bầu Đức) đăng ký mua vào 50 triệu cổ phiếu HAG qua khớp lệnh, đánh dấu đợt mua có khối lượng lớn nhất kể từ tháng 10/2020."
+     "m": "CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa trở thành sàn giao dịch tài sản mã hoá đầu tiên được cấp phép hoạt động tại Việt Nam."
     },
     {
-     "t": "Bầu Đức chi gần 700 tỉ đồng mua vào 50 triệu cổ phiếu Hoàng Anh Gia Lai",
-     "u": "https://thanhnien.vn/bau-duc-chi-gan-700-ti-dong-mua-vao-50-trieu-co-phieu-hoang-anh-gia-lai-185261228165251261.htm",
+     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp được cấp phép tại Việt Nam",
+     "u": "https://thanhnien.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-duoc-cap-phep-tai-viet-nam-185261228192549732.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-28 18:06",
+     "d": "2026-12-29 09:00",
      "c": "kd",
-     "m": "Bầu Đức - Chủ tịch Hoàng Anh Gia Lai sẽ chi tiếp gần 700 tỉ đồng để mua vào lượng lớn cổ phiếu HAG. Tính từ đầu năm tới nay, bầu Đức đã chi khoảng 1.000 tỉ đồng mua cổ phiếu HAG."
+     "m": "Ngày 24.12.2026, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24.12.2026)."
+    },
+    {
+     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên được cấp phép tại Việt Nam",
+     "u": "https://dantri.com.vn/kinh-doanh/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-duoc-cap-phep-tai-viet-nam-20261229092327824.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 09:29",
+     "c": "kd",
+     "m": "(Dân trí) - Ngày 24/12, Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam."
+    },
+    {
+     "t": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
+     "u": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 12:21",
+     "c": "kd",
+     "m": "Bên cạnh những cái tên quen thuộc trên thị trường tài sản mã hóa thế giới, danh sách còn có sự xuất hiện của hai token được bảo chứng bằng vàng vật chất."
+    },
+    {
+     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
+     "u": "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 13:30",
+     "c": "kd",
+     "m": "Ngày 24/12/2026, Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24/12/2026)."
+    },
+    {
+     "t": "Hé lộ 16 đồng tiền số được sàn tài sản mã hóa Việt Nam đầu tiên lựa chọn",
+     "u": "https://dantri.com.vn/kinh-doanh/he-lo-16-dong-tien-so-duoc-san-tai-san-ma-hoa-viet-nam-dau-tien-lua-chon-20261229152620193.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 16:11",
+     "c": "kd",
+     "m": "(Dân trí) - Danh sách của Công ty cổ phần Sàn giao dịch Tài sản mã hóa Sacom (SCEX) gồm 16 cái tên như bitcoin, Ethereum, hai stablecoin gắn với USD và hai token gắn với vàng vật chất."
     }
    ]
   },
@@ -295,130 +425,6 @@
    ]
   },
   {
-   "tieu_de": "Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Đề xuất nhiều sáng kiến thúc đẩy phát triển bền vững",
-   "diem": 18,
-   "c": "kd",
-   "nguon": [
-    "baoquocte.vn",
-    "thanhnien.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Lê Minh Hưng",
-    "Lan Thương",
-    "Mekong",
-    "Trung Quốc",
-    "Chính phủ",
-    "MLC"
-   ],
-   "k": [
-    "Hội nhập & đối ngoại",
-    "Ngoại giao & thượng đỉnh"
-   ],
-   "bai": [
-    {
-     "t": "Thủ tướng Chính phủ Lê Minh Hưng dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Đề xuất nhiều sáng kiến thúc đẩy phát triển bền vững",
-     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-du-hoi-nghi-cap-cao-mekong-lan-thuong-lan-thu-5-de-xuat-nhieu-sang-kien-thuc-day-phat-trien-ben-vung-486565.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-28 11:19",
-     "c": "kd",
-     "m": "Sáng 28 12 tại thành phố Quế Lâm Quảng Tây Trung Quốc Thủ tướng Chính phủ Lê Minh Hưng tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mekong Lan Thương MLC lần thứ 5 với chủ đề Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai"
-    },
-    {
-     "t": "Thủ tướng tiếp nhận vai trò đồng chủ trì hội nghị cấp cao Mekong - Lan Thương",
-     "u": "https://vietnamnet.vn/thu-tuong-tiep-nhan-vai-tro-dong-chu-tri-hoi-nghi-cap-cao-mekong-lan-thuong-2589159.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-28 11:21",
-     "c": "ct",
-     "m": "Sáng 28/12, tại thành phố Quế Lâm (Quảng Tây, Trung Quốc), Thủ tướng Lê Minh Hưng tham dự phiên họp toàn thể hội nghị cấp cao hợp tác Mekong - Lan Thương lần thứ 5 với chủ đề \"Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai\"."
-    },
-    {
-     "t": "Thủ tướng Lê Minh Hưng dự Phiên toàn thể Hội nghị cấp cao Mê Kông- Lan Thương",
-     "u": "https://thanhnien.vn/thu-tuong-le-minh-hung-du-phien-toan-the-hoi-nghi-cap-cao-me-kong-lan-thuong-185261228123407922.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-28 12:55",
-     "c": "ct",
-     "m": "Sáng 28.12, tại thành phố Quế Lâm, Quảng Tây (Trung Quốc), Thủ tướng Lê Minh Hưng đã tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mê Kông - Lan Thương (MLC) lần thứ 5 với chủ đề 'Khởi đầu thập kỷ vàng mới và kiến tạo tầm nhìn hợp tác tương lai'."
-    },
-    {
-     "t": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương",
-     "u": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 14:46",
-     "c": "tg",
-     "m": "Thủ tướng Lê Minh Hưng đề xuất loạt định hướng, sáng kiến nhằm xây dựng khu vực Mekong - Lan Thương hòa bình, ổn định, bền vững và thịnh vượng."
-    },
-    {
-     "t": "Thủ tướng Chính phủ Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
-     "u": "https://baoquocte.vn/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-486649.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-28 20:38",
-     "c": "kd",
-     "m": "Chiều 28 12 tại thành phố Quế Lâm Khu tự trị dân tộc Choang Quảng Tây Trung Quốc nhân dịp tham dự Hội nghị cấp cao Mekong Lan Thương lần thứ 5 Thủ tướng Chính phủ Lê Minh Hưng đã có cuộc hội đàm với Thủ tướng Quốc vụ viện Trung Quốc Lý Cường"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
-   "diem": 18,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "tuoitre.vn"
-   ],
-   "e": [
-    "Sacom",
-    "NQ-CP",
-    "GP-BTC"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
-     "u": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 17:34",
-     "c": "kd",
-     "m": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép tại Việt Nam."
-    },
-    {
-     "t": "Chính thức: Việt Nam có sàn tài sản mã hóa đầu tiên được cấp phép hoạt động",
-     "u": "https://cafef.vn/chinh-thuc-viet-nam-co-san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-hoat-dong-18826122818022264.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-28 18:02",
-     "c": "kd",
-     "m": "CTCP Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) vừa trở thành sàn giao dịch tài sản mã hoá đầu tiên được cấp phép hoạt động tại Việt Nam."
-    },
-    {
-     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp được cấp phép tại Việt Nam",
-     "u": "https://thanhnien.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-duoc-cap-phep-tai-viet-nam-185261228192549732.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-29 09:00",
-     "c": "kd",
-     "m": "Ngày 24.12.2026, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24.12.2026)."
-    },
-    {
-     "t": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên được cấp phép tại Việt Nam",
-     "u": "https://dantri.com.vn/kinh-doanh/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-duoc-cap-phep-tai-viet-nam-20261229092327824.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-29 09:29",
-     "c": "kd",
-     "m": "(Dân trí) - Ngày 24/12, Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam."
-    },
-    {
-     "t": "Lộ diện 16 cái tên được sàn tài sản mã hóa đầu tiên của Việt Nam lựa chọn",
-     "u": "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-29 12:21",
-     "c": "kd",
-     "m": "Bên cạnh những cái tên quen thuộc trên thị trường tài sản mã hóa thế giới, danh sách còn có sự xuất hiện của hai token được bảo chứng bằng vàng vật chất."
-    }
-   ]
-  },
-  {
    "tieu_de": "Việt Nam phản đối sử dụng vũ lực, kêu gọi chấm dứt ngay các hoạt động quân sự nhằm vào Cuba",
    "diem": 18,
    "c": "ct",
@@ -472,8 +478,77 @@
    ]
   },
   {
+   "tieu_de": "8 dấu ấn nổi bật của khoa học công nghệ Việt Nam năm 2026",
+   "diem": 18,
+   "c": "kh",
+   "nguon": [
+    "cafef.vn",
+    "tuoitre.vn",
+    "vietnamplus.vn",
+    "vtcnews.vn"
+   ],
+   "e": [
+    "Bộ Khoa học và Công nghệ",
+    "AI",
+    "Bộ Nông nghiệp và Môi trường",
+    "Hồ Quốc Dũng",
+    "Lê Minh Hưng"
+   ],
+   "k": [
+    "Công nghệ & khởi nghiệp",
+    "Hộ kinh doanh & lập nghiệp",
+    "Khoa học công nghệ & chuyển đổi số",
+    "Khí hậu & thiên nhiên",
+    "Khảo cổ & cổ sinh",
+    "Nghiên cứu & sáng chế",
+    "Việc CNTT, AI & bán dẫn"
+   ],
+   "bai": [
+    {
+     "t": "8 dấu ấn nổi bật của khoa học công nghệ Việt Nam năm 2026",
+     "u": "https://tuoitre.vn/8-dau-an-noi-bat-cua-khoa-hoc-cong-nghe-viet-nam-nam-2026-100261229102816626.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 10:58",
+     "c": "kh",
+     "m": "Bộ Khoa học và Công nghệ vừa công bố 8 sự kiện, thành tựu tiêu biểu năm 2026, ghi dấu những bước tiến về khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số."
+    },
+    {
+     "t": "Những dấu ấn khoa học và công nghệ nổi bật thế giới năm 2026",
+     "u": "https://www.vietnamplus.vn/nhung-dau-an-khoa-hoc-va-cong-nghe-noi-bat-the-gioi-nam-2026-post1157261.vnp",
+     "s": "vietnamplus.vn",
+     "d": "2026-12-29 11:04",
+     "c": "kh",
+     "m": "Năm 2026 ghi dấu nhiều thành tựu khoa học nổi bật trong AI, y học, thám hiểm không gian và khảo cổ, mở ra triển vọng điều trị bệnh hiểm nghèo, phục hồi thị lực và bảo tồn đa dạng sinh học. Năm 2026: Giáo dục đại học phát triển theo hướng ưu tiên khoa học, công nghệ Bộ Khoa học và Công nghệ tập trung"
+    },
+    {
+     "t": "Khoa học công nghệ Việt Nam nâng vị thế, nhiều chỉ số vào top 50 toàn cầu",
+     "u": "https://vtcnews.vn/khoa-hoc-cong-nghe-viet-nam-nang-vi-the-nhieu-chi-so-vao-top-50-toan-cau-ar1060504.html",
+     "s": "vtcnews.vn",
+     "d": "2026-12-29 15:02",
+     "c": "vl",
+     "m": "Trong năm 2026, Việt Nam cải thiện thứ hạng toàn cầu về đổi mới sáng tạo, AI và hệ sinh thái khởi nghiệp, với nhiều chỉ số lọt top 50."
+    },
+    {
+     "t": "Khoa học công nghệ Việt Nam nâng vị thế, nhiều chỉ số vào top 50 toàn cầu",
+     "u": "https://cafef.vn/khoa-hoc-cong-nghe-viet-nam-nang-vi-the-nhieu-chi-so-vao-top-50-toan-cau-188261229153152887.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-29 16:10",
+     "c": "vl",
+     "m": "Trong năm 2026, Việt Nam cải thiện thứ hạng toàn cầu về đổi mới sáng tạo, AI và hệ sinh thái khởi nghiệp, với nhiều chỉ số lọt top 50."
+    },
+    {
+     "t": "Tạo động lực tăng trưởng mới cho nông nghiệp từ khoa học, công nghệ",
+     "u": "https://www.vietnamplus.vn/tao-dong-luc-tang-truong-moi-cho-nong-nghiep-tu-khoa-hoc-cong-nghe-post1157366.vnp",
+     "s": "vietnamplus.vn",
+     "d": "2026-12-29 18:52",
+     "c": "kh",
+     "m": "Phó Thủ tướng Hồ Quốc Dũng yêu cầu Bộ Nông nghiệp và Môi trường, Bộ Khoa học và Công nghệ đổi mới phương thức đặt hàng nhiệm vụ khoa học, công nghệ theo các bài toán lớn và tiêu chuẩn xanh. Năm 2026: Ngành Nông nghiệp và Môi trường ghi nhận nhiều kết quả nổi bật Thủ tướng Lê Minh Hưng: Ngành Nông ng"
+    }
+   ]
+  },
+  {
    "tieu_de": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
-   "diem": 16,
+   "diem": 17,
    "c": "tg",
    "nguon": [
     "thanhnien.vn",
@@ -525,91 +600,67 @@
      "d": "2026-12-29 10:21",
      "c": "tg",
      "m": "Chủ tịch Cuba Miguel Diaz-Canel, trong trang phục quân đội, đã cùng hàng nghìn người biểu tình bên ngoài Đại sứ quán Mỹ tại Havana, khẳng định rằng quốc đảo này sẽ không cúi đầu trước các mối đe dọa từ Washington."
+    },
+    {
+     "t": "Hội đồng Bảo an họp khẩn về tình hình Cuba: Nga, Trung chỉ trích gay gắt; Mỹ giải thích",
+     "u": "https://tuoitre.vn/hoi-dong-bao-an-hop-khan-ve-tinh-hinh-cuba-nga-trung-chi-trich-gay-gat-my-giai-thich-100261229234612991.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-30 00:04",
+     "c": "tg",
+     "m": "Ngày 29-12, Hội đồng Bảo an Liên hợp quốc đã tổ chức cuộc họp khẩn cấp để thảo luận về tình hình Cuba, một ngày sau khi Mỹ tiến hành các cuộc không kích nhằm vào đảo quốc này."
     }
    ]
   },
   {
-   "tieu_de": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
-   "diem": 14,
-   "c": "ct",
+   "tieu_de": "Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung",
+   "diem": 16,
+   "c": "tg",
    "nguon": [
+    "dantri.com.vn",
     "thanhnien.vn",
     "tuoitre.vn",
-    "vnexpress.net"
+    "vietnamnet.vn"
    ],
    "e": [
-    "TP HCM",
-    "Long Thành",
-    "Tân Vạn"
+    "Trung Quốc",
+    "Mỹ",
+    "Vương Nghị",
+    "Cuba",
+    "AFP"
    ],
-   "k": [
-    "Hạ tầng chiến lược"
-   ],
+   "k": [],
    "bai": [
     {
-     "t": "17 km đầu tiên của Vành đai 3 TP.HCM chính thức thông xe",
-     "u": "https://thanhnien.vn/17-km-dau-tien-cua-vanh-dai-3-tphcm-chinh-thuc-thong-xe-185261228091410382.htm",
+     "t": "Ngoại trưởng Trung Quốc Vương Nghị bình luận về quan hệ Mỹ - Trung",
+     "u": "https://tuoitre.vn/ngoai-truong-trung-quoc-vuong-nghi-binh-luan-ve-quan-he-my-trung-100261229115019039.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 13:00",
+     "c": "tg",
+     "m": "Ngoại trưởng Trung Quốc Vương Nghị bình luận 2026 là một năm lịch sử và là cột mốc quan trọng trong quan hệ Mỹ - Trung, trong đó lãnh đạo hai nước đã gặp nhau 4 lần. Tuy nhiên, ông cũng lên án cuộc tấn công của Mỹ nhằm vào Cuba."
+    },
+    {
+     "t": "Ngoại trưởng Trung Quốc nói về năm lịch sử trong quan hệ với Mỹ",
+     "u": "https://dantri.com.vn/the-gioi/ngoai-truong-trung-quoc-noi-ve-nam-lich-su-trong-quan-he-voi-my-20261229141858107.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 14:32",
+     "c": "tg",
+     "m": "(Dân trí) - Ngoại trưởng Trung Quốc Vương Nghị ngày 29/12 mô tả 2026 là một năm “mang tính lịch sử” trong quan hệ với Mỹ."
+    },
+    {
+     "t": "Ngoại trưởng Trung Quốc đánh giá mối quan hệ với Mỹ, phản ứng vụ tấn công Cuba",
+     "u": "https://thanhnien.vn/ngoai-truong-trung-quoc-danh-gia-moi-quan-he-voi-my-phan-ung-vu-tan-cong-cuba-18526122917265766.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-28 09:17",
-     "c": "kd",
-     "m": "Sáng nay (28.12), Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TP.HCM tổ chức lễ thông xe đoạn tuyến chính cao tốc Vành đai 3 TP.HCM (đoạn từ nút giao cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn)."
+     "d": "2026-12-29 18:36",
+     "c": "tg",
+     "m": "Ngoại trưởng Trung Quốc Vương Nghị hôm nay 29.12 đã ca ngợi một năm 'lịch sử' trong quan hệ với Mỹ, theo AFP."
     },
     {
-     "t": "Thông xe 17km tuyến chính vành đai 3 TP.HCM: Giảm ùn tắc cửa ngõ phía Đông, kết nối đến sân bay Long Thành",
-     "u": "https://tuoitre.vn/thong-xe-17km-tuyen-chinh-vanh-dai-3-tphcm-giam-un-tac-cua-ngo-phia-dong-ket-noi-den-san-bay-long-thanh-100261228083352762.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 09:52",
-     "c": "ct",
-     "m": "17km tuyến chính đường vành đai 3 TP.HCM (đoạn từ nút giao với cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn) đã chính thức thông xe vào khoảng 9h sáng 28-12."
-    },
-    {
-     "t": "Diện mạo 17 km Vành đai 3 TP HCM ngày đầu khai thác",
-     "u": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-28 12:33",
-     "c": "ct",
-     "m": "Đoạn Vành đai 3 trên cao dài 17 km thông xe sáng 28/12, nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây, mở hướng đi mới cho khu đông thành phố."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Tăng lương từ 1-1-2027, tiền đóng bảo hiểm xã hội cũng thay đổi",
-   "diem": 14,
-   "c": "vl",
-   "nguon": [
-    "baochinhphu.vn",
-    "sggp.org.vn",
-    "tuoitre.vn"
-   ],
-   "e": [],
-   "k": [
-    "Lương thưởng & thu nhập",
-    "Trợ cấp & quyền lợi lao động"
-   ],
-   "bai": [
-    {
-     "t": "Tăng lương từ 1-1-2027, tiền đóng bảo hiểm xã hội cũng thay đổi",
-     "u": "https://tuoitre.vn/tang-luong-tu-1-1-2027-tien-dong-bao-hiem-xa-hoi-cung-thay-doi-100261228131308849.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-28 14:42",
-     "c": "ct",
-     "m": "Lương tối thiểu vùng tăng từ 1-1-2027 kéo theo việc điều chỉnh tiền lương làm căn cứ đóng bảo hiểm của nhiều người lao động."
-    },
-    {
-     "t": "Chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1-2027",
-     "u": "https://www.sggp.org.vn/chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-post888950.html",
-     "s": "sggp.org.vn",
-     "d": "2026-12-28 18:32",
-     "c": "vl",
-     "m": "Việc chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội áp dụng trên toàn quốc, với cả người nhận qua tài khoản cá nhân và tiền mặt. Người già yếu, neo đơn, ốm đau không thể đến điểm chi trả sẽ được nhận tại nhà. Lương hưu, trợ cấp bảo hiểm xã hội tháng 12 được chi trả vào ngày 1 và 2-12 Đại biể"
-    },
-    {
-     "t": "Chi trả gộp hai tháng lương hưu, trợ cấp bảo hiểm xã hội trong tháng 1/2027",
-     "u": "https://baochinhphu.vn/chi-tra-gop-hai-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-trong-thang-1-2027-102261228194305294.htm",
-     "s": "baochinhphu.vn",
-     "d": "2026-12-28 20:18",
-     "c": "vl",
-     "m": "(Chinhphu.vn) - Ngay trong kỳ chi trả tháng 1/2027, Bảo hiểm xã hội (BHXH) Việt Nam sẽ chi trả gộp hai tháng lương hưu, trợ cấp BHXH hằng tháng (tháng 1 và tháng 2/2027) cho người hưởng trên cả nước, bao gồm cả người nhận qua tài khoản cá nhân và người nhận bằng tiền mặt, tạo điều kiện để người hưởn"
+     "t": "Ngoại trưởng Trung Quốc nói về 'năm lịch sử' trong quan hệ Mỹ - Trung",
+     "u": "https://vietnamnet.vn/trung-quoc-noi-ve-nam-lich-su-trong-quan-he-my-trung-2589692.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 21:00",
+     "c": "tg",
+     "m": "Ngoại trưởng Vương Nghị đánh giá 2026 là \"năm lịch sử\" trong quan hệ Mỹ - Trung Quốc, đồng thời lên tiếng phản đối việc Washington tấn công Cuba."
     }
    ]
   },
@@ -713,52 +764,95 @@
      "m": "Hôm nay, 28-12, Ngân hàng Nhà nước đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh."
     }
    ]
+  },
+  {
+   "tieu_de": "Đại sứ Cuba tại Việt Nam lên án cuộc tấn công của Mỹ",
+   "diem": 14,
+   "c": "tg",
+   "nguon": [
+    "dantri.com.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "Cuba",
+    "Mỹ",
+    "Rogelio Polanco Fuentes",
+    "Miguel Díaz-Canel",
+    "Miguel Diaz-Canel",
+    "Havana"
+   ],
+   "k": [
+    "Biển Đông & chủ quyền"
+   ],
+   "bai": [
+    {
+     "t": "Đại sứ Cuba tại Việt Nam lên án cuộc tấn công của Mỹ",
+     "u": "https://dantri.com.vn/the-gioi/dai-su-cuba-tai-viet-nam-len-an-cuoc-tan-cong-cua-my-20261228174803381.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-28 17:50",
+     "c": "tg",
+     "m": "(Dân trí) - Đại sứ Cuba tại Việt Nam chỉ trích cuộc tấn công của Mỹ là hành động vi phạm chủ quyền và toàn vẹn lãnh thổ của Cuba."
+    },
+    {
+     "t": "Chủ tịch Cuba lên án cuộc tấn công của Mỹ, cảnh báo đáp trả",
+     "u": "https://dantri.com.vn/the-gioi/chu-tich-cuba-len-an-cuoc-tan-cong-cua-my-canh-bao-dap-tra-20261228184243799.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-28 19:15",
+     "c": "tg",
+     "m": "(Dân trí) - Chủ tịch Cuba Miguel Díaz-Canel lên án cuộc tấn công của Mỹ, đồng thời cảnh báo đáp trả mạnh mẽ nhằm thực thi quyền tự vệ theo luật pháp quốc tế."
+    },
+    {
+     "t": "Chủ tịch Cuba xuống đường tuần hành, lên án cuộc tấn công của Mỹ",
+     "u": "https://dantri.com.vn/the-gioi/chu-tich-cuba-xuong-duong-tuan-hanh-len-an-cuoc-tan-cong-cua-my-20261229084429507.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-29 08:47",
+     "c": "tg",
+     "m": "(Dân trí) - Chủ tịch Cuba Miguel Diaz-Canel cùng hàng nghìn người đã xuống đường tuần hành phản đối cuộc tấn công của Mỹ."
+    },
+    {
+     "t": "Đại sứ Cuba: Trân trọng sự đoàn kết, ủng hộ của Việt Nam thời khắc khó khăn",
+     "u": "https://vietnamnet.vn/dai-su-cuba-tran-trong-su-doan-ket-cua-viet-nam-trong-2589524.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-29 13:01",
+     "c": "ct",
+     "m": "Sáng 29/12, Đại sứ Cuba tại Việt Nam Rogelio Polanco Fuentes đã có cuộc gặp gỡ báo chí, thông tin về việc cơ sở quân sự và xưởng đóng tàu hải quân ở cảng Havana của Cuba bị Mỹ tập kích."
+    },
+    {
+     "t": "Đại sứ Cuba: Trân trọng sự ủng hộ và đoàn kết của Việt Nam",
+     "u": "https://tuoitre.vn/dai-su-cuba-tran-trong-su-ung-ho-va-doan-ket-cua-viet-nam-100261229134505871.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-29 14:19",
+     "c": "ct",
+     "m": "Đại sứ Cuba tại Việt Nam Rogelio Polanco Fuentes nhấn mạnh Cuba chưa từng phát triển vũ khí đe dọa Mỹ, đồng thời cho biết La Habana vẫn để ngỏ cánh cửa đối thoại."
+    }
+   ]
   }
  ],
  "tang": [
   {
    "ten": "Cuba",
-   "gan_day": 72,
-   "nen": 0.5
+   "gan_day": 86,
+   "nen": 0.6
   },
   {
    "ten": "Havana",
-   "gan_day": 17,
-   "nen": 0.0
-  },
-  {
-   "ten": "MB Global",
-   "gan_day": 13,
-   "nen": 0.4
-  },
-  {
-   "ten": "VIFC-HCMC",
-   "gan_day": 11,
-   "nen": 0.4
-  },
-  {
-   "ten": "Radomir Saicic",
-   "gan_day": 7,
+   "gan_day": 18,
    "nen": 0.0
   },
   {
    "ten": "Miguel Diaz-Canel",
-   "gan_day": 7,
+   "gan_day": 9,
    "nen": 0.0
   },
   {
-   "ten": "Techcombank International",
-   "gan_day": 11,
-   "nen": 0.6
+   "ten": "Mai Kiều Liên",
+   "gan_day": 8,
+   "nen": 0.0
   },
   {
-   "ten": "Lan Thương",
-   "gan_day": 14,
-   "nen": 1.2
-  },
-  {
-   "ten": "Quế Lâm",
-   "gan_day": 7,
+   "ten": "Vinamilk",
+   "gan_day": 8,
    "nen": 0.1
   },
   {
@@ -767,29 +861,49 @@
    "nen": 0.0
   },
   {
-   "ten": "Mekong",
-   "gan_day": 13,
-   "nen": 1.2
+   "ten": "HĐQT",
+   "gan_day": 11,
+   "nen": 1.0
+  },
+  {
+   "ten": "Biển Đông & chủ quyền",
+   "gan_day": 9,
+   "nen": 0.8
   },
   {
    "ten": "Phần Lan",
-   "gan_day": 10,
-   "nen": 0.7
+   "gan_day": 9,
+   "nen": 0.8
   },
   {
-   "ten": "Bến Thành",
-   "gan_day": 8,
-   "nen": 0.5
-  },
-  {
-   "ten": "Putin",
-   "gan_day": 26,
-   "nen": 4.0
+   "ten": "Đảng Dân",
+   "gan_day": 5,
+   "nen": 0.0
   },
   {
    "ten": "Vinachem",
    "gan_day": 5,
    "nen": 0.0
+  },
+  {
+   "ten": "Nguyễn Thị Kiều Anh",
+   "gan_day": 5,
+   "nen": 0.0
+  },
+  {
+   "ten": "Mekong",
+   "gan_day": 12,
+   "nen": 1.4
+  },
+  {
+   "ten": "Lan Thương",
+   "gan_day": 12,
+   "nen": 1.5
+  },
+  {
+   "ten": "Putin",
+   "gan_day": 25,
+   "nen": 4.4
   }
  ]
 }
