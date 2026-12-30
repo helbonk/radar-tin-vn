@@ -1,5 +1,19 @@
 [
  {
+  "t": "Associate, Sales Projects - Expansion",
+  "cty": "Grab",
+  "u": "https://himalayas.app/companies/grab-com/jobs/associate-sales-projects-expansion",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-30",
+  "het": "2027-02-28"
+ },
+ {
   "t": "Southeast Asia high-volume data projects",
   "cty": "AsiaLocalize",
   "u": "https://himalayas.app/companies/asialocalize/jobs/southeast-asia-high-volume-data-projects-8720066909",
@@ -12,6 +26,20 @@
   "tv": true,
   "d": "2026-12-30",
   "het": "2027-01-28"
+ },
+ {
+  "t": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
+  "cty": "Welo Global",
+  "u": "https://himalayas.app/companies/welo-global/jobs/english-to-bulgarian-review-lead-for-ui-marketing-product-content",
+  "loai": "Contractor",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Khác",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-30",
+  "het": "2027-02-28"
  },
  {
   "t": "Business Development Manager – Data Centers (ASEAN)",
@@ -1106,20 +1134,6 @@
   "het": "2027-02-15"
  },
  {
-  "t": "Junior B2B Activation Manager",
-  "cty": "RateHawk",
-  "u": "https://himalayas.app/companies/ratehawk/jobs/junior-b2b-activation-manager-1371001868",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Marketing",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
   "t": "Matchmaker (Remote)",
   "cty": "Settled Love",
   "u": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
@@ -1617,6 +1631,20 @@
   "het": "2027-01-30"
  },
  {
+  "t": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Design",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-01",
+  "het": "2027-01-30"
+ },
+ {
   "t": "Trưởng phòng kinh doanh (điện tử, cơ khí) - Hồ Chí Minh",
   "cty": "CNK Consulting Vietnam",
   "u": "https://himalayas.app/companies/cnk-consulting-vietnam/jobs/tr-ng-phong-kinh-doanh-di-n-t-c-khi-h-chi-minh",
@@ -1671,20 +1699,6 @@
   "tv": true,
   "d": "2026-11-22",
   "het": "2027-01-21"
- },
- {
-  "t": "Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)",
-  "cty": "Lever",
-  "u": "https://himalayas.app/companies/leverfoundation/jobs/social-media-manager-to-promote-sustainability-and-animal-welfare-vietnam",
-  "loai": "Other",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Marketing",
-  "luong": "",
-  "tv": true,
-  "d": "2026-11-20",
-  "het": "2026-12-30"
  },
  {
   "t": "Staff Software Engineer - New Markets Singapore/SEA",
