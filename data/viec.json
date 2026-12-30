@@ -726,48 +726,6 @@
   "het": "2027-01-18"
  },
  {
-  "t": "Community Manager",
-  "cty": "The Lonely Entrepreneur",
-  "u": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/community-manager",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Khác",
-  "luong": "48.000–60.000 USD/năm",
-  "tv": false,
-  "d": "2026-12-20",
-  "het": "2027-01-18"
- },
- {
-  "t": "Small Business Sales Specialist",
-  "cty": "The Lonely Entrepreneur",
-  "u": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/small-business-sales-specialist",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Sales",
-  "luong": "45.000–55.000 USD/năm",
-  "tv": false,
-  "d": "2026-12-20",
-  "het": "2027-01-18"
- },
- {
-  "t": "Digital Marketing Coordinator",
-  "cty": "The Lonely Entrepreneur",
-  "u": "https://himalayas.app/companies/the-lonely-entrepreneur/jobs/digital-marketing-coordinator",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Marketing",
-  "luong": "52.000–65.000 USD/năm",
-  "tv": false,
-  "d": "2026-12-20",
-  "het": "2027-01-18"
- },
- {
   "t": "Buyer – Product Discovery & Development",
   "cty": "Snackathon Foods",
   "u": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development",
@@ -781,6 +739,20 @@
   "tv": false,
   "d": "2026-12-20",
   "het": "2026-12-31"
+ },
+ {
+  "t": "CPT-11837 Executive & Operations Virtual Assistant",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-20",
+  "het": "2027-02-18"
  },
  {
   "t": "GE Vernova Commercial Development Program - Vietnam - 2027",
@@ -1620,6 +1592,20 @@
   "t": "P-CPT-0024 Podcast VA - For Pooling Purposes",
   "cty": "20four7VA",
   "u": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0024-podcast-va-for-pooling-purposes",
+  "loai": "Contractor",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "",
+  "tv": false,
+  "d": "2026-12-01",
+  "het": "2027-01-30"
+ },
+ {
+  "t": "P-CPT-0021 Amazon Delivery Service Partner (DSP) For Pooling Purposes",
+  "cty": "20four7VA",
+  "u": "https://himalayas.app/companies/20four7va/jobs/p-cpt-0021-amazon-delivery-service-partner-dsp-for-pooling-purposes",
   "loai": "Contractor",
   "cap": [
    "Entry-level"
