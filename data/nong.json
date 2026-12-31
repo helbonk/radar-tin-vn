@@ -1,134 +1,78 @@
 {
- "capnhat": "2026-12-31 02:12",
+ "capnhat": "2026-12-31 12:33",
  "tin": [
   {
-   "tieu_de": "Bà Mai Kiều Liên nộp đơn từ nhiệm chức Tổng giám đốc, Thành viên HĐQT Vinamilk",
-   "diem": 32,
-   "c": "kd",
+   "tieu_de": "Nga và Trung Quốc chỉ trích Mỹ tại cuộc họp khẩn của LHQ",
+   "diem": 24,
+   "c": "tg",
    "nguon": [
+    "baoquocte.vn",
     "cafef.vn",
     "dantri.com.vn",
     "thanhnien.vn",
-    "tuoitre.vn",
     "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Mai Kiều Liên",
-    "Vinamilk",
-    "HĐQT",
-    "Nguyễn Mai Chi",
-    "Amazon",
-    "Trường Thọ"
+    "Hội đồng Bảo an",
+    "Mỹ",
+    "Liên Hợp Quốc",
+    "Cuba",
+    "Nga",
+    "Trung Quốc"
    ],
    "k": [
-    "Doanh nghiệp & thương vụ",
-    "Khoa học công nghệ & chuyển đổi số"
+    "Ngoại giao & thượng đỉnh",
+    "Xung đột & an ninh"
    ],
    "bai": [
     {
-     "t": "Bà Mai Kiều Liên nộp đơn từ nhiệm chức Tổng giám đốc, Thành viên HĐQT Vinamilk",
-     "u": "https://tuoitre.vn/ba-mai-kieu-lien-nop-don-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-100261229220845382.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-29 22:14",
-     "c": "kd",
-     "m": "Bà Mai Kiều Liên vừa có đơn từ nhiệm tư cách thành viên HĐQT và chức danh Tổng giám đốc Vinamilk."
+     "t": "Nga và Trung Quốc chỉ trích Mỹ tại cuộc họp khẩn của LHQ",
+     "u": "https://vietnamnet.vn/nga-va-trung-quoc-chi-trich-my-tai-cuoc-hop-khan-cua-lhq-2589779.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-30 06:18",
+     "c": "tg",
+     "m": "Nga và Trung Quốc đề nghị Mỹ chấm dứt ngay các hoạt động quân sự tại Cuba tại phiên họp khẩn cấp của Hội đồng Bảo an Liên hợp Quốc (LHQ)."
     },
     {
-     "t": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
-     "u": "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
+     "t": "Nga - Trung chỉ trích Mỹ không kích Cuba trong cuộc họp của Hội đồng Bảo an",
+     "u": "https://dantri.com.vn/the-gioi/nga-trung-chi-trich-my-khong-kich-cuba-trong-cuoc-hop-cua-hoi-dong-bao-an-20261230061331854.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-30 06:26",
+     "c": "tg",
+     "m": "(Dân trí) - Hội đồng Bảo an Liên hợp quốc ngày 29/12 đã tổ chức một phiên họp khẩn cấp về Cuba sau các cuộc không kích của Mỹ nhằm vào quốc đảo này."
+    },
+    {
+     "t": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
+     "u": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
      "s": "vnexpress.net",
-     "d": "2026-12-29 22:26",
-     "c": "kd",
-     "m": "Từ một kỹ sư sản xuất tại nhà máy sữa Trường Thọ, bà Mai Kiều Liên trở thành người điều hành Vinamilk suốt hơn 34 năm, trước khi xin từ nhiệm từ tháng 1/2027."
+     "d": "2026-12-30 06:49",
+     "c": "tg",
+     "m": "Moskva chỉ trích Washington coi khu vực Mỹ Latin như \"sân sau của mình\", Trung Quốc cho rằng \"mọi nỗ lực nhằm thay thế công lý bằng sức mạnh thô bạo\" đều bị cộng đồng quốc tế phản đối."
     },
     {
-     "t": "Bà Mai Kiều Liên sẽ từ nhiệm chức Tổng giám đốc, thành viên HĐQT Vinamilk",
-     "u": "https://dantri.com.vn/kinh-doanh/ba-mai-kieu-lien-se-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-20261229223407823.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-29 22:41",
-     "c": "kd",
-     "m": "(Dân trí) - Vinamilk (VNM) vừa công bố tài liệu họp cổ đông bất thường tháng 1/2027, trong đó có đơn từ nhiệm của bà Mai Kiều Liên khỏi chức Tổng giám đốc, thành viên HĐQT công ty."
-    },
-    {
-     "t": "Bà Mai Kiều Liên từ nhiệm",
-     "u": "https://cafef.vn/ba-mai-kieu-lien-tu-nhiem-188261229225015453.chn",
+     "t": "Hội đồng Bảo an LHQ họp khẩn: Nga - Trung Quốc lên án Mỹ tấn công Cuba",
+     "u": "https://cafef.vn/hoi-dong-bao-an-lhq-hop-khan-nga-trung-quoc-len-an-my-tan-cong-cuba-188261230070457545.chn",
      "s": "cafef.vn",
-     "d": "2026-12-29 22:52",
+     "d": "2026-12-30 07:04",
      "c": "kd",
-     "m": "Trước đó, ngày 28/12/2026, bà Mai Kiều Liên có đơn từ nhiệm tư cách thành viên HĐQT và chức danh Tổng Giám đốc Vinamilk với thời điểm đề nghị được từ nhiệm đối với cả hai vị trí là ngày 21/01/2027."
+     "m": "Hội đồng Bảo an Liên hợp quốc họp khẩn về vụ tấn công của Mỹ nhằm vào Cuba sáng sớm 28/12."
     },
     {
-     "t": "Bà Mai Kiều Liên rời ghế CEO và Thành viên HĐQT Vinamilk sau hơn 34 năm điều hành",
-     "u": "https://cafef.vn/ba-mai-kieu-lien-roi-ghe-ceo-va-thanh-vien-hdqt-vinamilk-sau-hon-34-nam-dieu-hanh-188261229225326866.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-29 22:53",
-     "c": "kd",
-     "m": "Theo tài liệu ĐHĐCĐ bất thường vừa công bố, bà Mai Kiều Liên đã nộp đơn từ nhiệm cả chức danh Tổng Giám đốc và Thành viên HĐQT Vinamilk theo lộ trình kế nhiệm, hiệu lực từ ngày 21/1/2027."
-    },
-    {
-     "t": "Bà Mai Kiều Liên từ nhiệm Tổng giám đốc Vinamilk",
-     "u": "https://vietnamnet.vn/ba-mai-kieu-lien-tu-nhiem-tong-giam-doc-vinamilk-2589228.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-29 22:54",
-     "c": "kd",
-     "m": "Bà Mai Kiều Liên xin từ nhiệm vị trí thành viên HĐQT và Tổng giám đốc Vinamilk kể từ ngày 21/1/2027. Lý do được đưa ra là theo lộ trình kế nhiệm của công ty và kế hoạch cá nhân."
-    },
-    {
-     "t": "Con gái sinh năm 1985 của bà Mai Kiều Liên được đề cử vào HĐQT Vinamilk: Người đứng sau chiến dịch thay đổi bộ nhận diện thương hiệu Vinamilk năm 2023",
-     "u": "https://cafef.vn/con-gai-sinh-nam-1985-cua-ba-mai-kieu-lien-duoc-de-cu-vao-hdqt-vinamilk-nguoi-dung-sau-chien-dich-thay-doi-bo-nhan-dien-thuong-hieu-vinamilk-nam-2023-18826122923225345.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-29 23:23",
-     "c": "kd",
-     "m": "Bà Nguyễn Mai Chi từng có nhiều năm làm việc tại các tập đoàn lớn ở Mỹ trước khi trở về Việt Nam, phụ trách mảng kinh doanh có quy mô doanh thu khoảng 1,8 tỷ USD của Vinamilk."
-    },
-    {
-     "t": "Lộ diện ứng viên thay thế bà Mai Kiều Liên trong HĐQT Vinamilk",
-     "u": "https://cafef.vn/lo-dien-ung-vien-thay-the-ba-mai-kieu-lien-trong-hdqt-vinamilk-188261230000211438.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 00:10",
-     "c": "kd",
-     "m": "Nữ ứng viên sinh năm 1985, từng làm quản lý cấp cao tại Amazon và hiện phụ trách mảng kinh doanh quy mô 1,8 tỷ USD của Vinamilk."
-    },
-    {
-     "t": "Bà Mai Kiều Liên từ nhiệm Tổng giám đốc, Vinamilk họp cổ đông bất thường",
-     "u": "https://thanhnien.vn/ba-mai-kieu-lien-tu-nhiem-tong-giam-doc-vinamilk-hop-co-dong-bat-thuong-185261230071129464.htm",
+     "t": "Cuba, Nga, Trung Quốc nói gì tại Liên Hiệp Quốc về vụ Mỹ tấn công Cuba?",
+     "u": "https://thanhnien.vn/cuba-nga-trung-quoc-noi-gi-tai-lien-hiep-quoc-ve-vu-my-tan-cong-cuba-185261230072224777.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-30 07:25",
-     "c": "kd",
-     "m": "Vinamilk dự kiến tổ chức Đại hội đồng cổ đông bất thường để kiện toàn nhân sự sau khi bà Mai Kiều Liên có đơn từ nhiệm Tổng giám đốc."
+     "d": "2026-12-30 07:41",
+     "c": "tg",
+     "m": "Tại cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hiệp Quốc ở New York hôm 29.12, Cuba, Nga, Trung Quốc cũng như Mỹ đã lên tiếng về vụ Mỹ tấn công Cuba hôm 28.12."
     },
     {
-     "t": "Chân dung sếp nữ 8X được đề cử vào HĐQT Vinamilk thay bà Mai Kiều Liên",
-     "u": "https://vietnamnet.vn/chan-dung-nu-tuong-8x-sap-vao-hdqt-vinamilk-thay-ba-mai-kieu-lien-2589792.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 09:47",
+     "t": "HĐBA họp khẩn về vụ Mỹ tấn công Cuba Washington bảo vệ hành động loạt nước khẳng định phạm luật",
+     "u": "https://baoquocte.vn/hdba-hop-khan-ve-vu-my-tan-cong-cuba-washington-bao-ve-hanh-dong-loat-nuoc-khang-dinh-pham-luat-486881.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-30 07:56",
      "c": "kd",
-     "m": "Từng có thời gian làm việc trong nhóm chiến lược S-Team của tỷ phú Jeff Bezos tại Amazon, bà Nguyễn Mai Chi, con gái bà Mai Kiều Liên, được đề cử bầu bổ sung vào HĐQT Vinamilk."
-    },
-    {
-     "t": "Bà Mai Kiều Liên rời 'ghế nóng': Từ kỹ sư đến 'nữ tướng’ ngành sữa",
-     "u": "https://vietnamnet.vn/ba-mai-kieu-lien-roi-ghe-nong-tu-ky-su-den-nu-tuong-nganh-sua-2589785.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 09:56",
-     "c": "kd",
-     "m": "Bà Mai Kiều Liên xin từ nhiệm vị trí thành viên HĐQT và Tổng giám đốc Vinamilk kể từ ngày 21/1/2027, sau hơn 34 năm điều hành."
-    },
-    {
-     "t": "Hé lộ hồ sơ ứng viên vào HĐQT Vinamilk sau khi bà Mai Kiều Liên từ nhiệm",
-     "u": "https://dantri.com.vn/kinh-doanh/he-lo-ho-so-ung-vien-vao-hdqt-vinamilk-sau-khi-ba-mai-kieu-lien-tu-nhiem-20261229224913690.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 10:25",
-     "c": "kd",
-     "m": "(Dân trí) - Sau đơn từ nhiệm của bà Mai Kiều Liên, Vinamilk giới thiệu thế hệ kế nhiệm vào HĐQT. Bà Nguyễn Mai Chi được biết là thế hệ F2 công ty, có kinh nghiệm về đổi mới sáng tạo."
-    },
-    {
-     "t": "Ai sẽ thay bà Mai Kiều Liên tại Vinamilk?",
-     "u": "https://dantri.com.vn/dt360/ai-se-thay-ba-mai-kieu-lien-tai-vinamilk-20261230164508744.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 18:20",
-     "c": "kd",
-     "m": "(Dân trí) - Bà Mai Kiều Liên xin từ nhiệm chức Tổng Giám đốc Vinamilk và thành viên Hội đồng quản trị. Vậy ai sẽ là người tiếp nối? Một cái tên đáng chú ý đã xuất hiện, đó là bà Nguyễn Mai Chi."
+     "m": "Rạng sáng 30 12 giờ Việt Nam Hội đồng Bảo an Liên hợp quốc HĐBA LHQ đã tiến hành họp khẩn về vụ Mỹ không kích các mục tiêu quân sự tại Cuba trong bối cảnh nhiều nước lên án hành động sử dụng vũ lực và kêu gọi Washington kiềm chế"
     }
    ]
   },
@@ -195,230 +139,249 @@
    ]
   },
   {
-   "tieu_de": "Tổng thống Putin điện đàm Chủ tịch Cuba, khẳng định tình đoàn kết vững chắc",
-   "diem": 20,
-   "c": "tg",
+   "tieu_de": "Cá nhân, hộ kinh doanh nào sẽ được giảm 30% thuế thu nhập cá nhân năm 2026?",
+   "diem": 19,
+   "c": "vl",
    "nguon": [
     "cafef.vn",
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
+    "thanhnien.vn",
+    "tienphong.vn",
+    "vietnamnet.vn"
    ],
    "e": [
-    "Putin",
-    "Cuba",
-    "Nga",
-    "Miguel Diaz-Canel",
-    "Mỹ",
-    "Miguel Díaz-Canel"
+    "NQ-CP"
    ],
    "k": [
-    "Hội nhập & đối ngoại"
+    "Doanh nghiệp & thương vụ",
+    "Hộ kinh doanh & lập nghiệp",
+    "Việc nông nghiệp & thủy sản"
    ],
    "bai": [
     {
-     "t": "Tổng thống Putin điện đàm Chủ tịch Cuba, khẳng định tình đoàn kết vững chắc",
-     "u": "https://tuoitre.vn/tong-thong-putin-dien-dam-chu-tich-cuba-khang-dinh-tinh-doan-ket-vung-chac-100261229230252685.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-29 23:33",
-     "c": "tg",
-     "m": "Tổng thống Nga Vladimir Putin đã có cuộc điện đàm với Chủ tịch Miguel Diaz-Canel ngày 29-12."
-    },
-    {
-     "t": "Tổng thống Nga điện đàm với Chủ tịch Cuba",
-     "u": "https://vnexpress.net/tong-thong-nga-dien-dam-voi-chu-tich-cuba-5161605.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-30 00:13",
-     "c": "tg",
-     "m": "Nga thông báo Tổng thống Putin đã điện đàm với Chủ tịch Cuba Miguel Diaz-Canel, bày tỏ sự đoàn kết với nước này sau cuộc tập kích của Mỹ."
-    },
-    {
-     "t": "Tổng thống Nga điện đàm với Chủ tịch Cuba",
-     "u": "https://dantri.com.vn/the-gioi/tong-thong-nga-dien-dam-voi-chu-tich-cuba-20261230053417108.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 05:49",
-     "c": "tg",
-     "m": "(Dân trí) - Tổng thống Nga Vladimir Putin đã có cuộc điện đàm với Chủ tịch Cuba Miguel Díaz-Canel để bày tỏ sự đoàn kết cùng nước này sau cuộc tập kích của Mỹ."
-    },
-    {
-     "t": "Tổng thống Nga Putin điện đàm với Chủ tịch Cuba",
-     "u": "https://vietnamnet.vn/tong-thong-nga-putin-dien-dam-voi-chu-tich-cuba-2589778.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 06:35",
-     "c": "tg",
-     "m": "Tổng thống Nga Putin đã điện đàm với Chủ tịch Miguel Diaz-Canel nhằm bày tỏ sự đoàn kết với người dân Cuba sau cuộc tập kích của Mỹ."
-    },
-    {
-     "t": "Tổng thống Putin điện đàm với Chủ tịch Cuba, khẳng định tình đoàn kết",
-     "u": "https://cafef.vn/tong-thong-putin-dien-dam-voi-chu-tich-cuba-khang-dinh-tinh-doan-ket-188261230072438186.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 08:35",
+     "t": "Cá nhân, hộ kinh doanh nào sẽ được giảm 30% thuế thu nhập cá nhân năm 2026?",
+     "u": "https://thanhnien.vn/ca-nhan-ho-kinh-doanh-nao-se-duoc-giam-30-thue-thu-nhap-ca-nhan-nam-2026-185261230093532992.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-30 10:06",
      "c": "kd",
-     "m": "Trong cuộc điện đàm với Chủ tịch Miguel Diaz-Canel hôm 29/12, Tổng thống Nga Vladimir Putin đã bày tỏ tình đoàn kết với Chính phủ và nhân dân Cuba."
+     "m": "Theo quy định, một số cá nhân, hộ kinh doanh sẽ được giảm thuế thu nhập cá nhân trong năm 2026 và 2027."
+    },
+    {
+     "t": "Cơ quan Thuế gửi thông báo quan trọng đến cá nhân, hộ kinh doanh",
+     "u": "https://cafef.vn/co-quan-thue-gui-thong-bao-quan-trong-den-ca-nhan-ho-kinh-doanh-188261230134106698.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-30 14:40",
+     "c": "vl",
+     "m": "Trong 3 tháng đầu năm 2027, hộ kinh doanh, cá nhân kinh doanh cần lưu ý nhiều thời hạn liên quan đến việc kê khai thuế theo tháng, thông báo doanh thu năm 2026 và quyết toán thuế thu nhập cá nhân."
+    },
+    {
+     "t": "Quyết toán thuế thu nhập cá nhân năm 2026: 3 mốc thời gian cần lưu ý",
+     "u": "https://vietnamnet.vn/quyet-toan-thue-thu-nhap-ca-nhan-2026-3-moc-thoi-gian-can-luu-y-2590022.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 05:45",
+     "c": "kd",
+     "m": "Người nộp thuế cần lưu ý thời hạn đăng ký người phụ thuộc, nộp hồ sơ quyết toán và những thay đổi về giảm trừ khi quyết toán thuế thu nhập cá nhân năm 2026."
+    },
+    {
+     "t": "Cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu được gỡ tạm hoãn xuất cảnh",
+     "u": "https://tienphong.vn/ca-nhan-ho-kinh-doanh-no-thue-duoi-50-trieu-duoc-go-tam-hoan-xuat-canh-post1907755.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-31 08:02",
+     "c": "vl",
+     "m": "Theo Nghị quyết 51/2026/NQ-CP, đến hết ngày 30/6/2028, một số trường hợp đã bị thông báo không hoạt động tại địa chỉ đăng ký được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh, nếu cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu đồng và dưới 500 triệu đồng với doanh nghiệp, hợp tác xã, liên hiệp hợp t"
+    },
+    {
+     "t": "Cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu được gỡ tạm hoãn xuất cảnh",
+     "u": "https://cafef.vn/ca-nhan-ho-kinh-doanh-no-thue-duoi-50-trieu-duoc-go-tam-hoan-xuat-canh-188261231085909105.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 09:02",
+     "c": "vl",
+     "m": "Theo Nghị quyết 51/2026/NQ-CP, đến hết ngày 30/6/2028, một số trường hợp đã bị thông báo không hoạt động tại địa chỉ đăng ký được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh, nếu cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu đồng và dưới 500 triệu đồng với doanh nghiệp, hợp tác xã, liên hiệp hợp t"
     }
    ]
   },
   {
-   "tieu_de": "Hội đồng Bảo an họp khẩn về tình hình Cuba: Nga, Trung chỉ trích gay gắt; Mỹ giải thích",
-   "diem": 20,
-   "c": "tg",
+   "tieu_de": "Thuế VAT tăng lại mức 10%, có lo giá cả?",
+   "diem": 17,
+   "c": "kd",
    "nguon": [
     "cafef.vn",
     "dantri.com.vn",
     "tuoitre.vn",
-    "vietnamnet.vn",
-    "vnexpress.net"
+    "vietnamnet.vn"
    ],
    "e": [
-    "Hội đồng Bảo an",
-    "Liên Hợp Quốc",
-    "Cuba",
-    "Nga",
+    "VAT"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Thuế VAT tăng lại mức 10%, có lo giá cả?",
+     "u": "https://vietnamnet.vn/thue-vat-tang-lai-muc-10-tu-nam-2027-noi-lo-gia-ca-2589566.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-30 05:35",
+     "c": "kd",
+     "m": "Thách thức không chỉ nằm ở mức tăng 2% thuế VAT, mà là nguy cơ sức mua suy yếu do cộng hưởng từ giá cả hàng hóa, chi phí đầu vào, lãi vay và áp lực thu nhập."
+    },
+    {
+     "t": "Áp dụng lại thuế VAT 10%: Doanh nghiệp, người dân chịu tác động ra sao?",
+     "u": "https://cafef.vn/ap-dung-lai-thue-vat-10-doanh-nghiep-nguoi-dan-chiu-tac-dong-ra-sao-188261230212029741.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-30 21:20",
+     "c": "kd",
+     "m": "Từ ngày 1/1/2027, một số hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ quay lại mức 10%. Nhiều doanh nghiệp phát thông báo sắp điều chỉnh thuế, đồng thời đề nghị khách hàng rà soát đơn hàng, hợp đồng và kế hoạch chi phí."
+    },
+    {
+     "t": "Hãng thời trang, dịch vụ gọi xe, vé máy bay… thông báo thuế VAT trở lại 10% từ 1-1-2027",
+     "u": "https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-30 22:54",
+     "c": "kd",
+     "m": "Sau gần 5 năm áp dụng thuế VAT ở mức 8% nhằm kích thích tiêu dùng, từ ngày 1-1-2027, thuế VAT trở lại 10%."
+    },
+    {
+     "t": "Thuế VAT trở lại 10% từ 1/1/2027: Đi ăn, mua sắm sẽ tốn tiền hơn?",
+     "u": "https://dantri.com.vn/kinh-doanh/thue-vat-tro-lai-10-tu-112027-di-an-mua-sam-se-ton-tien-hon-20261231100143931.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 10:48",
+     "c": "kd",
+     "m": "(Dân trí) - Từ ngày 1/1/2027, chính sách giảm 2% thuế VAT hết hiệu lực, khiến nhiều hàng hóa, dịch vụ đang áp dụng mức thuế 8% trở lại mức 10%."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
+   "diem": 16,
+   "c": "tg",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "Israel",
+    "Iran",
+    "Trump",
     "Mỹ",
-    "Trung Quốc"
+    "Cuba"
    ],
    "k": [
-    "Ngoại giao & thượng đỉnh",
     "Xung đột & an ninh"
    ],
    "bai": [
     {
-     "t": "Hội đồng Bảo an họp khẩn về tình hình Cuba: Nga, Trung chỉ trích gay gắt; Mỹ giải thích",
-     "u": "https://tuoitre.vn/hoi-dong-bao-an-hop-khan-ve-tinh-hinh-cuba-nga-trung-chi-trich-gay-gat-my-giai-thich-100261229234612991.htm",
+     "t": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
+     "u": "https://tuoitre.vn/truyen-thong-israel-tong-thong-trump-can-nhac-tan-cong-iran-tro-lai-100261230095746516.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-30 00:04",
+     "d": "2026-12-30 10:39",
      "c": "tg",
-     "m": "Ngày 29-12, Hội đồng Bảo an Liên hợp quốc đã tổ chức cuộc họp khẩn cấp để thảo luận về tình hình Cuba, một ngày sau khi Mỹ tiến hành các cuộc không kích nhằm vào đảo quốc này."
+     "m": "Tổng thống Trump được cho là đang cân nhắc nối lại chiến dịch quân sự quy mô lớn nhằm vào Iran \"trong vài tuần tới\"."
     },
     {
-     "t": "Nga và Trung Quốc chỉ trích Mỹ tại cuộc họp khẩn của LHQ",
-     "u": "https://vietnamnet.vn/nga-va-trung-quoc-chi-trich-my-tai-cuoc-hop-khan-cua-lhq-2589779.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 06:18",
-     "c": "tg",
-     "m": "Nga và Trung Quốc đề nghị Mỹ chấm dứt ngay các hoạt động quân sự tại Cuba tại phiên họp khẩn cấp của Hội đồng Bảo an Liên hợp Quốc (LHQ)."
-    },
-    {
-     "t": "Nga - Trung chỉ trích Mỹ không kích Cuba trong cuộc họp của Hội đồng Bảo an",
-     "u": "https://dantri.com.vn/the-gioi/nga-trung-chi-trich-my-khong-kich-cuba-trong-cuoc-hop-cua-hoi-dong-bao-an-20261230061331854.htm",
+     "t": "\"Bàn cờ\" Trung Đông sẽ ra sao sau năm 2026?",
+     "u": "https://dantri.com.vn/the-gioi/ban-co-trung-dong-se-ra-sao-sau-nam-2026-20261231094852416.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-30 06:26",
+     "d": "2026-12-31 10:01",
      "c": "tg",
-     "m": "(Dân trí) - Hội đồng Bảo an Liên hợp quốc ngày 29/12 đã tổ chức một phiên họp khẩn cấp về Cuba sau các cuộc không kích của Mỹ nhằm vào quốc đảo này."
+     "m": "(Dân trí) - Năm 2026 đánh dấu bước ngoặt ở Trung Đông khi xung đột giữa Mỹ - Israel với Iran làm đảo lộn cán cân quyền lực, khiến các liên minh phải điều chỉnh và biến năng lượng thành mặt trận cạnh tranh."
     },
     {
-     "t": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
-     "u": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-30 06:49",
+     "t": "Mỹ cân nhắc không kích Iran trở lại, Israel báo động cao",
+     "u": "https://vietnamnet.vn/my-can-nhac-khong-kich-iran-tro-lai-israel-bao-dong-cao-2590180.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 10:02",
      "c": "tg",
-     "m": "Moskva chỉ trích Washington coi khu vực Mỹ Latin như \"sân sau của mình\", Trung Quốc cho rằng \"mọi nỗ lực nhằm thay thế công lý bằng sức mạnh thô bạo\" đều bị cộng đồng quốc tế phản đối."
+     "m": "Theo nhiều hãng tin Mỹ, Tổng thống Donald Trump đang nghiêm túc cân nhắc việc phát động một chiến dịch không kích quy mô lớn mới nhằm vào Iran, chỉ vài ngày sau khi ra lệnh tấn công Cuba."
     },
     {
-     "t": "Hội đồng Bảo an LHQ họp khẩn: Nga - Trung Quốc lên án Mỹ tấn công Cuba",
-     "u": "https://cafef.vn/hoi-dong-bao-an-lhq-hop-khan-nga-trung-quoc-len-an-my-tan-cong-cuba-188261230070457545.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 07:04",
-     "c": "kd",
-     "m": "Hội đồng Bảo an Liên hợp quốc họp khẩn về vụ tấn công của Mỹ nhằm vào Cuba sáng sớm 28/12."
+     "t": "Rộ tin ông Trump cân nhắc tấn công Iran, Israel cảnh giác cao độ",
+     "u": "https://thanhnien.vn/ro-tin-ong-trump-can-nhac-tan-cong-iran-israel-canh-giac-cao-do-185261231120214707.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-31 12:07",
+     "c": "tg",
+     "m": "Truyền thông Mỹ loan tin Tổng thống Donald Trump đã bàn bạc với đội ngũ an ninh về một động thái quân sự tiềm tàng tại Iran trong khi các cơ quan an ninh Israel được đặt trong tình trạng cảnh giác cao."
     }
    ]
   },
   {
-   "tieu_de": "Nhật Bản chọn từ lóng chỉ người mất việc vì AI làm từ của năm 2026",
-   "diem": 15,
-   "c": "kd",
+   "tieu_de": "Nhà bị bão cuốn ra sân bay",
+   "diem": 16,
+   "c": "tg",
    "nguon": [
     "cafef.vn",
+    "dantri.com.vn",
     "tuoitre.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Nhật Bản",
-    "AI",
-    "T2",
-    "Tokyo",
-    "Phạm Nhật Vượng",
-    "Triều Tiên"
+    "Massachusetts",
+    "Mỹ",
+    "Boston Logan",
+    "Logan"
    ],
-   "k": [
-    "Doanh nghiệp & thương vụ",
-    "Khoa học công nghệ & chuyển đổi số",
-    "Mất việc & cắt giảm",
-    "Việc CNTT, AI & bán dẫn"
-   ],
+   "k": [],
    "bai": [
     {
-     "t": "Nhật Bản chọn từ lóng chỉ người mất việc vì AI làm từ của năm 2026",
-     "u": "https://cafef.vn/nhat-ban-chon-tu-long-chi-nguoi-mat-viec-vi-ai-lam-tu-cua-nam-2026-188261228191434433.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-29 20:04",
-     "c": "vl",
-     "m": "“Gyurareru” trở thành từ của năm 2026 tại Nhật Bản, phản ánh nỗi lo ngày càng lớn về việc trí tuệ nhân tạo có thể khiến con người mất việc và trở nên lỗi thời."
-    },
-    {
-     "t": "Dừng xây dựng nhà ga T2 của sân bay quốc tế 180.000 m2 khi chỉ hoàn thành 5,44%, sau 4 năm nhà thầu Nhật Bản nhận hợp đồng 20.000 tỷ",
-     "u": "https://cafef.vn/dung-xay-dung-nha-ga-t2-cua-san-bay-quoc-te-180000-m2-khi-chi-hoan-thanh-544-sau-4-nam-nha-thau-nhat-ban-nhan-hop-dong-20000-ty-188261230100118694.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 10:01",
-     "c": "kd",
-     "m": "Từng được kỳ vọng đưa vào khai thác cuối năm 2023, nhà ga hành khách T2 của sân bay quốc tế này đã phải dừng thi công do khủng hoảng kinh tế và nguồn vốn vay từ Nhật Bản bị đình chỉ."
-    },
-    {
-     "t": "Nữ nghị viên Nhật Bản gây khuynh đảo mạng xã hội",
-     "u": "https://vnexpress.net/nu-nghi-vien-nhat-ban-gay-khuynh-dao-mang-xa-hoi-5161773.html",
+     "t": "Nhà bị bão cuốn ra sân bay",
+     "u": "https://vnexpress.net/nha-bi-bao-cuon-ra-san-bay-5161710.html",
      "s": "vnexpress.net",
-     "d": "2026-12-30 12:10",
+     "d": "2026-12-30 10:50",
      "c": "tg",
-     "m": "Kana Shindo, nghị viên Hội đồng quận Minato ở Tokyo, gây xôn xao khi tung ra bộ ảnh chụp nội y với tư cách là một chính trị gia."
+     "m": "Một ngôi nhà bị mắc kẹt gần đường băng tại sân bay Logan ở Massachusetts sau khi trôi theo dòng nước dâng cao trong trận bão lớn tuần này."
     },
     {
-     "t": "Vinmec của tỷ phú Phạm Nhật Vượng sắp mở phòng khám tại Nhật Bản, đã thực hiện một thương vụ ‘bí ẩn’",
-     "u": "https://cafef.vn/vinmec-cua-ty-phu-pham-nhat-vuong-sap-mo-phong-kham-tai-nhat-ban-da-thuc-hien-mot-thuong-vu-bi-an-18826123020540619.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 20:54",
-     "c": "kd",
-     "m": "Vinmec vừa công bố kế hoạch phát triển phòng khám tại Nhật Bản thông qua thỏa thuận chuyển nhượng phần vốn góp, hướng tới phục vụ hơn 680.000 người Việt đang sinh sống tại quốc gia này."
+     "t": "Nhà nổi bị bão cuốn đến gần sân bay ở Mỹ",
+     "u": "https://dantri.com.vn/the-gioi/nha-noi-bi-bao-cuon-den-gan-san-bay-o-my-20261230112842214.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-30 11:41",
+     "c": "tg",
+     "m": "(Dân trí) - Một nhà nổi đã đứt neo tại bang Massachusetts, Mỹ trong cơn bão dữ dội hồi đầu tuần và trôi dạt gần 1km rồi mắc cạn tại sân bay quốc tế Boston Logan."
     },
     {
-     "t": "Lãnh đạo Triều Tiên gọi Nhật Bản là mối đe dọa an ninh lớn nhất khu vực",
-     "u": "https://tuoitre.vn/lanh-dao-trieu-tien-goi-nhat-ban-la-moi-de-doa-an-ninh-lon-nhat-khu-vuc-100261230212757269.htm",
+     "t": "Hy hữu: Bão cuốn căn nhà nổi 2 tầng đến tận đường băng sân bay quốc tế Mỹ, cách xa 1,3km",
+     "u": "https://tuoitre.vn/hy-huu-bao-cuon-can-nha-noi-2-tang-den-tan-duong-bang-san-bay-quoc-te-my-cach-xa-13km-10026123015194532.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-30 21:42",
+     "d": "2026-12-30 15:36",
      "c": "tg",
-     "m": "Ông Kim Jong Un cho biết Triều Tiên đã triển khai thêm lực lượng để đáp trả các động thái gần đây của Nhật Bản."
+     "m": "Gió bão giật đứt dây neo, cuốn căn nhà nổi hai tầng cùng cầu tàu và một chiếc thuyền trôi dạt hơn 1km, trước khi mắc kẹt trên bãi đá sát đường băng một sân bay quốc tế ở Mỹ."
+    },
+    {
+     "t": "Bão cuốn nhà 2 tầng trôi dạt đến sát đường băng sân bay quốc tế ở Mỹ",
+     "u": "https://cafef.vn/bao-cuon-nha-2-tang-troi-dat-den-sat-duong-bang-san-bay-quoc-te-o-my-188261231070627711.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 08:45",
+     "c": "kd",
+     "m": "Một căn nhà nổi bất ngờ bị gió bão cuốn đứt khỏi cầu cảng, trôi qua vịnh Boston rồi mắc lại tại khu vực gần đường băng sân bay quốc tế Logan, bang Massachusetts, Mỹ. Sự việc khiến nhiều người chú ý bởi vị trí đặc biệt của chiếc thuyền giữa lúc sân bay vẫn đang khai thác các chuyến bay."
     }
    ]
   },
   {
-   "tieu_de": "Đoàn Trưởng cơ quan đại diện Việt Nam ở nước ngoài làm việc với Bộ Khoa học và Công nghệ",
-   "diem": 15,
-   "c": "kd",
+   "tieu_de": "Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm làm việc với Thứ trưởng Bộ Ngoại giao Triều Tiên",
+   "diem": 14,
+   "c": "ct",
    "nguon": [
     "baoquocte.vn",
-    "thanhnien.vn",
+    "tuoitre.vn",
     "vietnamnet.vn"
    ],
    "e": [
     "Bộ Ngoại giao",
     "Tô Lâm",
-    "Hà Nội",
-    "Bộ Khoa học và Công nghệ",
-    "Vũ Hải Quân",
-    "Lê Anh Tuấn"
+    "Triều Tiên",
+    "Doãn Khánh Tâm",
+    "Pak Sang Gil Thứ"
    ],
    "k": [
     "Đại hội & nhân sự cấp cao"
    ],
    "bai": [
     {
-     "t": "Đoàn Trưởng cơ quan đại diện Việt Nam ở nước ngoài làm việc với Bộ Khoa học và Công nghệ",
-     "u": "https://baoquocte.vn/doan-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-lam-viec-voi-bo-khoa-hoc-va-cong-nghe-486953.html",
+     "t": "Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm làm việc với Thứ trưởng Bộ Ngoại giao Triều Tiên",
+     "u": "https://baoquocte.vn/dai-su-viet-nam-tai-trieu-tien-doan-khanh-tam-lam-viec-voi-thu-truong-bo-ngoai-giao-trieu-tien-487093.html",
      "s": "baoquocte.vn",
-     "d": "2026-12-29 21:28",
+     "d": "2026-12-30 10:19",
      "c": "kd",
-     "m": "Ngày 29 12 tại trụ sở Bộ Khoa học và Công nghệ Ủy viên Trung ương Đảng Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân và Thứ trưởng Bộ Ngoại giao Lê Anh Tuấn đồng chủ trì buổi làm việc với đoàn Trưởng cơ quan đại diện Việt Nam ở nước ngoài"
+     "m": "Ngày 29 12 tại trụ sở Bộ Ngoại giao Triều Tiên Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm đã có cuộc làm việc với đồng chí Pak Sang Gil Thứ trưởng Bộ Ngoại giao Triều Tiên"
     },
     {
      "t": "5 Thứ trưởng Bộ Ngoại giao làm Đại sứ, Trưởng cơ quan đại diện Việt Nam",
@@ -429,28 +392,12 @@
      "m": "Chiều 30/12, tại Văn phòng Chủ tịch nước, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì lễ trao quyết định bổ nhiệm các Đại sứ, Trưởng cơ quan đại diện Việt Nam ở nước ngoài."
     },
     {
-     "t": "5 Thứ trưởng Bộ Ngoại giao làm đại sứ, trưởng cơ quan đại diện Việt Nam ở nước ngoài",
-     "u": "https://thanhnien.vn/5-thu-truong-bo-ngoai-giao-lam-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-185261230200104012.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-30 21:03",
+     "t": "5 Thứ trưởng Bộ Ngoại giao được bổ nhiệm làm Đại sứ, Trưởng cơ quan đại diện",
+     "u": "https://tuoitre.vn/5-thu-truong-bo-ngoai-giao-duoc-bo-nhiem-lam-dai-su-truong-co-quan-dai-dien-100261230192714025.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-30 20:14",
      "c": "ct",
-     "m": "Chiều tối 30.12, Bộ Ngoại giao phối hợp Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm đại sứ, trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 - 2030."
-    },
-    {
-     "t": "Tổng Bí thư Chủ tịch nước Tô Lâm trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài",
-     "u": "https://baoquocte.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-quyet-dinh-bo-nhiem-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-487341.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-30 22:56",
-     "c": "kd",
-     "m": "Chiều 30 12 tại Hà Nội Bộ Ngoại giao phối hợp với Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030 Tổng Bí thư Chủ tịch nước Tô Lâm chủ trì buổi lễ"
-    },
-    {
-     "t": "Tổng Bí thư Chủ tịch nước Tô Lâm trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030",
-     "u": "https://baoquocte.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-quyet-dinh-bo-nhiem-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-nhiem-ky-2027-2030-487365.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-30 23:40",
-     "c": "kd",
-     "m": "Chiều tối 30 12 tại Hà Nội Bộ Ngoại giao phối hợp với Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030 Tổng Bí thư Chủ tịch nước Tô Lâm chủ trì buổi lễ"
+     "m": "Tại lễ trao quyết định, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh mỗi nhiệm kỳ Đại sứ là hữu hạn, song giá trị gây dựng cho đất nước phải vượt ra ngoài nhiệm kỳ."
     }
    ]
   },
@@ -543,192 +490,150 @@
    ]
   },
   {
-   "tieu_de": "10 sự kiện chứng khoán nổi bật năm 2026: Nâng hạng và những kỷ lục mới",
+   "tieu_de": "ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
    "diem": 13,
-   "c": "kd",
+   "c": "kh",
    "nguon": [
-    "cafef.vn",
-    "thanhnien.vn",
-    "tuoitre.vn"
+    "tuoitre.vn",
+    "vietnamplus.vn",
+    "vtcnews.vn"
    ],
    "e": [
-    "IPO",
-    "châu Á",
-    "Tuy",
-    "FTSE Russell",
-    "VN-Index"
+    "ISS",
+    "Canada",
+    "Anil Menon",
+    "NASA",
+    "Joshua Kutryk",
+    "Mỹ"
    ],
    "k": [
-    "Chứng khoán",
-    "Doanh nghiệp & thương vụ"
+    "Khí hậu & thiên nhiên",
+    "Vũ trụ & thiên văn"
    ],
    "bai": [
     {
-     "t": "10 sự kiện chứng khoán nổi bật năm 2026: Nâng hạng và những kỷ lục mới",
-     "u": "https://tuoitre.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-nang-hang-va-nhung-ki-luc-moi-100261229130339656.htm",
+     "t": "ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
+     "u": "https://www.vietnamplus.vn/iss-buoc-vao-giai-doan-cuoi-sua-chua-he-thong-lam-mat-post1157404.vnp",
+     "s": "vietnamplus.vn",
+     "d": "2026-12-30 05:46",
+     "c": "kh",
+     "m": "Phi hành gia Anil Menon của NASA và đồng nghiệp Joshua Kutryk thuộc Cơ quan Vũ trụ Canada đã ra bên ngoài ISS để hoàn tất việc sửa chữa hệ thống làm mát gặp sự cố trên trạm. Các phi hành gia tiếp tục sứ mệnh sửa máy bơm trên ISS Tàu vũ trụ Crew-12 rời ISS, bắt đầu hành trình trở về Trái Đất Phi hành"
+    },
+    {
+     "t": "ISS hoàn tất sửa chữa hệ thống làm mát sau 3 chuyến đi bộ ngoài không gian",
+     "u": "https://tuoitre.vn/iss-hoan-tat-sua-chua-he-thong-lam-mat-sau-3-chuyen-di-bo-ngoai-khong-gian-100261230071630824.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-29 14:50",
-     "c": "kd",
-     "m": "Chính thức được nâng hạng lên thị trường mới nổi thứ cấp, Việt Nam trở thành điểm sáng IPO tại Đông Nam Á. Tuy nhiên, thị trường chứng khoán năm 2026 cũng chứng kiến những diễn biến trái chiều khi khối ngoại bán ròng kỷ lục, thanh khoản sụt giảm dù số tài khoản mở mới cao chưa từng có."
+     "d": "2026-12-30 07:50",
+     "c": "kh",
+     "m": "Hai phi hành gia Mỹ và Canada vừa thực hiện chuyến đi bộ ngoài không gian thứ ba nhằm hoàn tất việc sửa chữa hệ thống làm mát gặp sự cố trên Trạm Vũ trụ quốc tế (ISS)."
     },
     {
-     "t": "Những sự kiện quốc tế nổi bật nhất năm 2026",
-     "u": "https://thanhnien.vn/nhung-su-kien-quoc-te-noi-bat-nhat-nam-2026-185261224184048015.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-30 06:00",
-     "c": "tg",
-     "m": "Năm 2026 sắp sửa trôi qua với hàng loạt sự kiện. Kính mời bạn đọc cùng Thanh Niên điểm lại những sự kiện quốc tế nổi bật trong 12 tháng qua."
-    },
-    {
-     "t": "10 sự kiện chứng khoán nổi bật năm 2026",
-     "u": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 10:03",
-     "c": "kd",
-     "m": "Năm 2026 ghi nhận nhiều dấu mốc đáng chú ý của thị trường chứng khoán Việt Nam, từ việc FTSE Russell chính thức nâng hạng thị trường lên nhóm “Thị trường mới nổi thứ cấp”, hoạt động IPO khởi sắc, VN-Index lập đỉnh lịch sử đến những bước chuyển trong tái cấu trúc sàn giao dịch, hoàn thiện hành lang p"
+     "t": "Khôi phục hệ thống làm mát trên ISS sau ba chuyến đi bộ ngoài không gian",
+     "u": "https://vtcnews.vn/khoi-phuc-he-thong-lam-mat-tren-iss-sau-ba-chuyen-di-bo-ngoai-khong-gian-ar1060826.html",
+     "s": "vtcnews.vn",
+     "d": "2026-12-31 07:41",
+     "c": "kh",
+     "m": "Sau ba chuyến đi bộ ngoài không gian, hai phi hành gia hoàn tất việc thay thế máy bơm, khôi phục cả hai vòng tuần hoàn làm mát trên Trạm Vũ trụ Quốc tế (ISS)."
     }
    ]
   },
   {
-   "tieu_de": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
+   "tieu_de": "SpaceX muốn phóng 605 vệ tinh, tạo phiên bản Starlink trên Mặt Trăng",
+   "diem": 13,
+   "c": "kh",
+   "nguon": [
+    "dantri.com.vn",
+    "vnexpress.net",
+    "vtcnews.vn"
+   ],
+   "e": [
+    "SpaceX",
+    "Mặt Trăng",
+    "Starlink",
+    "Mỹ",
+    "Trái Đất",
+    "Lunarlink"
+   ],
+   "k": [
+    "Khí hậu & thiên nhiên",
+    "Vũ trụ & thiên văn"
+   ],
+   "bai": [
+    {
+     "t": "SpaceX muốn phóng 605 vệ tinh, tạo phiên bản Starlink trên Mặt Trăng",
+     "u": "https://dantri.com.vn/the-gioi/spacex-muon-phong-605-ve-tinh-tao-phien-ban-starlink-tren-mat-trang-20261230075029733.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-30 07:54",
+     "c": "tg",
+     "m": "(Dân trí) - SpaceX cho biết công ty đang xin phép Mỹ triển khai 605 vệ tinh nhằm chuyển tiếp thông tin liên lạc đến và đi từ Mặt Trăng."
+    },
+    {
+     "t": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng",
+     "u": "https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-30 15:00",
+     "c": "kh",
+     "m": "Mạng lưới vệ tinh Lunarlink trên quỹ đạo Mặt Trăng sẽ hỗ trợ liên lạc với tàu vũ trụ và tăng cường an toàn cho hoạt động thám hiểm."
+    },
+    {
+     "t": "SpaceX muốn phóng 605 vệ tinh kết nối Trái Đất - Mặt Trăng",
+     "u": "https://vtcnews.vn/spacex-muon-phong-605-ve-tinh-ket-noi-trai-dat-mat-trang-ar1060910.html",
+     "s": "vtcnews.vn",
+     "d": "2026-12-31 10:55",
+     "c": "kh",
+     "m": "SpaceX đệ trình kế hoạch xây dựng Lunarlink gồm 605 vệ tinh nhằm thiết lập hệ thống liên lạc không gian giữa Trái Đất và Mặt Trăng, phục vụ công tác thám hiểm."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Bà Mai Kiều Liên rời 'ghế nóng': Từ kỹ sư đến 'nữ tướng’ ngành sữa",
    "diem": 13,
    "c": "kd",
    "nguon": [
     "dantri.com.vn",
     "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "VN-Index",
-    "Tuy"
-   ],
-   "k": [
-    "Chứng khoán"
-   ],
-   "bai": [
-    {
-     "t": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
-     "u": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-29 15:43",
-     "c": "kd",
-     "m": "Lực cầu bắt đáy trong phiên chiều giúp VN-Index tăng gần 15 điểm từ vùng thấp nhất 17 tháng, trái với lo ngại giảm sâu của nhiều nhóm phân tích."
-    },
-    {
-     "t": "Chứng khoán 30-12: VN-Index đã tạo đáy xong chưa?",
-     "u": "https://tuoitre.vn/chung-khoan-30-12-vn-index-da-tao-day-xong-chua-100261230073356306.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 08:17",
-     "c": "kd",
-     "m": "VN-Index được dự báo có thể tiếp tục hồi phục. Tuy nhiên, các công ty chứng khoán đa phần nhận định chưa đủ tín hiệu xác nhận thị trường đã tạo đáy."
-    },
-    {
-     "t": "Chứng khoán tăng nhẹ, khối ngoại mua ròng phiên thứ 3 liên tiếp",
-     "u": "https://dantri.com.vn/kinh-doanh/chung-khoan-tang-nhe-khoi-ngoai-mua-rong-phien-thu-3-lien-tiep-20261230152714096.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 15:28",
-     "c": "kd",
-     "m": "(Dân trí) - VN-Index tăng nhẹ lên 1.574 điểm trong bối cảnh thanh khoản sụt giảm mạnh dịp cuối năm. Dòng tiền phân hóa rõ rệt quanh nhóm trụ lớn, trong khi khối ngoại nối dài đà mua ròng phiên thứ 3."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Vikki Digital Bank tung ưu đãi kép trong chặng nước rút săn 10 lượng vàng SJC",
-   "diem": 13,
-   "c": "kd",
-   "nguon": [
-    "dantri.com.vn",
-    "thanhnien.vn",
     "vietnamnet.vn"
    ],
    "e": [
-    "SJC",
-    "App Vikki",
-    "Got It",
-    "Vikki Digital Bank",
-    "Vikki"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Vikki Digital Bank tung ưu đãi kép trong chặng nước rút săn 10 lượng vàng SJC",
-     "u": "https://thanhnien.vn/vikki-digital-bank-tung-uu-dai-kep-trong-chang-nuoc-rut-san-10-luong-vang-sjc-185261229181529304.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-29 19:30",
-     "c": "kd",
-     "m": "Bên cạnh cơ hội trúng giải Đặc biệt 10 lượng vàng SJC, khách hàng gửi tiết kiệm trên App Vikki còn có cơ hội nhận e-voucher Got It trị giá đến 10 triệu đồng chỉ trong 3 ngày."
-    },
-    {
-     "t": "Cơ hội cuối săn 10 lượng vàng SJC và e-voucher 10 triệu tại Vikki",
-     "u": "https://vietnamnet.vn/co-hoi-cuoi-san-10-luong-vang-sjc-va-e-voucher-10-trieu-tai-vikki-2589841.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 11:30",
-     "c": "kd",
-     "m": "Bên cạnh cơ hội trúng giải Đặc biệt 10 lượng vàng SJC, khách hàng gửi tiết kiệm trên App Vikki còn có cơ hội nhận e-voucher Got It trị giá đến 10 triệu đồng."
-    },
-    {
-     "t": "Vikki Digital Bank tung ưu đãi kép, tiếp sức cuộc đua săn vàng trước thềm năm mới",
-     "u": "https://dantri.com.vn/kinh-doanh/vikki-digital-bank-tung-uu-dai-kep-tiep-suc-cuoc-dua-san-vang-truoc-them-nam-moi-20261230145955609.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 16:00",
-     "c": "kd",
-     "m": "(Dân trí) - Bên cạnh cơ hội trúng giải Đặc biệt 10 lượng vàng SJC, khách hàng gửi tiết kiệm trên App Vikki còn có cơ hội nhận e-voucher Got It trị giá đến 10 triệu đồng dù thời gian chương trình chỉ còn 2 ngày."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Chủ tịch Novaland Bùi Cao Nhật Quân dự kiến bị bán giải chấp hơn 5 triệu cổ phiếu",
-   "diem": 13,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Novaland",
-    "Bùi Cao Nhật Quân",
-    "NVL",
-    "MB",
-    "MBS"
+    "Mai Kiều Liên",
+    "HĐQT",
+    "Vinamilk",
+    "Nguyễn Mai Chi",
+    "F2",
+    "Trường Thọ"
    ],
    "k": [
-    "Chứng khoán"
+    "Khoa học công nghệ & chuyển đổi số"
    ],
    "bai": [
     {
-     "t": "Chủ tịch Novaland Bùi Cao Nhật Quân dự kiến bị bán giải chấp hơn 5 triệu cổ phiếu",
-     "u": "https://tuoitre.vn/chu-tich-novaland-bui-cao-nhat-quan-du-kien-bi-ban-giai-chap-hon-5-trieu-co-phieu-100261229204555361.htm",
+     "t": "Bà Mai Kiều Liên rời 'ghế nóng': Từ kỹ sư đến 'nữ tướng’ ngành sữa",
+     "u": "https://vietnamnet.vn/ba-mai-kieu-lien-roi-ghe-nong-tu-ky-su-den-nu-tuong-nganh-sua-2589785.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-30 09:56",
+     "c": "kd",
+     "m": "Bà Mai Kiều Liên xin từ nhiệm vị trí thành viên HĐQT và Tổng giám đốc Vinamilk kể từ ngày 21/1/2027, sau hơn 34 năm điều hành."
+    },
+    {
+     "t": "Hé lộ hồ sơ ứng viên vào HĐQT Vinamilk sau khi bà Mai Kiều Liên từ nhiệm",
+     "u": "https://dantri.com.vn/kinh-doanh/he-lo-ho-so-ung-vien-vao-hdqt-vinamilk-sau-khi-ba-mai-kieu-lien-tu-nhiem-20261229224913690.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-30 10:25",
+     "c": "kd",
+     "m": "(Dân trí) - Sau đơn từ nhiệm của bà Mai Kiều Liên, Vinamilk giới thiệu thế hệ kế nhiệm vào HĐQT. Bà Nguyễn Mai Chi được biết là thế hệ F2 công ty, có kinh nghiệm về đổi mới sáng tạo."
+    },
+    {
+     "t": "Từ kỹ sư phân xưởng đến 34 năm chèo lái Vinamilk, bà Mai Kiều Liên rời ghế, đề cử con gái vào HĐQT",
+     "u": "https://tuoitre.vn/tu-ky-su-phan-xuong-den-34-nam-cheo-lai-vinamilk-ba-mai-kieu-lien-roi-ghe-de-cu-con-gai-vao-hdqt-100261230095431081.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-29 21:12",
-     "c": "kd",
-     "m": "Sau ba phiên giảm giá liên tiếp khiến cổ phiếu NVL mất khoảng 13% thị giá, Chứng khoán MB (MBS) thông báo dự kiến bán giải chấp 5,2 triệu cổ phiếu thuộc sở hữu của ông Bùi Cao Nhật Quân - chủ tịch Novaland."
-    },
-    {
-     "t": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
-     "u": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-29 21:43",
-     "c": "kd",
-     "m": "Công ty chứng khoán sẽ bán 5,2 triệu cổ phiếu Novaland của ông Bùi Cao Nhật Quân đang cầm cố, khi mã này giảm 30% so với đỉnh năm nay."
-    },
-    {
-     "t": "Chủ tịch Novaland Bùi Cao Nhật Quân bị call margin 5 triệu cổ phiếu",
-     "u": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-29 23:07",
-     "c": "kd",
-     "m": "Thông báo bán giải chấp được đưa ra sau khi cổ phiếu Novaland trải qua ba phiên giảm liên tiếp từ ngày 24 đến 28/12, mất khoảng 13% thị giá."
+     "d": "2026-12-30 10:29",
+     "c": "ct",
+     "m": "Từ kỹ sư công nghệ phụ trách phân xưởng sữa đặc có đường tại Nhà máy sữa Trường Thọ, bà Mai Kiều Liên trở thành người chèo lái Vinamilk suốt hơn 34 năm."
     }
    ]
   }
  ],
  "tang": [
-  {
-   "ten": "Cuba",
-   "gan_day": 85,
-   "nen": 3.6
-  },
   {
    "ten": "Vinamilk",
    "gan_day": 21,
@@ -740,9 +645,9 @@
    "nen": 0.0
   },
   {
-   "ten": "Hội đồng Bảo an",
-   "gan_day": 18,
-   "nen": 0.9
+   "ten": "Cuba",
+   "gan_day": 73,
+   "nen": 5.5
   },
   {
    "ten": "Tuy",
@@ -750,7 +655,7 @@
    "nen": 0.0
   },
   {
-   "ten": "Miguel Diaz-Canel",
+   "ten": "Sao Vàng",
    "gan_day": 10,
    "nen": 0.1
   },
@@ -760,34 +665,19 @@
    "nen": 0.0
   },
   {
-   "ten": "HĐQT",
-   "gan_day": 16,
+   "ten": "Vietnam",
+   "gan_day": 15,
    "nen": 1.1
   },
   {
-   "ten": "Sao Vàng",
-   "gan_day": 8,
-   "nen": 0.1
+   "ten": "HĐQT",
+   "gan_day": 15,
+   "nen": 1.3
   },
   {
-   "ten": "Havana",
-   "gan_day": 11,
-   "nen": 0.8
-  },
-  {
-   "ten": "Sacom",
-   "gan_day": 6,
-   "nen": 0.0
-  },
-  {
-   "ten": "Đảng Dân",
-   "gan_day": 6,
-   "nen": 0.1
-  },
-  {
-   "ten": "Vietnam",
-   "gan_day": 12,
-   "nen": 1.2
+   "ten": "Hội đồng Bảo an",
+   "gan_day": 13,
+   "nen": 1.3
   },
   {
    "ten": "Kinh tế tư nhân",
@@ -795,9 +685,29 @@
    "nen": 0.5
   },
   {
-   "ten": "Liên Hợp Quốc",
-   "gan_day": 22,
-   "nen": 3.4
+   "ten": "SCEX",
+   "gan_day": 5,
+   "nen": 0.0
+  },
+  {
+   "ten": "Grab",
+   "gan_day": 6,
+   "nen": 0.2
+  },
+  {
+   "ten": "HD Securities",
+   "gan_day": 7,
+   "nen": 0.4
+  },
+  {
+   "ten": "Havana",
+   "gan_day": 10,
+   "nen": 1.1
+  },
+  {
+   "ten": "On December",
+   "gan_day": 7,
+   "nen": 0.5
   }
  ]
 }

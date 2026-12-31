@@ -1,6 +1,6 @@
 {
- "capnhat": "2026-12-31 02:12",
- "moi": 328,
+ "capnhat": "2026-12-31 12:33",
+ "moi": 258,
  "thang": {
   "2026-06": 2,
   "2026-07": 16,
@@ -8,9 +8,11 @@
   "2026-09": 393,
   "2026-10": 873,
   "2026-11": 1544,
-  "2026-12": 8137
+  "2026-12": 8395
  },
  "loi": [
+  "https://thanhnien.vn/rss/gioi-tre/co-hoi-nghe-nghiep.rss: IncompleteRead: IncompleteRead(48773 bytes read)",
+  "https://vnexpress.net/rss/y-kien.rss: TimeoutError: The read operation timed out",
   "https://nongnghiepmoitruong.vn/khoa-hoc---cong-nghe.rss: HTTPError: HTTP Error 403: Forbidden"
  ],
  "luat": 440528031,
