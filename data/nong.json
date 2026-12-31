@@ -1,388 +1,158 @@
 {
- "capnhat": "2026-12-31 12:33",
+ "capnhat": "2027-01-01 02:39",
  "tin": [
   {
-   "tieu_de": "Nga và Trung Quốc chỉ trích Mỹ tại cuộc họp khẩn của LHQ",
-   "diem": 24,
-   "c": "tg",
+   "tieu_de": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+   "diem": 21,
+   "c": "kd",
    "nguon": [
-    "baoquocte.vn",
+    "baochinhphu.vn",
     "cafef.vn",
     "dantri.com.vn",
+    "tienphong.vn",
+    "vietnamnet.vn"
+   ],
+   "e": [
+    "HD Securities",
+    "HOSE",
+    "HDX",
+    "HoSE"
+   ],
+   "k": [
+    "Chứng khoán",
+    "FDI & đầu tư",
+    "Hội nhập & đối ngoại",
+    "Hội nhập kinh tế & FTA"
+   ],
+   "bai": [
+    {
+     "t": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+     "u": "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 10:21",
+     "c": "kd",
+     "m": "Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu của HD Securities chính thức chào sàn HOSE, tiếp nối những dấu mốc lịch sử của thị trường chứng khoán Việt Nam trên hành trình nâng hạng và hội nhập quốc tế. Tiếng cồng HD Securities mang theo niềm tin, khát vọng tăng trưởng và thông "
+    },
+    {
+     "t": "HD Securities chào sàn HoSE vốn hóa 1,8 tỷ USD, kết nối dòng vốn toàn cầu",
+     "u": "https://dantri.com.vn/kinh-doanh/hd-securities-chao-san-hose-von-hoa-18-ty-usd-ket-noi-dong-von-toan-cau-20261231110823614.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 11:23",
+     "c": "kd",
+     "m": "(Dân trí) - Với hơn 1,2 tỷ cổ phiếu chính thức được niêm yết trên sàn chứng khoán HoSE, vốn hóa gần 1,8 tỷ USD, HD Securities góp phần kết nối dòng vốn toàn cầu với nền kinh tế Việt Nam đang hội nhập mạnh mẽ."
+    },
+    {
+     "t": "HD Securities chào sàn HOSE với vốn hóa 1,8 tỷ USD: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+     "u": "https://baochinhphu.vn/hd-securities-chao-san-hose-voi-von-hoa-gan-47400-ty-dong-huong-toi-ket-noi-dong-von-toan-cau-102261231114256707.htm",
+     "s": "baochinhphu.vn",
+     "d": "2026-12-31 11:42",
+     "c": "kd",
+     "m": "(Chinhphu.vn) - Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu HDX chính thức chào sàn HOSE, tiếp nối những dấu mốc lịch sử của thị trường chứng khoán Việt Nam trên hành trình nâng hạng và hội nhập quốc tế. Tiếng cồng HD Securities mang theo niềm tin, khát vọng tăng trưởng và thôn"
+    },
+    {
+     "t": "HD Securities chào sàn HOSE: Tiếng cồng cuối năm, khởi đầu một chân trời mới",
+     "u": "https://tienphong.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-post1907977.tpo",
+     "s": "tienphong.vn",
+     "d": "2026-12-31 12:07",
+     "c": "kd",
+     "m": "Trong phiên giao dịch cuối cùng của năm 2026, hơn 1,2 tỷ cổ phiếu của HD Securities chính thức chào sàn HOSE, tiếp nối những dấu mốc lịch sử của thị trường chứng khoán Việt Nam trên hành trình nâng hạng và hội nhập quốc tế. Tiếng cồng HD Securities mang theo niềm tin, khát vọng tăng trưởng và thông "
+    },
+    {
+     "t": "HD Securities đưa hơn 1,2 tỷ cổ phiếu HDX lên sàn HOSE",
+     "u": "https://vietnamnet.vn/hd-securities-dua-hon-1-2-ty-co-phieu-hdx-len-san-hose-2590386.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 16:10",
+     "c": "kd",
+     "m": "Trong phiên giao dịch cuối năm 2026, hơn 1,2 tỷ cổ phiếu HD Securities (mã HDX) chính thức niêm yết trên HOSE, đánh dấu bước phát triển mới của doanh nghiệp."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tổng thống Putin điện đàm với Tổng thống Trump, bàn về Cuba và Ukraine",
+   "diem": 20,
+   "c": "tg",
+   "nguon": [
+    "dantri.com.vn",
     "thanhnien.vn",
+    "tuoitre.vn",
     "vietnamnet.vn",
     "vnexpress.net"
    ],
    "e": [
-    "Hội đồng Bảo an",
-    "Mỹ",
-    "Liên Hợp Quốc",
+    "Putin",
+    "Trump",
+    "Ukraine",
     "Cuba",
     "Nga",
-    "Trung Quốc"
+    "Mỹ"
    ],
    "k": [
+    "Hội nhập & đối ngoại",
     "Ngoại giao & thượng đỉnh",
     "Xung đột & an ninh"
    ],
    "bai": [
     {
-     "t": "Nga và Trung Quốc chỉ trích Mỹ tại cuộc họp khẩn của LHQ",
-     "u": "https://vietnamnet.vn/nga-va-trung-quoc-chi-trich-my-tai-cuoc-hop-khan-cua-lhq-2589779.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 06:18",
-     "c": "tg",
-     "m": "Nga và Trung Quốc đề nghị Mỹ chấm dứt ngay các hoạt động quân sự tại Cuba tại phiên họp khẩn cấp của Hội đồng Bảo an Liên hợp Quốc (LHQ)."
-    },
-    {
-     "t": "Nga - Trung chỉ trích Mỹ không kích Cuba trong cuộc họp của Hội đồng Bảo an",
-     "u": "https://dantri.com.vn/the-gioi/nga-trung-chi-trich-my-khong-kich-cuba-trong-cuoc-hop-cua-hoi-dong-bao-an-20261230061331854.htm",
+     "t": "Tổng thống Putin điện đàm với Tổng thống Trump, bàn về Cuba và Ukraine",
+     "u": "https://dantri.com.vn/the-gioi/tong-thong-putin-dien-dam-voi-tong-thong-trump-ban-ve-cuba-va-ukraine-20261231002031676.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-30 06:26",
+     "d": "2026-12-31 06:14",
      "c": "tg",
-     "m": "(Dân trí) - Hội đồng Bảo an Liên hợp quốc ngày 29/12 đã tổ chức một phiên họp khẩn cấp về Cuba sau các cuộc không kích của Mỹ nhằm vào quốc đảo này."
+     "m": "(Dân trí) - Tổng thống Nga và Mỹ đã trao đổi nhiều vấn đề quan trọng, bao gồm tình hình Cuba và Ukraine, trong cuộc điện đàm vào ngày 30/12."
     },
     {
-     "t": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
-     "u": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
+     "t": "Tổng thống Putin điện đàm với ông Trump, bàn về Ukraine và Cuba",
+     "u": "https://vietnamnet.vn/tong-thong-putin-dien-dam-voi-ong-trump-ban-ve-ukraine-va-cuba-2590141.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 06:15",
+     "c": "tg",
+     "m": "Tổng thống Nga Vladimir Putin đã có cuộc điện đàm với người đồng cấp Mỹ Donald Trump. Hai nhà lãnh đạo thảo luận về xung đột Ukraine, cuộc tấn công của Mỹ nhằm vào Cuba."
+    },
+    {
+     "t": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
+     "u": "https://vnexpress.net/tong-thong-trump-putin-dien-dam-ve-cuba-ukraine-5162058.html",
      "s": "vnexpress.net",
-     "d": "2026-12-30 06:49",
+     "d": "2026-12-31 06:46",
      "c": "tg",
-     "m": "Moskva chỉ trích Washington coi khu vực Mỹ Latin như \"sân sau của mình\", Trung Quốc cho rằng \"mọi nỗ lực nhằm thay thế công lý bằng sức mạnh thô bạo\" đều bị cộng đồng quốc tế phản đối."
+     "m": "Điện Kremlin cho biết ông Putin đã chuyển tới ông Trump những lập trường của Chủ tịch Cuba Miguel Diaz-Canel."
     },
     {
-     "t": "Hội đồng Bảo an LHQ họp khẩn: Nga - Trung Quốc lên án Mỹ tấn công Cuba",
-     "u": "https://cafef.vn/hoi-dong-bao-an-lhq-hop-khan-nga-trung-quoc-len-an-my-tan-cong-cuba-188261230070457545.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 07:04",
-     "c": "kd",
-     "m": "Hội đồng Bảo an Liên hợp quốc họp khẩn về vụ tấn công của Mỹ nhằm vào Cuba sáng sớm 28/12."
-    },
-    {
-     "t": "Cuba, Nga, Trung Quốc nói gì tại Liên Hiệp Quốc về vụ Mỹ tấn công Cuba?",
-     "u": "https://thanhnien.vn/cuba-nga-trung-quoc-noi-gi-tai-lien-hiep-quoc-ve-vu-my-tan-cong-cuba-185261230072224777.htm",
+     "t": "Ông Trump - ông Putin điện đàm, hé lộ kế hoạch đàm phán mới về Ukraine",
+     "u": "https://thanhnien.vn/ong-trump-ong-putin-dien-dam-he-lo-ke-hoach-dam-phan-moi-ve-ukraine-185261231070942736.htm",
      "s": "thanhnien.vn",
-     "d": "2026-12-30 07:41",
+     "d": "2026-12-31 07:36",
      "c": "tg",
-     "m": "Tại cuộc họp khẩn cấp của Hội đồng Bảo an Liên Hiệp Quốc ở New York hôm 29.12, Cuba, Nga, Trung Quốc cũng như Mỹ đã lên tiếng về vụ Mỹ tấn công Cuba hôm 28.12."
+     "m": "Trợ lý Tổng thống Nga Yuri Ushakov ngày 30.12 cho biết Mỹ đang xúc tiến việc tổ chức vòng đàm phán mới giữa Nga và Ukraine tại Abu Dhabi (Các tiểu vương quốc Ả Rập thống nhất - UAE) vào tháng 1.2027."
     },
     {
-     "t": "HĐBA họp khẩn về vụ Mỹ tấn công Cuba Washington bảo vệ hành động loạt nước khẳng định phạm luật",
-     "u": "https://baoquocte.vn/hdba-hop-khan-ve-vu-my-tan-cong-cuba-washington-bao-ve-hanh-dong-loat-nuoc-khang-dinh-pham-luat-486881.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-30 07:56",
-     "c": "kd",
-     "m": "Rạng sáng 30 12 giờ Việt Nam Hội đồng Bảo an Liên hợp quốc HĐBA LHQ đã tiến hành họp khẩn về vụ Mỹ không kích các mục tiêu quân sự tại Cuba trong bối cảnh nhiều nước lên án hành động sử dụng vũ lực và kêu gọi Washington kiềm chế"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Agribank vinh dự đón nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
-   "diem": 21,
-   "c": "kd",
-   "nguon": [
-    "baoquocte.vn",
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Agribank",
-    "Sao Vàng",
-    "Hà Nội"
-   ],
-   "k": [
-    "Ngân hàng & lãi suất"
-   ],
-   "bai": [
-    {
-     "t": "Agribank vinh dự đón nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
-     "u": "https://thanhnien.vn/agribank-vinh-du-don-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-185261230100212546.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-30 09:53",
-     "c": "kd",
-     "m": "Ngày 29.12.2026, tại Trung tâm Hội nghị quốc gia (Hà Nội), Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) vinh dự được tôn vinh trong Top 10 Sao Vàng đất Việt 2026 - hạng mục cao nhất của giải thưởng."
-    },
-    {
-     "t": "Agribank với quy mô tài sản gần 3 triệu tỉ đồng vào Top 10 Sao Vàng đất Việt",
-     "u": "https://tuoitre.vn/agribank-voi-quy-mo-tai-san-gan-3-trieu-ti-dong-vao-top-10-sao-vang-dat-viet-100261230092958266.htm",
+     "t": "Tổng thống Putin và Tổng thống Trump nói chuyện với nhau hơn 10 giờ trong năm 2026",
+     "u": "https://tuoitre.vn/tong-thong-putin-va-tong-thong-trump-noi-chuyen-voi-nhau-hon-10-gio-trong-nam-2026-100261231195300898.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-30 10:00",
-     "c": "kd",
-     "m": "Với tổng tài sản gần 3 triệu tỉ đồng và những đóng góp nổi bật cho nền kinh tế, Agribank được vinh danh trong Top 10 Sao Vàng đất Việt 2026 - hạng mục cao nhất của giải thưởng."
-    },
-    {
-     "t": "Agribank nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
-     "u": "https://dantri.com.vn/kinh-doanh/agribank-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-20261230103157436.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 10:37",
-     "c": "kd",
-     "m": "(Dân trí) - Ngày 29/12, tại Trung tâm Hội nghị Quốc gia (Hà Nội), Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) được tôn vinh trong Top 10 Sao Vàng đất Việt 2026."
-    },
-    {
-     "t": "Agribank vinh dự đón nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
-     "u": "https://baoquocte.vn/agribank-vinh-du-don-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-487117.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-30 11:28",
-     "c": "kd",
-     "m": "Ngày 29 12 tại Trung tâm Hội nghị Quốc gia Hà Nội Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam Agribank vinh dự được tôn vinh trong Top 10 Sao Vàng đất Việt 2026 – hạng mục cao nhất của giải thưởng"
-    },
-    {
-     "t": "Agribank nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
-     "u": "https://vietnamnet.vn/agribank-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-2589840.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 11:30",
-     "c": "kd",
-     "m": "Ngày 29/12/2026, tại Trung tâm Hội nghị Quốc gia (Hà Nội), Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) được vinh danh trong Top 10 Sao Vàng đất Việt 2026."
+     "d": "2026-12-31 20:20",
+     "c": "tg",
+     "m": "Bên cạnh các cuộc gặp trực tiếp, Tổng thống Putin và Tổng thống Trump đã có tổng cộng 8 cuộc điện đàm trong năm 2026."
     }
    ]
   },
   {
-   "tieu_de": "Cá nhân, hộ kinh doanh nào sẽ được giảm 30% thuế thu nhập cá nhân năm 2026?",
+   "tieu_de": "5 Thứ trưởng Bộ Ngoại giao làm Đại sứ, Trưởng cơ quan đại diện Việt Nam",
    "diem": 19,
-   "c": "vl",
-   "nguon": [
-    "cafef.vn",
-    "thanhnien.vn",
-    "tienphong.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "NQ-CP"
-   ],
-   "k": [
-    "Doanh nghiệp & thương vụ",
-    "Hộ kinh doanh & lập nghiệp",
-    "Việc nông nghiệp & thủy sản"
-   ],
-   "bai": [
-    {
-     "t": "Cá nhân, hộ kinh doanh nào sẽ được giảm 30% thuế thu nhập cá nhân năm 2026?",
-     "u": "https://thanhnien.vn/ca-nhan-ho-kinh-doanh-nao-se-duoc-giam-30-thue-thu-nhap-ca-nhan-nam-2026-185261230093532992.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-30 10:06",
-     "c": "kd",
-     "m": "Theo quy định, một số cá nhân, hộ kinh doanh sẽ được giảm thuế thu nhập cá nhân trong năm 2026 và 2027."
-    },
-    {
-     "t": "Cơ quan Thuế gửi thông báo quan trọng đến cá nhân, hộ kinh doanh",
-     "u": "https://cafef.vn/co-quan-thue-gui-thong-bao-quan-trong-den-ca-nhan-ho-kinh-doanh-188261230134106698.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 14:40",
-     "c": "vl",
-     "m": "Trong 3 tháng đầu năm 2027, hộ kinh doanh, cá nhân kinh doanh cần lưu ý nhiều thời hạn liên quan đến việc kê khai thuế theo tháng, thông báo doanh thu năm 2026 và quyết toán thuế thu nhập cá nhân."
-    },
-    {
-     "t": "Quyết toán thuế thu nhập cá nhân năm 2026: 3 mốc thời gian cần lưu ý",
-     "u": "https://vietnamnet.vn/quyet-toan-thue-thu-nhap-ca-nhan-2026-3-moc-thoi-gian-can-luu-y-2590022.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-31 05:45",
-     "c": "kd",
-     "m": "Người nộp thuế cần lưu ý thời hạn đăng ký người phụ thuộc, nộp hồ sơ quyết toán và những thay đổi về giảm trừ khi quyết toán thuế thu nhập cá nhân năm 2026."
-    },
-    {
-     "t": "Cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu được gỡ tạm hoãn xuất cảnh",
-     "u": "https://tienphong.vn/ca-nhan-ho-kinh-doanh-no-thue-duoi-50-trieu-duoc-go-tam-hoan-xuat-canh-post1907755.tpo",
-     "s": "tienphong.vn",
-     "d": "2026-12-31 08:02",
-     "c": "vl",
-     "m": "Theo Nghị quyết 51/2026/NQ-CP, đến hết ngày 30/6/2028, một số trường hợp đã bị thông báo không hoạt động tại địa chỉ đăng ký được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh, nếu cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu đồng và dưới 500 triệu đồng với doanh nghiệp, hợp tác xã, liên hiệp hợp t"
-    },
-    {
-     "t": "Cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu được gỡ tạm hoãn xuất cảnh",
-     "u": "https://cafef.vn/ca-nhan-ho-kinh-doanh-no-thue-duoi-50-trieu-duoc-go-tam-hoan-xuat-canh-188261231085909105.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-31 09:02",
-     "c": "vl",
-     "m": "Theo Nghị quyết 51/2026/NQ-CP, đến hết ngày 30/6/2028, một số trường hợp đã bị thông báo không hoạt động tại địa chỉ đăng ký được tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh, nếu cá nhân, hộ kinh doanh nợ thuế dưới 50 triệu đồng và dưới 500 triệu đồng với doanh nghiệp, hợp tác xã, liên hiệp hợp t"
-    }
-   ]
-  },
-  {
-   "tieu_de": "Thuế VAT tăng lại mức 10%, có lo giá cả?",
-   "diem": 17,
-   "c": "kd",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "VAT"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Thuế VAT tăng lại mức 10%, có lo giá cả?",
-     "u": "https://vietnamnet.vn/thue-vat-tang-lai-muc-10-tu-nam-2027-noi-lo-gia-ca-2589566.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 05:35",
-     "c": "kd",
-     "m": "Thách thức không chỉ nằm ở mức tăng 2% thuế VAT, mà là nguy cơ sức mua suy yếu do cộng hưởng từ giá cả hàng hóa, chi phí đầu vào, lãi vay và áp lực thu nhập."
-    },
-    {
-     "t": "Áp dụng lại thuế VAT 10%: Doanh nghiệp, người dân chịu tác động ra sao?",
-     "u": "https://cafef.vn/ap-dung-lai-thue-vat-10-doanh-nghiep-nguoi-dan-chiu-tac-dong-ra-sao-188261230212029741.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-30 21:20",
-     "c": "kd",
-     "m": "Từ ngày 1/1/2027, một số hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng (VAT) xuống 8% sẽ quay lại mức 10%. Nhiều doanh nghiệp phát thông báo sắp điều chỉnh thuế, đồng thời đề nghị khách hàng rà soát đơn hàng, hợp đồng và kế hoạch chi phí."
-    },
-    {
-     "t": "Hãng thời trang, dịch vụ gọi xe, vé máy bay… thông báo thuế VAT trở lại 10% từ 1-1-2027",
-     "u": "https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 22:54",
-     "c": "kd",
-     "m": "Sau gần 5 năm áp dụng thuế VAT ở mức 8% nhằm kích thích tiêu dùng, từ ngày 1-1-2027, thuế VAT trở lại 10%."
-    },
-    {
-     "t": "Thuế VAT trở lại 10% từ 1/1/2027: Đi ăn, mua sắm sẽ tốn tiền hơn?",
-     "u": "https://dantri.com.vn/kinh-doanh/thue-vat-tro-lai-10-tu-112027-di-an-mua-sam-se-ton-tien-hon-20261231100143931.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-31 10:48",
-     "c": "kd",
-     "m": "(Dân trí) - Từ ngày 1/1/2027, chính sách giảm 2% thuế VAT hết hiệu lực, khiến nhiều hàng hóa, dịch vụ đang áp dụng mức thuế 8% trở lại mức 10%."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
-   "diem": 16,
-   "c": "tg",
-   "nguon": [
-    "dantri.com.vn",
-    "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
-   ],
-   "e": [
-    "Israel",
-    "Iran",
-    "Trump",
-    "Mỹ",
-    "Cuba"
-   ],
-   "k": [
-    "Xung đột & an ninh"
-   ],
-   "bai": [
-    {
-     "t": "Truyền thông Israel: Tổng thống Trump cân nhắc tấn công Iran trở lại",
-     "u": "https://tuoitre.vn/truyen-thong-israel-tong-thong-trump-can-nhac-tan-cong-iran-tro-lai-100261230095746516.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 10:39",
-     "c": "tg",
-     "m": "Tổng thống Trump được cho là đang cân nhắc nối lại chiến dịch quân sự quy mô lớn nhằm vào Iran \"trong vài tuần tới\"."
-    },
-    {
-     "t": "\"Bàn cờ\" Trung Đông sẽ ra sao sau năm 2026?",
-     "u": "https://dantri.com.vn/the-gioi/ban-co-trung-dong-se-ra-sao-sau-nam-2026-20261231094852416.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-31 10:01",
-     "c": "tg",
-     "m": "(Dân trí) - Năm 2026 đánh dấu bước ngoặt ở Trung Đông khi xung đột giữa Mỹ - Israel với Iran làm đảo lộn cán cân quyền lực, khiến các liên minh phải điều chỉnh và biến năng lượng thành mặt trận cạnh tranh."
-    },
-    {
-     "t": "Mỹ cân nhắc không kích Iran trở lại, Israel báo động cao",
-     "u": "https://vietnamnet.vn/my-can-nhac-khong-kich-iran-tro-lai-israel-bao-dong-cao-2590180.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-31 10:02",
-     "c": "tg",
-     "m": "Theo nhiều hãng tin Mỹ, Tổng thống Donald Trump đang nghiêm túc cân nhắc việc phát động một chiến dịch không kích quy mô lớn mới nhằm vào Iran, chỉ vài ngày sau khi ra lệnh tấn công Cuba."
-    },
-    {
-     "t": "Rộ tin ông Trump cân nhắc tấn công Iran, Israel cảnh giác cao độ",
-     "u": "https://thanhnien.vn/ro-tin-ong-trump-can-nhac-tan-cong-iran-israel-canh-giac-cao-do-185261231120214707.htm",
-     "s": "thanhnien.vn",
-     "d": "2026-12-31 12:07",
-     "c": "tg",
-     "m": "Truyền thông Mỹ loan tin Tổng thống Donald Trump đã bàn bạc với đội ngũ an ninh về một động thái quân sự tiềm tàng tại Iran trong khi các cơ quan an ninh Israel được đặt trong tình trạng cảnh giác cao."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Nhà bị bão cuốn ra sân bay",
-   "diem": 16,
-   "c": "tg",
-   "nguon": [
-    "cafef.vn",
-    "dantri.com.vn",
-    "tuoitre.vn",
-    "vnexpress.net"
-   ],
-   "e": [
-    "Massachusetts",
-    "Mỹ",
-    "Boston Logan",
-    "Logan"
-   ],
-   "k": [],
-   "bai": [
-    {
-     "t": "Nhà bị bão cuốn ra sân bay",
-     "u": "https://vnexpress.net/nha-bi-bao-cuon-ra-san-bay-5161710.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-30 10:50",
-     "c": "tg",
-     "m": "Một ngôi nhà bị mắc kẹt gần đường băng tại sân bay Logan ở Massachusetts sau khi trôi theo dòng nước dâng cao trong trận bão lớn tuần này."
-    },
-    {
-     "t": "Nhà nổi bị bão cuốn đến gần sân bay ở Mỹ",
-     "u": "https://dantri.com.vn/the-gioi/nha-noi-bi-bao-cuon-den-gan-san-bay-o-my-20261230112842214.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 11:41",
-     "c": "tg",
-     "m": "(Dân trí) - Một nhà nổi đã đứt neo tại bang Massachusetts, Mỹ trong cơn bão dữ dội hồi đầu tuần và trôi dạt gần 1km rồi mắc cạn tại sân bay quốc tế Boston Logan."
-    },
-    {
-     "t": "Hy hữu: Bão cuốn căn nhà nổi 2 tầng đến tận đường băng sân bay quốc tế Mỹ, cách xa 1,3km",
-     "u": "https://tuoitre.vn/hy-huu-bao-cuon-can-nha-noi-2-tang-den-tan-duong-bang-san-bay-quoc-te-my-cach-xa-13km-10026123015194532.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 15:36",
-     "c": "tg",
-     "m": "Gió bão giật đứt dây neo, cuốn căn nhà nổi hai tầng cùng cầu tàu và một chiếc thuyền trôi dạt hơn 1km, trước khi mắc kẹt trên bãi đá sát đường băng một sân bay quốc tế ở Mỹ."
-    },
-    {
-     "t": "Bão cuốn nhà 2 tầng trôi dạt đến sát đường băng sân bay quốc tế ở Mỹ",
-     "u": "https://cafef.vn/bao-cuon-nha-2-tang-troi-dat-den-sat-duong-bang-san-bay-quoc-te-o-my-188261231070627711.chn",
-     "s": "cafef.vn",
-     "d": "2026-12-31 08:45",
-     "c": "kd",
-     "m": "Một căn nhà nổi bất ngờ bị gió bão cuốn đứt khỏi cầu cảng, trôi qua vịnh Boston rồi mắc lại tại khu vực gần đường băng sân bay quốc tế Logan, bang Massachusetts, Mỹ. Sự việc khiến nhiều người chú ý bởi vị trí đặc biệt của chiếc thuyền giữa lúc sân bay vẫn đang khai thác các chuyến bay."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm làm việc với Thứ trưởng Bộ Ngoại giao Triều Tiên",
-   "diem": 14,
    "c": "ct",
    "nguon": [
     "baoquocte.vn",
+    "thanhnien.vn",
     "tuoitre.vn",
     "vietnamnet.vn"
    ],
    "e": [
     "Bộ Ngoại giao",
     "Tô Lâm",
-    "Triều Tiên",
-    "Doãn Khánh Tâm",
-    "Pak Sang Gil Thứ"
+    "Hà Nội"
    ],
    "k": [
     "Đại hội & nhân sự cấp cao"
    ],
    "bai": [
-    {
-     "t": "Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm làm việc với Thứ trưởng Bộ Ngoại giao Triều Tiên",
-     "u": "https://baoquocte.vn/dai-su-viet-nam-tai-trieu-tien-doan-khanh-tam-lam-viec-voi-thu-truong-bo-ngoai-giao-trieu-tien-487093.html",
-     "s": "baoquocte.vn",
-     "d": "2026-12-30 10:19",
-     "c": "kd",
-     "m": "Ngày 29 12 tại trụ sở Bộ Ngoại giao Triều Tiên Đại sứ Việt Nam tại Triều Tiên Doãn Khánh Tâm đã có cuộc làm việc với đồng chí Pak Sang Gil Thứ trưởng Bộ Ngoại giao Triều Tiên"
-    },
     {
      "t": "5 Thứ trưởng Bộ Ngoại giao làm Đại sứ, Trưởng cơ quan đại diện Việt Nam",
      "u": "https://vietnamnet.vn/5-thu-truong-bo-ngoai-giao-lam-dai-su-2590045.html",
@@ -398,44 +168,160 @@
      "d": "2026-12-30 20:14",
      "c": "ct",
      "m": "Tại lễ trao quyết định, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh mỗi nhiệm kỳ Đại sứ là hữu hạn, song giá trị gây dựng cho đất nước phải vượt ra ngoài nhiệm kỳ."
+    },
+    {
+     "t": "5 Thứ trưởng Bộ Ngoại giao làm đại sứ, trưởng cơ quan đại diện Việt Nam ở nước ngoài",
+     "u": "https://thanhnien.vn/5-thu-truong-bo-ngoai-giao-lam-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-185261230200104012.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-30 21:03",
+     "c": "ct",
+     "m": "Chiều tối 30.12, Bộ Ngoại giao phối hợp Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm đại sứ, trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 - 2030."
+    },
+    {
+     "t": "Tổng Bí thư Chủ tịch nước Tô Lâm trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài",
+     "u": "https://baoquocte.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-quyet-dinh-bo-nhiem-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-487341.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-30 22:56",
+     "c": "kd",
+     "m": "Chiều 30 12 tại Hà Nội Bộ Ngoại giao phối hợp với Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030 Tổng Bí thư Chủ tịch nước Tô Lâm chủ trì buổi lễ"
+    },
+    {
+     "t": "Tổng Bí thư Chủ tịch nước Tô Lâm trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030",
+     "u": "https://baoquocte.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-quyet-dinh-bo-nhiem-dai-su-truong-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-nhiem-ky-2027-2030-487365.html",
+     "s": "baoquocte.vn",
+     "d": "2026-12-30 23:40",
+     "c": "kd",
+     "m": "Chiều tối 30 12 tại Hà Nội Bộ Ngoại giao phối hợp với Văn phòng Chủ tịch nước tổ chức Lễ trao quyết định bổ nhiệm Đại sứ Trưởng cơ quan đại diện Việt Nam ở nước ngoài nhiệm kỳ 2027 2030 Tổng Bí thư Chủ tịch nước Tô Lâm chủ trì buổi lễ"
     }
    ]
   },
   {
-   "tieu_de": "Tổng Bí thư, Chủ tịch nước Tô Lâm trao Huân chương Hồ Chí Minh cho Học viện Quốc phòng",
+   "tieu_de": "Lở tuyết vùi lấp ngôi làng ở Ấn Độ, ít nhất 65 người thiệt mạng",
+   "diem": 16,
+   "c": "tg",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn"
+   ],
+   "e": [
+    "Ấn Độ",
+    "Kashmir"
+   ],
+   "k": [],
+   "bai": [
+    {
+     "t": "Lở tuyết vùi lấp ngôi làng ở Ấn Độ, ít nhất 65 người thiệt mạng",
+     "u": "https://tuoitre.vn/tuyet-lo-o-an-do-nghi-khoang-60-nguoi-bi-chon-vui-100261231151348956.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-31 15:32",
+     "c": "tg",
+     "m": "Ít nhất 65 người thiệt mạng trong vụ lở tuyết lớn vùi lấp một ngôi làng hẻo lánh tại vùng Kashmir thuộc Ấn Độ."
+    },
+    {
+     "t": "Lở tuyết lấp cả ngôi làng ở Kashmir, có thể hơn 60 người thiệt mạng",
+     "u": "https://thanhnien.vn/lo-tuyet-lap-ca-ngoi-lang-o-kashmir-co-the-hon-60-nguoi-thiet-mang-185261231164108878.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-31 18:22",
+     "c": "tg",
+     "m": "Giới chức vùng Kashmir do Ấn Độ kiểm soát ngày 31.12 cho biết hơn 60 người có thể đã thiệt mạng trong một vụ lở tuyết vùi lấp ngôi làng hẻo lánh tại thung lũng Gurez (phía tây bắc Ấn Độ)."
+    },
+    {
+     "t": "Thảm họa lở tuyết vùi lấp ngôi làng ở Ấn Độ, số người chết tăng lên 65",
+     "u": "https://dantri.com.vn/the-gioi/tham-hoa-lo-tuyet-vui-lap-ngoi-lang-o-an-do-so-nguoi-chet-tang-len-65-20261231195012421.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 20:18",
+     "c": "tg",
+     "m": "(Dân trí) - Ít nhất 65 người đã thiệt mạng trong một trận tuyết lở quy mô lớn tại một ngôi làng hẻo lánh ở khu vực Kashmir do Ấn Độ quản lý."
+    },
+    {
+     "t": "Video lở tuyết kinh hoàng tại Ấn Độ, hàng chục người nghi thiệt mạng",
+     "u": "https://cafef.vn/video-lo-tuyet-kinh-hoang-tai-an-do-hang-chuc-nguoi-nghi-thiet-mang-188261231205732663.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 21:56",
+     "c": "kd",
+     "m": "Ngày 31/12, một quan chức cấp cao Ấn Độ cho biết khoảng 60 người có thể đã thiệt mạng trong trận lở tuyết xảy ra tại khu vực Kashmir."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Giá vàng hôm nay 31-12: Vàng thế giới chạm đáy 5 tuần, SJC giảm sâu",
+   "diem": 15,
+   "c": "kd",
+   "nguon": [
+    "dantri.com.vn",
+    "thanhnien.vn",
+    "tuoitre.vn"
+   ],
+   "e": [
+    "SJC",
+    "Fed"
+   ],
+   "k": [
+    "Kinh tế toàn cầu",
+    "Ngân hàng & lãi suất",
+    "Tỷ giá & vàng"
+   ],
+   "bai": [
+    {
+     "t": "Giá vàng hôm nay 31-12: Vàng thế giới chạm đáy 5 tuần, SJC giảm sâu",
+     "u": "https://tuoitre.vn/gia-vang-hom-nay-31-12-vang-the-gioi-cham-day-5-tuan-sjc-giam-sau-100261231072316338.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-31 07:28",
+     "c": "kd",
+     "m": "Giá vàng thế giới tiếp tục giảm sau khi Fed phát tín hiệu có thể tăng thêm lãi suất trong năm 2027. Trong nước, giá vàng miếng SJC thấp hơn 1,2 triệu đồng/lượng so với sáng qua."
+    },
+    {
+     "t": "Giá vàng hôm nay 31.12.2026: 'Bốc hơi' 1,2 triệu đồng trong ngày cuối năm",
+     "u": "https://thanhnien.vn/gia-vang-hom-nay-31122026-boc-hoi-12-trieu-dong-trong-ngay-cuoi-nam-185261231073435296.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-31 08:53",
+     "c": "kd",
+     "m": "Giá vàng trong nước tiếp tục giảm mạnh ngày cuối cùng của năm 2026 theo đà đi xuống của thế giới."
+    },
+    {
+     "t": "Ngày cuối năm 2026, giá vàng thế giới, trong nước đồng loạt giảm",
+     "u": "https://dantri.com.vn/kinh-doanh/ngay-cuoi-nam-2026-gia-vang-the-gioi-trong-nuoc-dong-loat-giam-20261231092628172.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 09:53",
+     "c": "kd",
+     "m": "(Dân trí) - Sau biên bản họp tháng 12 của Fed, làn sóng bán tháo đẩy giá vàng thế giới lùi sát đáy 5 tuần. Trong nước, cả vàng miếng SJC và vàng nhẫn đều đồng loạt đi xuống trong phiên cuối năm."
+    },
+    {
+     "t": "Giá vàng tăng liên tiếp sau giảm sâu",
+     "u": "https://thanhnien.vn/gia-vang-tang-lien-tiep-sau-giam-sau-185261230083812164.htm",
+     "s": "thanhnien.vn",
+     "d": "2026-12-31 12:11",
+     "c": "kd",
+     "m": "Sau nhịp giảm mạnh đầu giờ sáng nay 31.12, giá vàng miếng SJC quay đầu tăng liên tiếp 2 nhịp. Hiện, giá vàng trong nước cao hơn giá vàng thế giới quy đổi trên dưới 20 triệu đồng/lượng."
+    },
+    {
+     "t": "Đêm cuối năm 2026, giá vàng trong nước và thế giới cùng tăng trở lại",
+     "u": "https://dantri.com.vn/kinh-doanh/dem-cuoi-nam-2026-gia-vang-trong-nuoc-va-the-gioi-cung-tang-tro-lai-20261231195524178.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 20:06",
+     "c": "kd",
+     "m": "(Dân trí) - Giá vàng miếng SJC chiều 31/12 tăng 1,1 triệu đồng/lượng lên 133,1 triệu đồng/lượng, trong khi vàng thế giới phục hồi trở lại mức 3.556 USD/ounce."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tổng Bí thư, Chủ tịch nước: Xây dựng Học viện Quốc phòng vững mạnh toàn diện, thông minh, hiện đại",
    "diem": 14,
    "c": "ct",
    "nguon": [
     "thanhnien.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
+    "vietnamnet.vn",
+    "vnexpress.net"
    ],
    "e": [
-    "Tô Lâm",
-    "Huân",
-    "Hồ Chí Minh",
-    "Bộ Quốc phòng"
+    "Tô Lâm"
    ],
    "k": [
     "Đại hội & nhân sự cấp cao"
    ],
    "bai": [
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước Tô Lâm trao Huân chương Hồ Chí Minh cho Học viện Quốc phòng",
-     "u": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-huan-chuong-ho-chi-minh-cho-hoc-vien-quoc-phong-100261230110110754.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 13:00",
-     "c": "ct",
-     "m": "Sáng 30-12, Học viện Quốc phòng tổ chức Lễ kỷ niệm 50 năm Ngày truyền thống và đón nhận Huân chương Hồ Chí Minh lần thứ hai. Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương, dự và phát biểu chỉ đạo."
-    },
-    {
-     "t": "Tổng Bí thư, Chủ tịch nước dự kỷ niệm 50 năm Ngày truyền thống Học viện Quốc phòng",
-     "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-du-50-nam-ngay-truyen-thong-hv-quoc-phong-2589896.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 14:31",
-     "c": "ct",
-     "m": "Đảng ủy, Ban Giám đốc Học viện Quốc phòng, Bộ Quốc phòng sáng nay tổ chức lễ kỷ niệm 50 năm Ngày truyền thống (3/1/1977 - 3/1/2027) và đón nhận Huân chương Hồ Chí Minh."
-    },
     {
      "t": "Tổng Bí thư, Chủ tịch nước: Xây dựng Học viện Quốc phòng vững mạnh toàn diện, thông minh, hiện đại",
      "u": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-xay-dung-hoc-vien-quoc-phong-vung-manh-toan-dien-thong-minh-hien-dai-185261230144348749.htm",
@@ -443,6 +329,22 @@
      "d": "2026-12-30 15:13",
      "c": "ct",
      "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu Học viện Quốc phòng đổi mới đào tạo theo hướng phát triển tư duy chiến lược, năng lực thực tiễn, xây dựng đội ngũ cán bộ quân sự có khả năng dự báo và xử lý các tình huống phức tạp."
+    },
+    {
+     "t": "Tổng Bí thư, Chủ tịch nước: Phải hiểu đúng lòng dân",
+     "u": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-phai-hieu-dung-long-dan-5162399.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-31 18:11",
+     "c": "ct",
+     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu công tác tư tưởng phải giúp dân hiểu đúng chủ trương của Đảng, đồng thời giúp Đảng hiểu đúng lòng dân."
+    },
+    {
+     "t": "Tổng Bí thư, Chủ tịch nước: Niềm tin của dân là tài sản quý, để mất là thất bại",
+     "u": "https://vietnamnet.vn/tong-bi-thu-chu-tich-nuoc-niem-tin-cua-dan-la-tai-san-quy-2590433.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 19:04",
+     "c": "ct",
+     "m": "Tổng Bí thư, Chủ tịch nước Tô Lâm cho rằng sự đồng tình, niềm tin của nhân dân là tài sản vô cùng quý; không biết gìn giữ, không biết chăm lo, để mất niềm tin là chúng ta thất bại."
     }
    ]
   },
@@ -490,145 +392,218 @@
    ]
   },
   {
-   "tieu_de": "ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
-   "diem": 13,
-   "c": "kh",
+   "tieu_de": "Hộ kinh doanh có doanh thu dưới 10 tỷ đồng: Cách nhận giảm 30% thuế năm 2026",
+   "diem": 14,
+   "c": "vl",
    "nguon": [
-    "tuoitre.vn",
-    "vietnamplus.vn",
+    "cafef.vn",
+    "vov.vn",
     "vtcnews.vn"
    ],
-   "e": [
-    "ISS",
-    "Canada",
-    "Anil Menon",
-    "NASA",
-    "Joshua Kutryk",
-    "Mỹ"
-   ],
+   "e": [],
    "k": [
-    "Khí hậu & thiên nhiên",
-    "Vũ trụ & thiên văn"
+    "Doanh nghiệp & thương vụ",
+    "Hộ kinh doanh & lập nghiệp",
+    "Việc bán hàng & nội dung số"
    ],
    "bai": [
     {
-     "t": "ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
-     "u": "https://www.vietnamplus.vn/iss-buoc-vao-giai-doan-cuoi-sua-chua-he-thong-lam-mat-post1157404.vnp",
-     "s": "vietnamplus.vn",
-     "d": "2026-12-30 05:46",
-     "c": "kh",
-     "m": "Phi hành gia Anil Menon của NASA và đồng nghiệp Joshua Kutryk thuộc Cơ quan Vũ trụ Canada đã ra bên ngoài ISS để hoàn tất việc sửa chữa hệ thống làm mát gặp sự cố trên trạm. Các phi hành gia tiếp tục sứ mệnh sửa máy bơm trên ISS Tàu vũ trụ Crew-12 rời ISS, bắt đầu hành trình trở về Trái Đất Phi hành"
-    },
-    {
-     "t": "ISS hoàn tất sửa chữa hệ thống làm mát sau 3 chuyến đi bộ ngoài không gian",
-     "u": "https://tuoitre.vn/iss-hoan-tat-sua-chua-he-thong-lam-mat-sau-3-chuyen-di-bo-ngoai-khong-gian-100261230071630824.htm",
-     "s": "tuoitre.vn",
-     "d": "2026-12-30 07:50",
-     "c": "kh",
-     "m": "Hai phi hành gia Mỹ và Canada vừa thực hiện chuyến đi bộ ngoài không gian thứ ba nhằm hoàn tất việc sửa chữa hệ thống làm mát gặp sự cố trên Trạm Vũ trụ quốc tế (ISS)."
-    },
-    {
-     "t": "Khôi phục hệ thống làm mát trên ISS sau ba chuyến đi bộ ngoài không gian",
-     "u": "https://vtcnews.vn/khoi-phuc-he-thong-lam-mat-tren-iss-sau-ba-chuyen-di-bo-ngoai-khong-gian-ar1060826.html",
+     "t": "Hộ kinh doanh có doanh thu dưới 10 tỷ đồng: Cách nhận giảm 30% thuế năm 2026",
+     "u": "https://vtcnews.vn/ho-kinh-doanh-co-doanh-thu-duoi-10-ty-dong-cach-nhan-giam-30-thue-nam-2026-ar1060730.html",
      "s": "vtcnews.vn",
-     "d": "2026-12-31 07:41",
-     "c": "kh",
-     "m": "Sau ba chuyến đi bộ ngoài không gian, hai phi hành gia hoàn tất việc thay thế máy bơm, khôi phục cả hai vòng tuần hoàn làm mát trên Trạm Vũ trụ Quốc tế (ISS)."
+     "d": "2026-12-31 07:20",
+     "c": "vl",
+     "m": "Hộ kinh doanh có doanh thu năm 2026 không quá 10 tỷ đồng được giảm 30% thuế thu nhập cá nhân khi kê khai số thuế được giảm, vượt ngưỡng này thì phải nộp lại."
+    },
+    {
+     "t": "Hộ kinh doanh có doanh thu dưới 10 tỷ đồng: Cách nhận giảm 30% thuế năm 2026",
+     "u": "https://cafef.vn/ho-kinh-doanh-co-doanh-thu-duoi-10-ty-dong-cach-nhan-giam-30-thue-nam-2026-188261231072711158.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 08:29",
+     "c": "vl",
+     "m": "Hộ kinh doanh có doanh thu năm 2026 không quá 10 tỷ đồng được giảm 30% thuế thu nhập cá nhân khi kê khai số thuế được giảm, vượt ngưỡng này thì phải nộp lại."
+    },
+    {
+     "t": "Dùng nhiều tài khoản để né thuế, hộ kinh doanh có giấu được doanh thu?",
+     "u": "https://vov.vn/kinh-te/dung-nhieu-tai-khoan-de-ne-thue-ho-kinh-doanh-co-giau-duoc-doanh-thu-post1802551.vov",
+     "s": "vov.vn",
+     "d": "2026-12-31 17:23",
+     "c": "vl",
+     "m": "VOV.VN - Theo chuyên gia, việc chia nhỏ dòng tiền bán hàng qua nhiều tài khoản cá nhân nhằm né thuế là sai lầm. Đáng lo ngại, cách làm này còn có thể khiến người thân, bạn bè, thậm chí nhân viên của hộ kinh doanh đối mặt với những rủi ro pháp lý."
     }
    ]
   },
   {
-   "tieu_de": "SpaceX muốn phóng 605 vệ tinh, tạo phiên bản Starlink trên Mặt Trăng",
-   "diem": 13,
-   "c": "kh",
-   "nguon": [
-    "dantri.com.vn",
-    "vnexpress.net",
-    "vtcnews.vn"
-   ],
-   "e": [
-    "SpaceX",
-    "Mặt Trăng",
-    "Starlink",
-    "Mỹ",
-    "Trái Đất",
-    "Lunarlink"
-   ],
-   "k": [
-    "Khí hậu & thiên nhiên",
-    "Vũ trụ & thiên văn"
-   ],
-   "bai": [
-    {
-     "t": "SpaceX muốn phóng 605 vệ tinh, tạo phiên bản Starlink trên Mặt Trăng",
-     "u": "https://dantri.com.vn/the-gioi/spacex-muon-phong-605-ve-tinh-tao-phien-ban-starlink-tren-mat-trang-20261230075029733.htm",
-     "s": "dantri.com.vn",
-     "d": "2026-12-30 07:54",
-     "c": "tg",
-     "m": "(Dân trí) - SpaceX cho biết công ty đang xin phép Mỹ triển khai 605 vệ tinh nhằm chuyển tiếp thông tin liên lạc đến và đi từ Mặt Trăng."
-    },
-    {
-     "t": "SpaceX muốn triển khai 605 vệ tinh phủ sóng Mặt Trăng",
-     "u": "https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html",
-     "s": "vnexpress.net",
-     "d": "2026-12-30 15:00",
-     "c": "kh",
-     "m": "Mạng lưới vệ tinh Lunarlink trên quỹ đạo Mặt Trăng sẽ hỗ trợ liên lạc với tàu vũ trụ và tăng cường an toàn cho hoạt động thám hiểm."
-    },
-    {
-     "t": "SpaceX muốn phóng 605 vệ tinh kết nối Trái Đất - Mặt Trăng",
-     "u": "https://vtcnews.vn/spacex-muon-phong-605-ve-tinh-ket-noi-trai-dat-mat-trang-ar1060910.html",
-     "s": "vtcnews.vn",
-     "d": "2026-12-31 10:55",
-     "c": "kh",
-     "m": "SpaceX đệ trình kế hoạch xây dựng Lunarlink gồm 605 vệ tinh nhằm thiết lập hệ thống liên lạc không gian giữa Trái Đất và Mặt Trăng, phục vụ công tác thám hiểm."
-    }
-   ]
-  },
-  {
-   "tieu_de": "Bà Mai Kiều Liên rời 'ghế nóng': Từ kỹ sư đến 'nữ tướng’ ngành sữa",
+   "tieu_de": "Chứng khoán tăng nhẹ, khối ngoại mua ròng phiên thứ 3 liên tiếp",
    "diem": 13,
    "c": "kd",
    "nguon": [
+    "cafef.vn",
     "dantri.com.vn",
-    "tuoitre.vn",
-    "vietnamnet.vn"
+    "vnexpress.net"
    ],
    "e": [
-    "Mai Kiều Liên",
-    "HĐQT",
-    "Vinamilk",
-    "Nguyễn Mai Chi",
-    "F2",
-    "Trường Thọ"
+    "VN-Index"
    ],
    "k": [
-    "Khoa học công nghệ & chuyển đổi số"
+    "Chứng khoán"
    ],
    "bai": [
     {
-     "t": "Bà Mai Kiều Liên rời 'ghế nóng': Từ kỹ sư đến 'nữ tướng’ ngành sữa",
-     "u": "https://vietnamnet.vn/ba-mai-kieu-lien-roi-ghe-nong-tu-ky-su-den-nu-tuong-nganh-sua-2589785.html",
-     "s": "vietnamnet.vn",
-     "d": "2026-12-30 09:56",
-     "c": "kd",
-     "m": "Bà Mai Kiều Liên xin từ nhiệm vị trí thành viên HĐQT và Tổng giám đốc Vinamilk kể từ ngày 21/1/2027, sau hơn 34 năm điều hành."
-    },
-    {
-     "t": "Hé lộ hồ sơ ứng viên vào HĐQT Vinamilk sau khi bà Mai Kiều Liên từ nhiệm",
-     "u": "https://dantri.com.vn/kinh-doanh/he-lo-ho-so-ung-vien-vao-hdqt-vinamilk-sau-khi-ba-mai-kieu-lien-tu-nhiem-20261229224913690.htm",
+     "t": "Chứng khoán tăng nhẹ, khối ngoại mua ròng phiên thứ 3 liên tiếp",
+     "u": "https://dantri.com.vn/kinh-doanh/chung-khoan-tang-nhe-khoi-ngoai-mua-rong-phien-thu-3-lien-tiep-20261230152714096.htm",
      "s": "dantri.com.vn",
-     "d": "2026-12-30 10:25",
+     "d": "2026-12-30 15:28",
      "c": "kd",
-     "m": "(Dân trí) - Sau đơn từ nhiệm của bà Mai Kiều Liên, Vinamilk giới thiệu thế hệ kế nhiệm vào HĐQT. Bà Nguyễn Mai Chi được biết là thế hệ F2 công ty, có kinh nghiệm về đổi mới sáng tạo."
+     "m": "(Dân trí) - VN-Index tăng nhẹ lên 1.574 điểm trong bối cảnh thanh khoản sụt giảm mạnh dịp cuối năm. Dòng tiền phân hóa rõ rệt quanh nhóm trụ lớn, trong khi khối ngoại nối dài đà mua ròng phiên thứ 3."
     },
     {
-     "t": "Từ kỹ sư phân xưởng đến 34 năm chèo lái Vinamilk, bà Mai Kiều Liên rời ghế, đề cử con gái vào HĐQT",
-     "u": "https://tuoitre.vn/tu-ky-su-phan-xuong-den-34-nam-cheo-lai-vinamilk-ba-mai-kieu-lien-roi-ghe-de-cu-con-gai-vao-hdqt-100261230095431081.htm",
+     "t": "Chứng khoán giảm gần 205 điểm trong năm 2026",
+     "u": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-31 15:55",
+     "c": "kd",
+     "m": "VN-Index tăng nhẹ ở phiên cuối, chốt năm nay ở mức sát 1.580 điểm, giảm gần 11,5% và là năm giảm mạnh nhất kể từ 2022."
+    },
+    {
+     "t": "Chứng khoán mất hơn 200 điểm trong năm 2026",
+     "u": "https://cafef.vn/chung-khoan-mat-hon-200-diem-trong-nam-2026-18826123117245521.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 18:24",
+     "c": "kd",
+     "m": "Sau khi lập đỉnh lịch sử hồi tháng 5, thị trường chứng khoán trải qua nhiều tháng điều chỉnh. VN-Index khép lại năm 2026 giảm 204 điểm, dù có ba phiên tăng liên tiếp vào những ngày cuối năm."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Một cá nhân dùng 11 tài khoản thao túng cổ phiếu Tập đoàn Thành Nam, bị phạt 1,5 tỉ đồng",
+   "diem": 13,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "tuoitre.vn"
+   ],
+   "e": [
+    "TNI",
+    "Nguyễn Đình Chính",
+    "Hà Nội",
+    "UBCKNN"
+   ],
+   "k": [
+    "Chứng khoán"
+   ],
+   "bai": [
+    {
+     "t": "Một cá nhân dùng 11 tài khoản thao túng cổ phiếu Tập đoàn Thành Nam, bị phạt 1,5 tỉ đồng",
+     "u": "https://tuoitre.vn/mot-ca-nhan-dung-11-tai-khoan-thao-tung-co-phieu-tap-doan-thanh-nam-bi-phat-15-ti-dong-100261230192854807.htm",
      "s": "tuoitre.vn",
-     "d": "2026-12-30 10:29",
-     "c": "ct",
-     "m": "Từ kỹ sư công nghệ phụ trách phân xưởng sữa đặc có đường tại Nhà máy sữa Trường Thọ, bà Mai Kiều Liên trở thành người chèo lái Vinamilk suốt hơn 34 năm."
+     "d": "2026-12-30 19:57",
+     "c": "kd",
+     "m": "Sử dụng 11 tài khoản chứng khoán liên tục mua, bán cổ phiếu TNI nhằm tạo cung, cầu giả tạo, ông Nguyễn Đình Chính bị phạt 1,5 tỉ đồng và cấm giao dịch chứng khoán trong hai năm. 10 cá nhân cho mượn tài khoản cũng bị xử lý."
+    },
+    {
+     "t": "Một cá nhân dùng 11 tài khoản để thao túng cổ phiếu TNI, bị phạt 1,5 tỷ đồng",
+     "u": "https://cafef.vn/mot-ca-nhan-dung-11-tai-khoan-de-thao-tung-co-phieu-tni-bi-phat-15-ty-dong-188261231103650126.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 10:43",
+     "c": "kd",
+     "m": "Người này đã sử dụng 11 tài khoản để thao túng cổ phiếu TNI của CTCP Tập đoàn Thành Nam. 10 cá nhân cho mượn tài khoản cũng bị đình chỉ giao dịch 9 tháng."
+    },
+    {
+     "t": "Thao túng cổ phiếu TNI bằng 11 tài khoản, một cá nhân bị phạt 1,5 tỷ đồng",
+     "u": "https://dantri.com.vn/kinh-doanh/thao-tung-co-phieu-tni-bang-11-tai-khoan-mot-ca-nhan-bi-phat-15-ty-dong-20261231094730721.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 11:49",
+     "c": "kd",
+     "m": "(Dân trí) - Sử dụng 11 tài khoản để tạo cung cầu giả tạo với cổ phiếu TNI, một cá nhân tại Hà Nội bị phạt 1,5 tỷ đồng. UBCKNN cũng đình chỉ giao dịch 9 tháng với 9 người cho mượn tài khoản."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Tổng tài sản Agribank cán mốc 3 triệu tỷ đồng",
+   "diem": 13,
+   "c": "kd",
+   "nguon": [
+    "tuoitre.vn",
+    "vietnamnet.vn",
+    "vnexpress.net"
+   ],
+   "e": [
+    "Agribank"
+   ],
+   "k": [
+    "Ngân hàng & lãi suất"
+   ],
+   "bai": [
+    {
+     "t": "Tổng tài sản Agribank cán mốc 3 triệu tỷ đồng",
+     "u": "https://vnexpress.net/tong-tai-san-agribank-can-moc-3-trieu-ty-dong-5162042.html",
+     "s": "vnexpress.net",
+     "d": "2026-12-31 08:00",
+     "c": "kd",
+     "m": "Kết thúc năm 2026, tổng tài sản của Agribank đạt 3 triệu tỷ đồng, tương đương 110 tỷ USD, tiếp tục nằm trong nhóm ngân hàng thương mại có quy mô tổng tài sản lớn nhất Việt Nam."
+    },
+    {
+     "t": "Tổng tài sản Agribank đạt mốc 3 triệu tỷ đồng",
+     "u": "https://vietnamnet.vn/tong-tai-san-agribank-dat-moc-3-trieu-ty-dong-2590198.html",
+     "s": "vietnamnet.vn",
+     "d": "2026-12-31 10:10",
+     "c": "kd",
+     "m": "Năm 2026, Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam (Agribank) ghi dấu mốc quan trọng trên hành trình hiện thực hóa các mục tiêu chiến lược khi tổng tài sản đạt 3 triệu tỷ đồng."
+    },
+    {
+     "t": "Agribank cán mốc 3 triệu tỉ đồng tổng tài sản, tạo đà tăng trưởng mới",
+     "u": "https://tuoitre.vn/agribank-can-moc-3-trieu-ti-dong-tong-tai-san-tao-da-tang-truong-moi-100261231104346048.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-31 11:30",
+     "c": "kd",
+     "m": "Khép lại năm 2026 với tổng tài sản đạt 3 triệu tỉ đồng, tương đương 110 tỉ USD, Agribank tiếp tục khẳng định vị thế trong nhóm ngân hàng có quy mô lớn nhất Việt Nam, tạo nền tảng hiện thực hóa các mục tiêu chiến lược đến năm 2030."
+    }
+   ]
+  },
+  {
+   "tieu_de": "Sàn giao dịch tài sản mã hóa SACOM sẽ bắt đầu giao dịch từ ngày 5/1/2027",
+   "diem": 13,
+   "c": "kd",
+   "nguon": [
+    "cafef.vn",
+    "dantri.com.vn",
+    "tuoitre.vn"
+   ],
+   "e": [
+    "SCEX",
+    "Bộ Tài chính",
+    "SACOM",
+    "Thụy"
+   ],
+   "k": [
+    "Công nghệ & khởi nghiệp"
+   ],
+   "bai": [
+    {
+     "t": "Sàn giao dịch tài sản mã hóa SACOM sẽ bắt đầu giao dịch từ ngày 5/1/2027",
+     "u": "https://dantri.com.vn/kinh-doanh/san-giao-dich-tai-san-ma-hoa-sacom-se-bat-dau-giao-dich-tu-ngay-512027-20261231084424935.htm",
+     "s": "dantri.com.vn",
+     "d": "2026-12-31 10:00",
+     "c": "kd",
+     "m": "(Dân trí) - Với Giấy phép số 01 của Bộ Tài chính, SCEX sẽ là sàn tài sản mã hóa hợp pháp đầu tiên tại Việt Nam mở cửa đón nhà đầu tư, với số vốn 10.000 tỷ đồng."
+    },
+    {
+     "t": "Sàn tài sản mã hóa SCEX của “bầu Thụy” mở cửa từ ngày 5/1, mua bảo hiểm rủi ro tài sản số",
+     "u": "https://cafef.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-5-1-mua-bao-hiem-rui-ro-tai-san-so-188261231135925702.chn",
+     "s": "cafef.vn",
+     "d": "2026-12-31 14:12",
+     "c": "kd",
+     "m": "Với Giấy phép số 01 của Bộ Tài chính và vốn điều lệ 10.000 tỷ đồng, sàn tài sản mã hóa mang dấu ấn “bầu Thụy” sẽ đón nhà đầu tư từ ngày 5/1/2027. Trước ngày mở cửa, SCEX đã công bố 16 tài sản giao dịch, triển khai nhiều lớp bảo mật và mua bảo hiểm rủi ro tài sản số với sự tham gia của hai công ty"
+    },
+    {
+     "t": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam vận hành từ ngày 5-1-2027",
+     "u": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm",
+     "s": "tuoitre.vn",
+     "d": "2026-12-31 16:03",
+     "c": "kd",
+     "m": "Trước giờ mở cửa, sàn giao dịch tài sản mã hóa SCEX công bố 16 mã tài sản giao dịch và mua gói bảo hiểm quốc tế để phòng ngừa rủi ro."
     }
    ]
   }
@@ -636,23 +611,8 @@
  "tang": [
   {
    "ten": "Vinamilk",
-   "gan_day": 21,
-   "nen": 0.1
-  },
-  {
-   "ten": "Mai Kiều Liên",
-   "gan_day": 16,
-   "nen": 0.0
-  },
-  {
-   "ten": "Cuba",
-   "gan_day": 73,
-   "nen": 5.5
-  },
-  {
-   "ten": "Tuy",
-   "gan_day": 9,
-   "nen": 0.0
+   "gan_day": 15,
+   "nen": 0.7
   },
   {
    "ten": "Sao Vàng",
@@ -660,54 +620,69 @@
    "nen": 0.1
   },
   {
-   "ten": "Nguyễn Mai Chi",
+   "ten": "Cuba",
+   "gan_day": 61,
+   "nen": 6.8
+  },
+  {
+   "ten": "HD Securities",
+   "gan_day": 11,
+   "nen": 0.4
+  },
+  {
+   "ten": "Grab",
+   "gan_day": 9,
+   "nen": 0.4
+  },
+  {
+   "ten": "Tuy",
    "gan_day": 8,
-   "nen": 0.0
+   "nen": 0.2
+  },
+  {
+   "ten": "Nguyễn Mai Chi",
+   "gan_day": 7,
+   "nen": 0.1
+  },
+  {
+   "ten": "Mai Kiều Liên",
+   "gan_day": 10,
+   "nen": 0.6
   },
   {
    "ten": "Vietnam",
    "gan_day": 15,
-   "nen": 1.1
+   "nen": 1.4
   },
   {
-   "ten": "HĐQT",
-   "gan_day": 15,
-   "nen": 1.3
+   "ten": "GrabAcademy",
+   "gan_day": 6,
+   "nen": 0.0
+  },
+  {
+   "ten": "VAT",
+   "gan_day": 16,
+   "nen": 1.7
+  },
+  {
+   "ten": "On December",
+   "gan_day": 9,
+   "nen": 0.6
   },
   {
    "ten": "Hội đồng Bảo an",
-   "gan_day": 13,
-   "nen": 1.3
+   "gan_day": 12,
+   "nen": 1.4
   },
   {
-   "ten": "Kinh tế tư nhân",
-   "gan_day": 8,
-   "nen": 0.5
-  },
-  {
-   "ten": "SCEX",
+   "ten": "VT-H1",
    "gan_day": 5,
    "nen": 0.0
   },
   {
-   "ten": "Grab",
-   "gan_day": 6,
-   "nen": 0.2
-  },
-  {
-   "ten": "HD Securities",
-   "gan_day": 7,
-   "nen": 0.4
-  },
-  {
-   "ten": "Havana",
-   "gan_day": 10,
-   "nen": 1.1
-  },
-  {
-   "ten": "On December",
-   "gan_day": 7,
-   "nen": 0.5
+   "ten": "Việc bán hàng & nội dung số",
+   "gan_day": 13,
+   "nen": 1.6
   }
  ]
 }

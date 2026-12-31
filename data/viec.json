@@ -1,5 +1,19 @@
 [
  {
+  "t": "Senior Medical Representative",
+  "cty": "Bayer",
+  "u": "https://himalayas.app/companies/bayer/jobs/senior-medical-representative",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Khác",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-31",
+  "het": "2027-03-01"
+ },
+ {
   "t": "Social Media Manager to Promote Sustainability and Animal Welfare (Vietnam)",
   "cty": "Lever",
   "u": "https://himalayas.app/companies/leverfoundation/jobs/social-media-manager-to-promote-sustainability-and-animal-welfare-vietnam",
@@ -741,21 +755,6 @@
   "het": "2027-02-18"
  },
  {
-  "t": "Buyer – Product Discovery & Development",
-  "cty": "Snackathon Foods",
-  "u": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level",
-   "Entry-level"
-  ],
-  "nhom": "Logistics",
-  "luong": "20.000–50.000 USD/năm",
-  "tv": false,
-  "d": "2026-12-20",
-  "het": "2026-12-31"
- },
- {
   "t": "CPT-11837 Executive & Operations Virtual Assistant",
   "cty": "20four7VA",
   "u": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
@@ -1107,20 +1106,6 @@
   "het": "2027-02-15"
  },
  {
-  "t": "Lead Engineer - AI-Native Email App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-native-email-app-390155513",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Data Science",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
   "t": "Matchmaker (Remote)",
   "cty": "Settled Love",
   "u": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
@@ -1287,20 +1272,6 @@
    "Mid-level"
   ],
   "nhom": "Human Resources",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-10",
-  "het": "2027-02-08"
- },
- {
-  "t": "Business Development Representative (Vietnam - Remote)",
-  "cty": "PeopleScope (Asia)",
-  "u": "https://himalayas.app/companies/peoplescope-asia/jobs/business-development-representative-vietnam-remote",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Sales",
   "luong": "",
   "tv": true,
   "d": "2026-12-10",
@@ -1644,6 +1615,20 @@
   "tv": false,
   "d": "2026-11-30",
   "het": "2027-01-29"
+ },
+ {
+  "t": "Entrepreneur in Residence Intern - Ops Focus",
+  "cty": "Finmid",
+  "u": "https://himalayas.app/companies/finmid/jobs/entrepreneur-in-residence-intern-ops-focus",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2026-11-27",
+  "het": "2027-01-26"
  },
  {
   "t": "Vietnamese Interpreters",

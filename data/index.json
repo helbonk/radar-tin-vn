@@ -1,6 +1,6 @@
 {
- "capnhat": "2026-12-31 12:33",
- "moi": 258,
+ "capnhat": "2027-01-01 02:39",
+ "moi": 334,
  "thang": {
   "2026-06": 2,
   "2026-07": 16,
@@ -8,11 +8,13 @@
   "2026-09": 393,
   "2026-10": 873,
   "2026-11": 1544,
-  "2026-12": 8395
+  "2026-12": 8698,
+  "2027-01": 31
  },
  "loi": [
-  "https://thanhnien.vn/rss/gioi-tre/co-hoi-nghe-nghiep.rss: IncompleteRead: IncompleteRead(48773 bytes read)",
-  "https://vnexpress.net/rss/y-kien.rss: TimeoutError: The read operation timed out",
+  "https://hanoimoi.vn/rss/xa-hoi/lao-dong-viec-lam: HTTPError: HTTP Error 404: Not Found",
+  "https://hanoimoi.vn/rss/xa-hoi/luong-bao-hiem: HTTPError: HTTP Error 404: Not Found",
+  "https://hanoimoi.vn/rss/doanh-nghiep/khoi-nghiep: HTTPError: HTTP Error 404: Not Found",
   "https://nongnghiepmoitruong.vn/khoa-hoc---cong-nghe.rss: HTTPError: HTTP Error 403: Forbidden"
  ],
  "luat": 440528031,
