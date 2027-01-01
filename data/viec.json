@@ -1,5 +1,243 @@
 [
  {
+  "t": "Product Lead - AI Stockbroking",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-lead-ai-stockbroking-2189525039",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Technical Product Lead - AI Investing",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-lead-ai-investing-3600481968",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Lead - AI Finance",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-lead-ai-finance-5386226426",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Engineer - AI Finance",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-engineer-ai-finance-9319693921",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Engineering Lead",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/engineering-lead-276871914",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Lead - AI Investing",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-lead-ai-investing-2851550362",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Owner, Technical - AI Finance",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-finance-9288851636",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Technical Product Lead - AI Finance",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-lead-ai-finance-3709207205",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Lead Software Engineer",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/lead-software-engineer-6788580498",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Manager - AI Stockbroking",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-stockbroking-3526603679",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Technical Product Lead - AI Stockbroking",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-lead-ai-stockbroking-3645920976",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Manager - AI Investing",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-manager-ai-investing-9667882291",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Technical Product Manager - AI Stockbroking",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-stockbroking-6381655371",
+  "loai": "Full Time",
+  "cap": [
+   "Manager"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Owner, Technical - AI Neobank",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-neobank-7320840463",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Product Engineer - AI Stockbroking",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/product-engineer-ai-stockbroking-7398928933",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Developer",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Technical Product Lead - AI Neobank",
+  "cty": "Bjak",
+  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-lead-ai-neobank-3277638031",
+  "loai": "Full Time",
+  "cap": [
+   "Senior"
+  ],
+  "nhom": "Product",
+  "luong": "",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
+  "t": "Recruiting Coordinator",
+  "cty": "Careerswift",
+  "u": "https://himalayas.app/companies/careerswift/jobs/recruiting-coordinator",
+  "loai": "Full Time",
+  "cap": [
+   "Entry-level"
+  ],
+  "nhom": "Human Resources",
+  "luong": "42.000–52.000 USD/năm",
+  "tv": false,
+  "d": "2027-01-01",
+  "het": "2027-03-02"
+ },
+ {
   "t": "Senior Medical Representative",
   "cty": "Bayer",
   "u": "https://himalayas.app/companies/bayer/jobs/senior-medical-representative",
@@ -69,20 +307,6 @@
   "tv": true,
   "d": "2026-12-30",
   "het": "2027-01-28"
- },
- {
-  "t": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
-  "cty": "Welo Global",
-  "u": "https://himalayas.app/companies/welo-global/jobs/english-to-bulgarian-review-lead-for-ui-marketing-product-content",
-  "loai": "Contractor",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Khác",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-30",
-  "het": "2027-02-28"
  },
  {
   "t": "Business Development Manager – Data Centers (ASEAN)",
@@ -825,48 +1049,6 @@
   "het": "2027-02-17"
  },
  {
-  "t": "Lead Commodity Management Specialist",
-  "cty": "GE Vernova",
-  "u": "https://himalayas.app/companies/ge-vernova/jobs/lead-commodity-management-specialist",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Logistics",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-19",
-  "het": "2027-02-17"
- },
- {
-  "t": "TransPerfect | Spanish into Latvian Freelance Linguist",
-  "cty": "TransPerfect",
-  "u": "https://himalayas.app/companies/transperfect/jobs/transperfect-spanish-into-latvian-freelance-linguist",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Content Creator",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-19",
-  "het": "2027-02-17"
- },
- {
-  "t": "TikTok Creator: Lifestyle and Food Content (Asia)",
-  "cty": "Rainforest Alliance",
-  "u": "https://himalayas.app/companies/rainforest-alliance/jobs/tiktok-creator-lifestyle-and-food-content-asia",
-  "loai": "Contractor",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Content Creator",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-19",
-  "het": "2027-02-17"
- },
- {
   "t": "NetSuite Functional Consultant",
   "cty": "OWOW",
   "u": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
@@ -964,146 +1146,6 @@
   "tv": true,
   "d": "2026-12-17",
   "het": "2027-01-14"
- },
- {
-  "t": "Senior Director of Communications",
-  "cty": "Pacific Environment",
-  "u": "https://himalayas.app/companies/pacific-environment/jobs/senior-director-of-communications",
-  "loai": "Full Time",
-  "cap": [
-   "Director"
-  ],
-  "nhom": "Marketing",
-  "luong": "145.000–155.000 USD/năm",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Lead Engineer - AI Payments App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-payments-app-4992764762",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Data Science",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Engineering Manager - AI-Native Email App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-ai-native-email-app-5610161919",
-  "loai": "Full Time",
-  "cap": [
-   "Manager"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Engineering Manager",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-910808997",
-  "loai": "Full Time",
-  "cap": [
-   "Manager"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Engineering Manager - Stock Trading App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/engineering-manager-stock-trading-app-2046848060",
-  "loai": "Full Time",
-  "cap": [
-   "Manager"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Lead Engineer - Wealth Management App",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-wealth-management-app-2737665673",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Investment Analyst",
-  "cty": "The Studio",
-  "u": "https://himalayas.app/companies/utopia-studio/jobs/investment-analyst",
-  "loai": "Full Time",
-  "cap": [
-   "Entry-level"
-  ],
-  "nhom": "Finance",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Lead Engineer (Vietnam)",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/lead-engineer-vietnam",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Technical Product Manager - AI Finance",
-  "cty": "Bjak",
-  "u": "https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-finance-1501248744",
-  "loai": "Full Time",
-  "cap": [
-   "Manager"
-  ],
-  "nhom": "Product",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
- },
- {
-  "t": "Python Finance Developer (100% Remote)",
-  "cty": "UBQ Group",
-  "u": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-2025964371",
-  "loai": "Full Time",
-  "cap": [
-   "Mid-level"
-  ],
-  "nhom": "Developer",
-  "luong": "",
-  "tv": false,
-  "d": "2026-12-17",
-  "het": "2027-02-15"
  },
  {
   "t": "Matchmaker (Remote)",
@@ -1278,6 +1320,20 @@
   "het": "2027-02-08"
  },
  {
+  "t": "Business Development Representative (Vietnam - Remote)",
+  "cty": "PeopleScope (Asia)",
+  "u": "https://himalayas.app/companies/peoplescope-asia/jobs/business-development-representative-vietnam-remote",
+  "loai": "Full Time",
+  "cap": [
+   "Mid-level"
+  ],
+  "nhom": "Sales",
+  "luong": "",
+  "tv": true,
+  "d": "2026-12-10",
+  "het": "2027-02-08"
+ },
+ {
   "t": "Virtual Assistant (Flex-Time) (Remote/Global)",
   "cty": "Motu Novu LLC",
   "u": "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
@@ -1290,20 +1346,6 @@
   "tv": false,
   "d": "2026-12-10",
   "het": "2027-01-09"
- },
- {
-  "t": "Senior Medical Representative - CVRM",
-  "cty": "Bayer",
-  "u": "https://himalayas.app/companies/bayer/jobs/senior-medical-representative-cvrm",
-  "loai": "Full Time",
-  "cap": [
-   "Senior"
-  ],
-  "nhom": "Sales",
-  "luong": "",
-  "tv": true,
-  "d": "2026-12-09",
-  "het": "2027-02-07"
  },
  {
   "t": "We are hiring Remote Freelance Native Language Teachers!",
